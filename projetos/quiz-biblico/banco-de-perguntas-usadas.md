@@ -1,0 +1,253 @@
+# Banco de perguntas usadas
+
+Gerado por `node src/banco.js` a partir dos roteiros (não editar à mão). Regra de variação de 30/11/2026, seção 5: antes de fechar um roteiro, conferir os 12 desafios e as falas de ligação aqui; depois de exportar, rodar o script de novo.
+
+A opção certa está em negrito. A piada ou fala-chave é o que vem depois do primeiro "!" da resposta.
+
+## Desafios
+
+| Vídeo | Posição | Tipo | Pergunta | Opções | Resposta (com a fala-chave ou piada) |
+|---|---|---|---|---|---|
+| 2 Davi e Golias | 1 | T01 achar | Uma ovelhinha se escondeu! Você consegue encontrar? | (cena) | Achou! Ela estava atrás da moita! Davi cuidava muito bem das suas ovelhinhas. |
+| 2 Davi e Golias | 2 | T02 contar | Davi pegou pedrinhas no riacho. Conte comigo! | (cena) | Cinco pedrinhas! Muito bem! |
+| 2 Davi e Golias | 3 | T04 sombra | De quem é essa sombra grandona? Do Davi... da ovelhinha... ou do Golias? | Davi, Ovelhinha, **Golias** | Do Golias! É o gigante Golias! Ele era muito, muito alto. |
+| 2 Davi e Golias | 4 | T06 maior/menor | Quem é o maior? O Davi... ou o Golias? | (cena) | O Golias! Golias era o maior, mas Davi tinha Deus com ele! |
+| 2 Davi e Golias | 5 | T03 3 opções | O que Davi levou para enfrentar o gigante? A funda... a espada... ou o escudo? | **Funda**, Espada, Escudo | A funda! Davi levou sua funda e confiou em Deus. |
+| 2 Davi e Golias | 6 | T09 intruso | O que não combina com o pastor Davi? O cajado... o skate... ou a ovelha? | Cajado, **Skate**, Ovelha | O skate! Ha ha! Não tinha skate naquele tempo! |
+| 2 Davi e Golias | 7 | T10 cartas | As cartas trocaram de lugar! Onde está a harpa? No um... no dois... ou no três? | Tambor, **Harpa**, Flauta | No número um! Você tem olho bom! Davi tocava harpa e cantava para Deus. |
+| 2 Davi e Golias | 8 | T03 3 opções | Quando cresceu, Davi virou o quê? Um padeiro... um pescador... ou um rei? | Padeiro, Pescador, **Rei** | Um rei! Davi virou rei! Um rei que amava a Deus. |
+| 3 Natal de Jesus | 1 | T01 achar | Uma estrelinha se escondeu no céu! Você consegue encontrar? | (cena) | Achou! Ela estava atrás da nuvem! Uma estrela brilhante mostrou o caminho até Jesus. |
+| 3 Natal de Jesus | 2 | T02 contar | Os magos levaram presentes para Jesus. Conte comigo! | (cena) | Três presentes! Muito bem! |
+| 3 Natal de Jesus | 3 | T04 sombra | De quem é essa sombra com asas? Do pastor... da ovelhinha... ou do anjo? | Pastor, Ovelhinha, **Anjo** | Do anjo! Um anjo deu a boa notícia aos pastores. |
+| 3 Natal de Jesus | 4 | T06 maior/menor | Quem é o maior? A ovelhinha... ou o camelo? | (cena) | O camelo! Os magos viajaram de longe para visitar Jesus. |
+| 3 Natal de Jesus | 5 | T03 3 opções | Quem é a mãe do menino Jesus? A Maria... a Marta... ou a Ana? | **Maria**, Marta, Ana | A Maria! Maria cuidou do bebê Jesus com muito amor. |
+| 3 Natal de Jesus | 6 | T03 3 opções | Onde o bebê Jesus dormiu? Num castelo... num barco... ou numa manjedoura? | Castelo, Barco, **Manjedoura** | Numa manjedoura! Era uma caminha de palha para os animais. |
+| 3 Natal de Jesus | 7 | T09 intruso | O que não combina com o Natal de Jesus? A estrela... o foguete... ou a ovelhinha? | Estrela, **Foguete**, Ovelhinha | O foguete! Ha ha! Não tinha foguete naquele tempo! |
+| 3 Natal de Jesus | 8 | T10 cartas | As cartas trocaram de lugar! Onde está a estrela? No um... no dois... ou no três? | Presente, Ovelhinha, **Estrela** | No número dois! Você tem olho bom! A estrela guiou os magos até Jesus. |
+| 3 Natal de Jesus | 9 | T03 3 opções | Os anjos deram a boa notícia a quem? Aos pastores... aos pescadores... ou aos padeiros? | **Pastores**, Pescadores, Padeiros | Aos pastores! Eles correram para ver o bebê Jesus. |
+| 4 Papai Noel | 1 | T01 achar | O Papai Noel está brincando de esconde-esconde! Você consegue encontrar? | (cena) | Achou! Ele estava atrás do pinheiro! Ho ho ho! |
+| 4 Papai Noel | 2 | T02 contar | As renas vão puxar o trenó. Conte comigo! | (cena) | Quatro renas! Muito bem! |
+| 4 Papai Noel | 3 | T03 3 opções | De que cor é a roupa do Papai Noel? Azul... vermelha... ou verde? | Azul, **Vermelha**, Verde | Vermelha! A roupa do Papai Noel é vermelha e fofinha! |
+| 4 Papai Noel | 4 | T04 sombra | De quem é essa sombra de gorro? Da rena... do boneco de neve... ou do Papai Noel? | Rena, Boneco de neve, **Papai Noel** | Do Papai Noel! Olha o gorro e a barba bem grande! |
+| 4 Papai Noel | 5 | T06 maior/menor | Quem é o maior? O duendezinho... ou o Papai Noel? | (cena) | O Papai Noel! Mas o duendezinho ajuda muito! |
+| 4 Papai Noel | 6 | T03 3 opções | Por onde o Papai Noel entra na casa? Pela chaminé... pela janela... ou pela porta? | **Chaminé**, Janela, Porta | Pela chaminé! Cuidado, que ela é estreitinha! |
+| 4 Papai Noel | 7 | T09 intruso | O que não combina com o Papai Noel? O gorro... o trenó... ou a prancha de surfe? | Gorro, Trenó, **Prancha de surfe** | A prancha de surfe! Ha ha! Na neve não tem onda! |
+| 4 Papai Noel | 8 | T10 cartas | As cartas trocaram de lugar! Onde está o presente? No um... no dois... ou no três? | Gorro, **Presente**, Meia de Natal | No número um! Você tem olho bom! O Papai Noel tem presente para todo mundo. |
+| 8 Oficina dos Duendes | 1 | T01 achar | O ursinho se escondeu na prateleira! Você consegue encontrar? | (cena) | Achou! Ele estava atrás da caixa! Que ursinho sapeca! |
+| 8 Oficina dos Duendes | 2 | T02 contar | Os presentes estão passando na esteira. Conte comigo! | (cena) | Cinco presentes! Muito bem! |
+| 8 Oficina dos Duendes | 3 | T04 sombra | De qual brinquedo é essa sombra? Da bola... do pião... ou do trenzinho? | Bola, Pião, **Trenzinho** | Do trenzinho! Piuí! Olha as rodinhas! |
+| 8 Oficina dos Duendes | 4 | T06 maior/menor | Qual presente é o maior? O amarelo... ou o azul? | (cena) | O azul! É uma caixa grandona! |
+| 8 Oficina dos Duendes | 5 | T08 sequência | Olhe a fila de brinquedos! O que vem depois? O ursinho... o pião... ou a boneca? | **Ursinho**, Pião, Boneca | O ursinho! Bola, ursinho, bola, ursinho! |
+| 8 Oficina dos Duendes | 6 | T09 intruso | O que não é brinquedo? A boneca... o carrinho... ou a vassoura? | Boneca, Carrinho, **Vassoura** | A vassoura! Ha ha! Ela é para varrer a oficina! |
+| 8 Oficina dos Duendes | 7 | par | Esta caixa vermelha está sem laço! Qual laço é da mesma cor? O azul... o vermelho... ou o verde? | Laço azul, **Laço vermelho**, Laço verde | O vermelho! Caixa vermelha, laço vermelho! |
+| 8 Oficina dos Duendes | 8 | T10 cartas | As cartas trocaram de lugar! Onde está o ursinho? No um... no dois... ou no três? | **Ursinho**, Pião, Bola | No número três! Você tem olho bom! Os presentes estão prontos! |
+| 9 Árvore de Natal | 1 | T01 achar | A estrela da árvore sumiu! Você consegue encontrar? | (cena) | Achou! Ela estava atrás do sofá! Vamos guardar para o final. |
+| 9 Árvore de Natal | 2 | T02 contar | Vamos pendurar as bolas. Conte comigo! | (cena) | Cinco bolas! Muito bem! |
+| 9 Árvore de Natal | 3 | T03 3 opções | O que vai no topo da árvore? A meia... a estrela... ou a bota? | Meia, **Estrela**, Bota | A estrela! Ela fica lá no alto, brilhando! |
+| 9 Árvore de Natal | 4 | T08 sequência | Olhe as luzinhas piscando! Qual cor vem depois? A amarela... a azul... ou a verde? | **Luz amarela**, Luz azul, Luz verde | A amarela! Vermelha, amarela, vermelha, amarela! |
+| 9 Árvore de Natal | 5 | T07 diferente | Um destes enfeites é diferente! Qual é? | (cena) | O sino! Os outros são bolas. Blim, blém! |
+| 9 Árvore de Natal | 6 | T06 maior/menor | Qual pinheiro é o maior? O da esquerda... ou o da direita? | (cena) | O da direita! Ele é bem alto! |
+| 9 Árvore de Natal | 7 | T09 intruso | O que não vai na árvore de Natal? A bola... o sino... ou o guarda-chuva? | Bola, Sino, **Guarda-chuva** | O guarda-chuva! Ha ha! Não chove dentro de casa! |
+| 9 Árvore de Natal | 8 | T10 cartas | As cartas trocaram de lugar! Onde está a estrela? No um... no dois... ou no três? | Bola, Sino, **Estrela** | No número dois! Você tem olho bom! Agora ela vai para o topo! |
+| 10 Renas e o Trenó | 1 | T01 achar | A rena do nariz vermelho se escondeu no céu! Você consegue encontrar? | (cena) | Achou! Ela estava atrás da nuvem! O nariz dela brilha no escuro! |
+| 10 Renas e o Trenó | 2 | T02 contar | O trenó vai passar por cima das casinhas. Conte comigo! | (cena) | Cinco casinhas! Muito bem! |
+| 10 Renas e o Trenó | 3 | T04 sombra | De quem é essa sombra? Do carrinho... do barco... ou do trenó? | Carrinho, Barco, **Trenó** | Do trenó! É nele que vão os presentes! |
+| 10 Renas e o Trenó | 4 | T03 3 opções | Quem puxa o trenó pelo céu? A rena... o elefante... ou a girafa? | **Rena**, Elefante, Girafa | A rena! As renas voam bem alto na noite de Natal! |
+| 10 Renas e o Trenó | 5 | T07 diferente | Uma destas renas é diferente! Qual é? | (cena) | A do nariz vermelho! Ele acende como uma luzinha! |
+| 10 Renas e o Trenó | 6 | T08 sequência | Olhe o céu! O que vem depois? A lua... a estrela... ou o sol? | **Lua**, Estrela, Sol | A lua! Estrela, lua, estrela, lua! |
+| 10 Renas e o Trenó | 7 | T09 intruso | O que não cabe no trenó? O ursinho... a bola... ou o elefante? | Ursinho, Bola, **Elefante** | O elefante! Ha ha! Ele é grande demais! |
+| 10 Renas e o Trenó | 8 | T10 cartas | As cartas trocaram de lugar! Onde está o trenó? No um... no dois... ou no três? | Rena, Presente, **Trenó** | No número um! Você tem olho bom! O trenó já pode voar! |
+| 11 Ceia e os Doces | 1 | T01 achar | O biscoito de gengibre fugiu! Você consegue encontrar? | (cena) | Achou! Ele estava atrás do panetone! Que biscoito sapeca! |
+| 11 Ceia e os Doces | 2 | T02 contar | Vamos acender as velas. Conte comigo! | (cena) | Cinco velas! Muito bem! |
+| 11 Ceia e os Doces | 3 | T04 sombra | De quem é essa sombra? Da maçã... da banana... ou do panetone? | Maçã, Banana, **Panetone** | Do panetone! Hum, que cheiro bom! |
+| 11 Ceia e os Doces | 4 | T03 3 opções | Qual biscoito tem forma de estrela? Este... este... ou este? | **Biscoito de estrela**, Biscoito de coração, Biscoito redondo | Este! Ele tem cinco pontas, igual à estrela! |
+| 11 Ceia e os Doces | 5 | T06 maior/menor | Qual panetone é o maior? O da esquerda... ou o da direita? | (cena) | O da esquerda! Dá para a família toda! |
+| 11 Ceia e os Doces | 6 | T08 sequência | Olhe a fila de doces! O que vem depois? A maçã... o pirulito... ou o biscoito? | Maçã, **Pirulito**, Biscoito | O pirulito! Biscoito, pirulito, biscoito, pirulito! |
+| 11 Ceia e os Doces | 7 | T09 intruso | O que não vai na mesa da ceia? A bota... o panetone... ou a maçã? | **Bota**, Panetone, Maçã | A bota! Ha ha! Bota não é de comer! |
+| 11 Ceia e os Doces | 8 | T10 cartas | As cartas trocaram de lugar! Onde está o panetone? No um... no dois... ou no três? | **Panetone**, Biscoito, Presente | No número três! Você tem olho bom! A mesa está pronta! |
+| 12 Boneco de Neve | 1 | T01 achar | A cenoura do boneco de neve sumiu! Você consegue encontrar? | (cena) | Achou! Ela estava atrás do pinheiro! Vamos guardar para o nariz. |
+| 12 Boneco de Neve | 2 | T02 contar | Vamos fazer bolas de neve. Conte comigo! | (cena) | Seis bolas de neve! Muito bem! |
+| 12 Boneco de Neve | 3 | T05 o que falta | O que está faltando no boneco de neve? O guarda-chuva... a luva... ou o chapéu? | Guarda-chuva, Luva, **Chapéu** | O chapéu! Agora ele ficou elegante! |
+| 12 Boneco de Neve | 4 | T03 3 opções | O que a gente veste para ficar quentinho na neve? O cachecol... o pião... ou a prancha? | **Cachecol**, Pião, Prancha | O cachecol! Ele esquenta o pescoço! |
+| 12 Boneco de Neve | 5 | T04 sombra | De quem é essa sombra? Do pinguim... da rena... ou do boneco de neve? | Pinguim, Rena, **Boneco de neve** | Do boneco de neve! Ele é redondinho! |
+| 12 Boneco de Neve | 6 | T06 maior/menor | Qual boneco de neve é o maior? O da esquerda... ou o da direita? | (cena) | O da direita! Ele é bem grandão! |
+| 12 Boneco de Neve | 7 | T07 diferente | Uma destas luvas é diferente! Qual é? | (cena) | A vermelha! As outras são azuis! |
+| 12 Boneco de Neve | 8 | T08 sequência | Olhe a fila na neve! Quem vem depois? A rena... o pinguim... ou o boneco de neve? | Rena, **Pinguim**, Boneco de neve | O pinguim! Boneco, pinguim, boneco, pinguim! |
+| 12 Boneco de Neve | 9 | T09 intruso | O que não combina com a neve? O chinelo... o trenó... ou o boneco de neve? | **Chinelo**, Trenó, Boneco de neve | O chinelo! Ha ha! Com chinelo, o pé congela! |
+| 12 Boneco de Neve | 10 | T10 cartas | As cartas trocaram de lugar! Onde está a luva? No um... no dois... ou no três? | Cenoura, **Luva**, Chapéu | No número três! Você tem olho bom! |
+| 12 Boneco de Neve | 11 | T03 3 opções | Quem adora o frio e mora no gelo? O camelo... o leão... ou o pinguim? | Camelo, Leão, **Pinguim** | O pinguim! Ele adora escorregar no gelo! |
+| 12 Boneco de Neve | 12 | T03 3 opções | O que vira o nariz do boneco de neve? A banana... a cenoura... ou o pirulito? | Banana, **Cenoura**, Pirulito | A cenoura! Pronto, o boneco de neve está completo! |
+| 13 Jonas | 1 | T01 achar | O grande peixe se escondeu no fundo do mar! Você consegue encontrar? | (cena) | Achou! Ele estava atrás da pedra! Que peixe grandão! |
+| 13 Jonas | 2 | T02 contar | Jonas ficou três dias na barriga do peixe. Conte comigo! | (cena) | Três dias! Muito bem! |
+| 13 Jonas | 3 | T03 3 opções | Para onde Deus mandou Jonas? Para a cidade... para a floresta... ou para a lua? | **Cidade**, Floresta, Lua | Para a cidade! A grande cidade de Nínive! |
+| 13 Jonas | 4 | T03 3 opções | Jonas tentou fugir. Ele entrou em quê? No foguete... no barco... ou no trem? | Foguete, **Barco**, Trem | No barco! Jonas foi para o mar. |
+| 13 Jonas | 5 | T03 3 opções | O que aconteceu no mar? Veio a tempestade... a neve... ou o arco-íris? | **Tempestade**, Neve, Arco-íris | A tempestade! O vento soprou forte e as ondas ficaram enormes! |
+| 13 Jonas | 6 | T04 sombra | De quem é essa sombra grandona? Do barco... do grande peixe... ou do castelo? | Barco, **Grande peixe**, Castelo | Do grande peixe! Ele engoliu Jonas inteirinho! |
+| 13 Jonas | 7 | T06 maior/menor | Quem é o maior? O peixinho... ou o grande peixe? | (cena) | O grande peixe! Ele era enorme! |
+| 13 Jonas | 8 | T07 diferente | Um destes peixinhos é diferente! Qual é? | (cena) | O amarelo! Os outros são azuis! |
+| 13 Jonas | 9 | T08 sequência | Olhe a fila no mar! O que vem depois? A concha... a estrela-do-mar... ou o peixe? | Concha, **Estrela-do-mar**, Peixe | A estrela-do-mar! Peixe, estrela, peixe, estrela! |
+| 13 Jonas | 10 | T09 intruso | O que não combina com o mar? O peixe... o barco... ou o boneco de neve? | Peixe, Barco, **Boneco de neve** | O boneco de neve! Ha ha! No mar quentinho, ele derretia! |
+| 13 Jonas | 11 | T10 cartas | As cartas trocaram de lugar! Onde está o grande peixe? No um... no dois... ou no três? | Barco, **Grande peixe**, Estrela-do-mar | No número um! Você tem olho bom! |
+| 13 Jonas | 12 | T03 3 opções | Onde o grande peixe deixou Jonas? Na montanha... na praia... ou na nuvem? | Montanha, **Praia**, Nuvem | Na praia! Jonas orou, e Deus cuidou dele! |
+| 14 Jogo da Memória | 1 | T10 cartas | As cartas trocaram de lugar! Onde está o ursinho? No um... no dois... ou no três? | **Ursinho**, Bola, Pião | No número três! Você tem olho bom! |
+| 14 Jogo da Memória | 2 | T12 quem sumiu | Uma fruta sumiu! Qual foi? O morango... a banana... ou a uva? | Morango, **Banana**, Uva | A banana! Ela estava aqui, do ladinho da maçã! |
+| 14 Jogo da Memória | 3 | memória: de que cor era | De que cor era o balão? Azul... amarelo... ou vermelho? | Balão azul, Balão amarelo, **Balão vermelho** | Vermelho! Que memória boa! |
+| 14 Jogo da Memória | 4 | memória: quantos eram | Quantas estrelas tinha? Duas... três... ou quatro? | Dois, **Três**, Quatro | Três estrelas! Muito bem! |
+| 14 Jogo da Memória | 5 | T10 cartas | As cartas trocaram de lugar! Onde está a girafa? No um... no dois... ou no três? | Leão, **Girafa**, Elefante | No número um! Você é demais! |
+| 14 Jogo da Memória | 6 | T11 quem chegou primeiro | Quem apareceu primeiro? O pinguim... a pomba... ou a coruja? | Pinguim, Pomba, **Coruja** | A coruja! Ela chegou primeiro! |
+| 14 Jogo da Memória | 7 | T12 quem sumiu | Um brinquedo sumiu! Qual foi? O trenzinho... o carrinho... ou a boneca? | **Trenzinho**, Carrinho, Boneca | O trenzinho! Piuí! |
+| 14 Jogo da Memória | 8 | memória: de que cor era | De que cor era o peixinho? Azul... amarelo... ou vermelho? | Peixinho azul, **Peixinho amarelo**, Peixinho vermelho | Amarelo! Você lembrou! |
+| 14 Jogo da Memória | 9 | memória: quantos eram | Quantas bolas tinha? Cinco... seis... ou quatro? | **Cinco**, Seis, Quatro | Cinco bolas! Que memória! |
+| 14 Jogo da Memória | 10 | T10 cartas | As cartas trocaram de lugar! Onde está a lua? No um... no dois... ou no três? | Estrela, **Lua**, Sol | No número dois! Uau, que olho rápido! |
+| 14 Jogo da Memória | 11 | T11 quem chegou primeiro | Quem apareceu por último? A maçã... a laranja... ou o morango? | **Maçã**, Laranja, Morango | A maçã! Ela foi a última! |
+| 14 Jogo da Memória | 12 | T10 cartas | As cartas trocaram de lugar! Onde está o foguete? No um... no dois... ou no três? | Presente, **Foguete**, Castelo | No número um! Você venceu o jogo da memória! |
+| 15 Cartinha | 1 | T01 achar | A cartinha voou! Você consegue encontrar? | (cena) | Achou! Ela estava atrás da caixa do correio! Ufa! |
+| 15 Cartinha | 2 | T02 contar | Vamos contar as cartinhas na caixa do correio. Conte comigo! | (cena) | Quatro cartinhas! Muito bem! |
+| 15 Cartinha | 3 | T03 3 opções | Com o que a gente escreve a cartinha? O lápis... o garfo... ou a colher? | **Lápis**, Garfo, Colher | O lápis! Agora dá para escrever! |
+| 15 Cartinha | 4 | T04 sombra | De quem é essa sombra? Da bola... do ursinho... ou do carrinho? | Bola, **Ursinho**, Carrinho | Do ursinho! Foi o presente que a Tuti pediu! |
+| 15 Cartinha | 5 | T05 o que falta | O que está faltando no envelope? O laço... o botão... ou o selo? | Laço, Botão, **Selo** | O selo! Sem selo, a cartinha não viaja! |
+| 15 Cartinha | 6 | T06 maior/menor | Qual saco de cartinhas é o maior? O da esquerda... ou o da direita? | (cena) | O da esquerda! Quanta cartinha! |
+| 15 Cartinha | 7 | T07 diferente | Um destes envelopes é diferente! Qual é? | (cena) | O vermelho! Os outros são brancos! |
+| 15 Cartinha | 8 | T08 sequência | Olhe a fila! O que vem depois? O selo... o presente... ou o lápis? | Selo, **Presente**, Lápis | O presente! Envelope, presente, envelope, presente! |
+| 15 Cartinha | 9 | T09 intruso | O que não cabe no envelope? A cartinha... a foto... ou o castelo? | Cartinha, Foto, **Castelo** | O castelo! Ha ha! Ele não cabe no envelope! |
+| 15 Cartinha | 10 | T10 cartas | As cartas trocaram de lugar! Onde está a cartinha? No um... no dois... ou no três? | **Cartinha**, Selo, Lápis | No número dois! Você tem olho bom! |
+| 15 Cartinha | 11 | T03 3 opções | Quem lê as cartinhas no Polo Norte? O pescador... o Papai Noel... ou o padeiro? | Pescador, **Papai Noel**, Padeiro | O Papai Noel! Ele lê todas com carinho! |
+| 15 Cartinha | 12 | T03 3 opções | Para onde vai a cartinha? Para o Polo Norte... para a praia... ou para a floresta? | **Polo Norte**, Praia, Floresta | Para o Polo Norte! Lá vai ela! |
+| 16 Criação do Mundo | 1 | T01 achar | Um passarinho se escondeu no jardim! Você consegue encontrar? | (cena) | Achou! Ele estava atrás da árvore! Deus fez os passarinhos. |
+| 16 Criação do Mundo | 2 | T02 contar | Deus fez as estrelas no céu. Conte comigo! | (cena) | Cinco estrelas! Muito bem! |
+| 16 Criação do Mundo | 3 | T03 3 opções | O que Deus fez primeiro? A luz... o carro... ou a casa? | **Luz**, Carro, Casa | A luz! Deus disse: haja luz! E a luz apareceu! |
+| 16 Criação do Mundo | 4 | T04 sombra | De quem é essa sombra? Do leão... da girafa... ou do elefante? | Leão, Girafa, **Elefante** | Do elefante! Deus fez os bichos grandes e pequenos! |
+| 16 Criação do Mundo | 5 | T05 o que falta | O que está faltando no céu da noite? O sol... a lua... ou o guarda-chuva? | Sol, **Lua**, Guarda-chuva | A lua! Deus fez a lua para brilhar de noite! |
+| 16 Criação do Mundo | 6 | T06 maior/menor | Quem é o maior? A ovelhinha... ou o elefante? | (cena) | O elefante! Ele é enorme! |
+| 16 Criação do Mundo | 7 | T07 diferente | Uma destas flores é diferente! Qual é? | (cena) | A cor-de-rosa! As outras são amarelas! |
+| 16 Criação do Mundo | 8 | T08 sequência | Olhe o céu! O que vem depois? A lua... a estrela... ou o sol? | **Lua**, Estrela, Sol | A lua! Sol, lua, sol, lua! O dia e a noite! |
+| 16 Criação do Mundo | 9 | T09 intruso | O que Deus não criou? A árvore... o peixe... ou o foguete? | Árvore, Peixe, **Foguete** | O foguete! As pessoas é que fizeram o foguete! |
+| 16 Criação do Mundo | 10 | T10 cartas | As cartas trocaram de lugar! Onde está o sol? No um... no dois... ou no três? | **Sol**, Lua, Estrela | No número três! Você tem olho bom! |
+| 16 Criação do Mundo | 11 | T03 3 opções | Quem mora na água? O leão... o peixe... ou o passarinho? | Leão, **Peixe**, Passarinho | O peixe! Deus encheu o mar de peixinhos! |
+| 16 Criação do Mundo | 12 | T03 3 opções | No sétimo dia, o que Deus fez? Descansou... correu... ou nadou? | **Descansou**, Correu, Nadou | Descansou! Deus viu que tudo era muito bom! |
+| 17 Natal na Floresta | 1 | T01 achar | O esquilo se escondeu na floresta! Você consegue encontrar? | (cena) | Achou! Ele estava atrás do toco! Que esquilo brincalhão! |
+| 17 Natal na Floresta | 2 | T02 contar | O esquilo juntou pinhas para a festa. Conte comigo! | (cena) | Cinco pinhas! Muito bem! |
+| 17 Natal na Floresta | 3 | T03 3 opções | O que o coelhinho gosta de comer? A cenoura... o peixe... ou o osso? | **Cenoura**, Peixe, Osso | A cenoura! Nhac, nhac, nhac! |
+| 17 Natal na Floresta | 4 | T04 sombra | De quem é essa sombra? Do coelho... do esquilo... ou do urso? | Coelho, Esquilo, **Urso** | Do urso! Ele é grandão e fofinho! |
+| 17 Natal na Floresta | 5 | T05 o que falta | O que está faltando no pinheiro? A estrela... a meia... ou a bola? | **Estrela**, Meia, Bola | A estrela! Agora o pinheiro ficou completo! |
+| 17 Natal na Floresta | 6 | T06 maior/menor | Quem é o maior? O ursinho... ou o esquilo? | (cena) | O ursinho! Ele é bem maior! |
+| 17 Natal na Floresta | 7 | T07 diferente | Um destes coelhinhos é diferente! Qual é? | (cena) | O marrom! Os outros são branquinhos! |
+| 17 Natal na Floresta | 8 | T08 sequência | Olhe a fila de enfeites! O que vem depois? A pinha... a bola... ou a estrela? | Pinha, **Bola**, Estrela | A bola! Pinha, bola, pinha, bola! |
+| 17 Natal na Floresta | 9 | T09 intruso | O que não combina com a festa na neve? O gorro... o cachecol... ou o guarda-sol? | Gorro, Cachecol, **Guarda-sol** | O guarda-sol! Ha ha! Na neve não tem praia! |
+| 17 Natal na Floresta | 10 | T10 cartas | As cartas trocaram de lugar! Onde está o esquilo? No um... no dois... ou no três? | Coelho, **Esquilo**, Urso | No número um! Você tem olho bom! |
+| 17 Natal na Floresta | 11 | T03 3 opções | Onde o esquilo mora? Na árvore... no mar... ou na nuvem? | **Árvore**, Mar, Nuvem | Na árvore! Lá no alto, bem quentinho! |
+| 17 Natal na Floresta | 12 | T03 3 opções | O que os amigos fazem no Natal? Dão um abraço... brigam... ou ficam sozinhos? | **Abraço**, Brigam, Sozinhos | Dão um abraço! Que abraço gostoso! |
+| 18 Estações do Ano | 1 | T01 achar | A borboleta da primavera se escondeu! Você consegue encontrar? | (cena) | Achou! Ela estava atrás da flor! Na primavera, o jardim fica cheio de flores. |
+| 18 Estações do Ano | 2 | T02 contar | No outono, as folhas caem da árvore. Conte comigo! | (cena) | Cinco folhas! Muito bem! |
+| 18 Estações do Ano | 3 | T03 3 opções | No verão faz calor! O que é gostoso no verão? O sorvete... o cachecol... ou a luva? | **Sorvete**, Cachecol, Luva | O sorvete! Que delícia geladinha! |
+| 18 Estações do Ano | 4 | T04 sombra | De quem é essa sombra? Do guarda-chuva... do sorvete... ou do cachecol? | **Guarda-chuva**, Sorvete, Cachecol | Do guarda-chuva! Ele protege a gente da chuva! |
+| 18 Estações do Ano | 5 | T05 o que falta | O que está faltando na praia de verão? A lua... o sol... ou a nuvem? | Lua, **Sol**, Nuvem | O sol! No verão, o sol brilha forte! |
+| 18 Estações do Ano | 6 | T06 maior/menor | Qual girassol é o maior? O da esquerda... ou o da direita? | (cena) | O da direita! Ele é bem alto! |
+| 18 Estações do Ano | 7 | T07 diferente | Uma destas folhas é diferente! Qual é? | (cena) | A verde! As outras são laranjas, de outono! |
+| 18 Estações do Ano | 8 | T08 sequência | Olhe as estações! Qual vem depois? O inverno... o verão... ou o outono? | Inverno, **Verão**, Outono | O verão! Primavera, verão, outono, inverno! |
+| 18 Estações do Ano | 9 | T09 intruso | O que não combina com o inverno? O cachecol... a luva... ou a boia? | Cachecol, Luva, **Boia** | A boia! Ha ha! No frio ninguém vai nadar! |
+| 18 Estações do Ano | 10 | T10 cartas | As cartas trocaram de lugar! Onde está a flor? No um... no dois... ou no três? | Sol, Guarda-chuva, **Flor** | No número dois! Você tem olho bom! |
+| 18 Estações do Ano | 11 | T03 3 opções | Em qual estação as folhas caem? Na primavera... no outono... ou no verão? | Primavera, **Outono**, Verão | No outono! As folhas ficam laranjas e caem! |
+| 18 Estações do Ano | 12 | T03 3 opções | Em qual estação faz mais frio? No verão... no inverno... ou na primavera? | Verão, **Inverno**, Primavera | No inverno! Hora de pôr o casaco! |
+| 19 Natal no Verão | 1 | T01 achar | O Papai Noel se escondeu na praia! Você consegue encontrar? | (cena) | Achou! Ele estava atrás do guarda-sol! Fugindo do calor! |
+| 19 Natal no Verão | 2 | T02 contar | Tem conchinhas na areia. Conte comigo! | (cena) | Cinco conchinhas! Muito bem! |
+| 19 Natal no Verão | 3 | T03 3 opções | Está calor! O que é bom para se refrescar? A sopa quente... a água de coco... ou o chocolate quente? | Sopa quente, **Água de coco**, Chocolate quente | A água de coco! Geladinha! |
+| 19 Natal no Verão | 4 | T04 sombra | De quem é essa sombra? Do barco... do trenó... ou do castelo de areia? | Barco, Trenó, **Castelo de areia** | Do castelo de areia! Que castelo bonito! |
+| 19 Natal no Verão | 5 | T05 o que falta | O que está faltando na árvore de Natal da praia? A estrela... o peixe... ou a concha? | **Estrela**, Peixe, Concha | A estrela! Agora a árvore brilha! |
+| 19 Natal no Verão | 6 | T06 maior/menor | Qual castelo de areia é o maior? O da esquerda... ou o da direita? | (cena) | O da direita! Que castelão! |
+| 19 Natal no Verão | 7 | T07 diferente | Um destes sorvetes é diferente! Qual é? | (cena) | O de chocolate! Os outros são de morango! |
+| 19 Natal no Verão | 8 | T08 sequência | Olhe a fila na areia! O que vem depois? A concha... a estrela-do-mar... ou o peixe? | Concha, **Estrela-do-mar**, Peixe | A estrela-do-mar! Concha, estrela, concha, estrela! |
+| 19 Natal no Verão | 9 | T09 intruso | O que não combina com a praia no verão? O casaco de frio... o guarda-sol... ou o chinelo? | **Casaco**, Guarda-sol, Chinelo | O casaco de frio! Ha ha! Na praia não precisa! |
+| 19 Natal no Verão | 10 | T10 cartas | As cartas trocaram de lugar! Onde está o presente? No um... no dois... ou no três? | Sorvete, **Presente**, Coco | No número três! Você tem olho bom! |
+| 19 Natal no Verão | 11 | T03 3 opções | O que o Papai Noel veste na praia? O casaco... o cachecol... ou a bermuda? | Casaco, Cachecol, **Bermuda** | A bermuda! Fresquinho! |
+| 19 Natal no Verão | 12 | T03 3 opções | Em qual estação é o Natal aqui no Brasil? No inverno... no verão... ou no outono? | Inverno, **Verão**, Outono | No verão! Natal com sol e calor! |
+| 20 Polo Norte | 1 | T01 achar | O pinguim se escondeu no gelo! Você consegue encontrar? | (cena) | Achou! Ele estava atrás do iglu! Que esconderijo gelado! |
+| 20 Polo Norte | 2 | T02 contar | O pinguim pescou uns peixinhos. Conte comigo! | (cena) | Cinco peixinhos! Muito bem! |
+| 20 Polo Norte | 3 | T03 3 opções | Faz muito frio no Polo Norte! O que a gente veste? O maiô... o casaco... ou o chinelo? | Maiô, **Casaco**, Chinelo | O casaco! Quentinho! |
+| 20 Polo Norte | 4 | T04 sombra | De quem é essa sombra? Da foca... do urso-polar... ou do pinguim? | Foca, **Urso-polar**, Pinguim | Do urso-polar! Ele é branquinho como a neve! |
+| 20 Polo Norte | 5 | T05 o que falta | O que está faltando na casinha do Papai Noel? A chaminé... a janela... ou a porta? | **Chaminé**, Janela, Porta | A chaminé! É por ela que sai a fumacinha! |
+| 20 Polo Norte | 6 | T06 maior/menor | Qual urso-polar é o maior? O da esquerda... ou o da direita? | (cena) | O da esquerda! Que ursão! |
+| 20 Polo Norte | 7 | T07 diferente | Um destes pinguins é diferente! Qual é? | (cena) | O de cachecol vermelho! Os outros têm cachecol azul! |
+| 20 Polo Norte | 8 | T08 sequência | Olhe a fila no céu! O que vem depois? O floco... o presente... ou a estrela? | Floco, Presente, **Estrela** | A estrela! Floco, estrela, floco, estrela! |
+| 20 Polo Norte | 9 | T09 intruso | Quem não mora no Polo Norte? O pinguim... o camelo... ou a foca? | Pinguim, **Camelo**, Foca | O camelo! Ha ha! Ele gosta do deserto quentinho! |
+| 20 Polo Norte | 10 | T10 cartas | As cartas trocaram de lugar! Onde está o pinguim? No um... no dois... ou no três? | Gorro, Presente, **Pinguim** | No número um! Você tem olho bom! |
+| 20 Polo Norte | 11 | T03 3 opções | Onde o Papai Noel guarda os presentes? No saco vermelho... no balde... ou no aquário? | **Saco vermelho**, Balde, Aquário | No saco vermelho! Cheinho de presentes! |
+| 20 Polo Norte | 12 | T03 3 opções | O que deixa o céu do Polo Norte colorido? O arco-íris... a aurora... ou os fogos? | Arco-íris, **Aurora**, Fogos | A aurora! Verde e roxa, que lindo! |
+| 21 Daniel e os Leões | 1 | T01 achar | O leãozinho se escondeu! Você consegue encontrar? | (cena) | Achou! Ele estava atrás da pedra! Que leãozinho levado! |
+| 21 Daniel e os Leões | 2 | T02 contar | Na cova tinha muitos leões. Conte comigo! | (cena) | Cinco leões! Muito bem! |
+| 21 Daniel e os Leões | 3 | T03 3 opções | Daniel falava com Deus todos os dias! O que ele fazia? Orava... pescava... ou dormia? | **Orava**, Pescava, Dormia | Orava! Daniel amava conversar com Deus! |
+| 21 Daniel e os Leões | 4 | T04 sombra | De quem é essa sombra? Da ovelha... do leão... ou do camelo? | Ovelha, **Leão**, Camelo | Do leão! Olha a juba dele! |
+| 21 Daniel e os Leões | 5 | T05 o que falta | O que está faltando no rei? O chapéu... o gorro... ou a coroa? | Chapéu, Gorro, **Coroa** | A coroa! Todo rei usa coroa! |
+| 21 Daniel e os Leões | 6 | T06 maior/menor | Qual leão é o maior? O da esquerda... ou o da direita? | (cena) | O da direita! Que leãozão! |
+| 21 Daniel e os Leões | 7 | T07 diferente | Um destes leões é diferente! Qual é? | (cena) | O que está dormindo! Os outros estão acordados! |
+| 21 Daniel e os Leões | 8 | T08 sequência | Olhe o céu! O que vem depois? A lua... a estrela... ou o sol? | **Lua**, Estrela, Sol | A lua! Sol, lua, sol, lua! Daniel passou a noite toda com os leões. |
+| 21 Daniel e os Leões | 9 | T09 intruso | O que não tinha na cova dos leões? A pedra... o leão... ou a televisão? | Pedra, Leão, **Televisão** | A televisão! Ha ha! Naquele tempo nem existia! |
+| 21 Daniel e os Leões | 10 | T10 cartas | As cartas trocaram de lugar! Onde está o anjo? No um... no dois... ou no três? | **Anjo**, Coroa, Leão | No número dois! Você tem olho bom! |
+| 21 Daniel e os Leões | 11 | T03 3 opções | Quem Deus mandou para cuidar de Daniel? O anjo... o pescador... ou o padeiro? | **Anjo**, Pescador, Padeiro | O anjo! Ele fechou a boca dos leões! |
+| 21 Daniel e os Leões | 12 | T03 3 opções | O que os leões fizeram com Daniel? Ficaram bravos... ficaram mansinhos... ou fugiram? | Bravos, **Mansinhos**, Fugiram | Ficaram mansinhos! Deus cuidou de Daniel! |
+| 22 Véspera de Natal | 1 | T01 achar | O biscoito se escondeu na sala! Você consegue encontrar? | (cena) | Achou! Ele estava atrás da poltrona! Que biscoito levado! |
+| 22 Véspera de Natal | 2 | T02 contar | Tem meias penduradas na sala. Conte comigo! | (cena) | Cinco meias! Muito bem! |
+| 22 Véspera de Natal | 3 | T03 3 opções | O Papai Noel chega com fome! O que a gente deixa para ele? O leite com biscoito... o sapato... ou a pedra? | **Leite com biscoito**, Sapato, Pedra | O leite com biscoito! Que delícia! |
+| 22 Véspera de Natal | 4 | T04 sombra | De quem é essa sombra? Do sino... da meia... ou da vela? | Sino, **Meia**, Vela | Da meia! A meia de Natal! |
+| 22 Véspera de Natal | 5 | T05 o que falta | O que está faltando na lareira? A neve... a flor... ou o fogo? | Neve, Flor, **Fogo** | O fogo! Agora a sala fica quentinha! |
+| 22 Véspera de Natal | 6 | T06 maior/menor | Qual meia é a maior? A da esquerda... ou a da direita? | (cena) | A da esquerda! Que meião! |
+| 22 Véspera de Natal | 7 | T07 diferente | Uma destas meias é diferente! Qual é? | (cena) | A verde! As outras são vermelhas! |
+| 22 Véspera de Natal | 8 | T08 sequência | Olhe a fila! O que vem depois? A vela... o presente... ou o sino? | Vela, Presente, **Sino** | O sino! Vela, sino, vela, sino! |
+| 22 Véspera de Natal | 9 | T09 intruso | O que não combina com a noite de Natal? A vela... a boia... ou o sino? | Vela, **Boia**, Sino | A boia! Ha ha! Ninguém vai nadar agora! |
+| 22 Véspera de Natal | 10 | T10 cartas | As cartas trocaram de lugar! Onde está a meia? No um... no dois... ou no três? | **Meia**, Vela, Presente | No número três! Você tem olho bom! |
+| 22 Véspera de Natal | 11 | T03 3 opções | O que a gente veste para dormir? O pijama... o casaco... ou a bermuda? | **Pijama**, Casaco, Bermuda | O pijama! Bem quentinho! |
+| 22 Véspera de Natal | 12 | T03 3 opções | Quando o Papai Noel chega? De manhã... de tarde... ou de noite? | De manhã, De tarde, **De noite** | De noite! Quando todo mundo está dormindo! |
+| 23 Reis Magos | 1 | T04 sombra | Olha que sombra engraçada! Quem será que vem lá? A ovelha... o camelo... ou o leão? | Ovelha, **Camelo**, Leão | É o camelo! Oi, camelo! |
+| 23 Reis Magos | 2 | T03 3 opções | Os reis magos olharam para o céu! O que será que eles viram brilhando? A lua... a nuvem... ou a estrela? | Lua, Nuvem, **Estrela** | A estrela! Que brilho lindo! |
+| 23 Reis Magos | 3 | T06 maior/menor | Qual presente é o pequenininho? O da esquerda... ou o da direita? | (cena) | O da esquerda! Pequenininho e cheio de amor! |
+| 23 Reis Magos | 4 | T01 achar | A coroa do rei está brincando de esconde-esconde! Cadê ela? | (cena) | Achou! Estava atrás da moita! Coroa sapeca! |
+| 23 Reis Magos | 5 | T12 quem sumiu | Ué, um presente foi dar uma voltinha! Qual foi? O azul... o vermelho... ou o amarelo? | Presente azul, **Presente vermelho**, Presente amarelo | O vermelho! Já, já ele volta! |
+| 23 Reis Magos | 6 | T02 contar | Quantos camelos vão passear? Conte comigo! | (cena) | Cinco camelos! Que fila comprida! |
+| 23 Reis Magos | 7 | T09 intruso | Tem um engraçadinho no deserto! Quem não mora lá? O boneco de neve... a palmeira... ou o camelo? | **Boneco de neve**, Palmeira, Camelo | O boneco de neve! Ha ha! No calor ele vira sorvete! |
+| 23 Reis Magos | 8 | T11 quem chegou primeiro | Quem chegou primeiro? O de roxo... o de verde... ou o de vermelho? | Rei de roxo, **Rei de verde**, Rei de vermelho | O de verde! Chegou todo contente! |
+| 23 Reis Magos | 9 | T07 diferente | Uma destas coroas quis ser diferente! Qual é? | (cena) | A azul! Que charmosa! |
+| 23 Reis Magos | 10 | T08 sequência | Olha a filinha! Quem vem agora? O camelo... a estrela... ou o presente? | **Camelo**, Estrela, Presente | O camelo! Ele não perde a fila! |
+| 23 Reis Magos | 11 | T05 o que falta | Ué, o céu ficou escurinho! Quem está faltando? O sol... a nuvem... ou a estrela? | Sol, Nuvem, **Estrela** | A estrela! Voltou a brilhar! |
+| 23 Reis Magos | 12 | T10 cartas | As cartas dançaram! Onde ele ficou? No um... no dois... ou no três? | Coroa, **Menino Jesus**, Presente | No número um! Que olhinho esperto! |
+| 24 Ovelhinha Perdida | 1 | T01 achar | A ovelhinha saiu para passear! Cadê ela? | (cena) | Achou! Estava atrás do arbusto! Oi, ovelhinha! |
+| 24 Ovelhinha Perdida | 2 | T11 quem chegou primeiro | Quem chegou primeiro? A ovelha... o pastor... ou o passarinho? | Ovelha, Pastor, **Passarinho** | O passarinho! Chegou voando! |
+| 24 Ovelhinha Perdida | 3 | T03 3 opções | Quem cuida das ovelhinhas com carinho? O pescador... o pastor... ou o padeiro? | Pescador, **Pastor**, Padeiro | O pastor! Ele ama as ovelhinhas! |
+| 24 Ovelhinha Perdida | 4 | T07 diferente | Tem um engraçadinho no meio das ovelhas! Quem é? | (cena) | O leãozinho! Ha ha! Ele quis brincar também! |
+| 24 Ovelhinha Perdida | 5 | T04 sombra | Olha uma sombra atrás do morro! Quem será? O camelo... o leão... ou a ovelha? | Camelo, Leão, **Ovelha** | A ovelha! Quase achamos! |
+| 24 Ovelhinha Perdida | 6 | T02 contar | Quantas ovelhinhas estão no pasto? Conte comigo! | (cena) | Cinco ovelhinhas! Que fofura! |
+| 24 Ovelhinha Perdida | 7 | T06 maior/menor | Qual ovelha é a grandona? A da esquerda... ou a da direita? | (cena) | A da direita! Que ovelhona! |
+| 24 Ovelhinha Perdida | 8 | T12 quem sumiu | Um amigo foi dar uma voltinha! Quem foi? A ovelha... o passarinho... ou o camelo? | **Ovelha**, Passarinho, Camelo | A ovelha! Sempre ela! |
+| 24 Ovelhinha Perdida | 9 | T08 sequência | Olha a filinha! Quem vem agora? A ovelha... a flor... ou a pedra? | Ovelha, **Flor**, Pedra | A flor! Que fila cheirosa! |
+| 24 Ovelhinha Perdida | 10 | T09 intruso | O que não tem no pasto? A grama... a flor... ou o foguete? | Grama, Flor, **Foguete** | O foguete! Ha ha! Ovelha não vai para a lua! |
+| 24 Ovelhinha Perdida | 11 | T05 o que falta | O pastor está sem uma coisa! O que será? O guarda-chuva... o cajado... ou a coroa? | Guarda-chuva, **Cajado**, Coroa | O cajado! Agora ele pode procurar! |
+| 24 Ovelhinha Perdida | 12 | T10 cartas | As cartas dançaram! Onde ela ficou? No um... no dois... ou no três? | **Ovelhinha**, Flor, Cajado | No número três! Achamos a ovelhinha! |
+
+## Falas de ligação
+
+| Vídeo | Falas |
+|---|---|
+| 2 Davi e Golias | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje vamos conhecer o Davi, um menino pastor muito corajoso. Tenho oito desafios para você. Vamos lá! · *encerramento:* Você viu? Davi era pequeno, mas confiava em um Deus bem grande. Você também pode confiar! Tchau, amiguinho, até a próxima! |
+| 3 Natal de Jesus | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje vamos conhecer a história do nascimento de Jesus. Tenho nove desafios para você. Vamos lá! · *encerramento:* Você viu? Jesus nasceu para mostrar o amor de Deus. Deus ama você! Tchau, amiguinho, até a próxima! |
+| 4 Papai Noel | *abertura:* Oi, amiguinho! A Tuti voltou! Olha só o meu gorro de Papai Noel! Hoje o Natal chegou com oito desafios para você. Vamos lá! · *encerramento:* Feliz Natal, amiguinho! Até a próxima! |
+| 8 Oficina dos Duendes | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje eu estou na oficina do Papai Noel! Os duendes precisam de ajuda com os brinquedos. São oito desafios. Vamos lá! · *encerramento:* Você ajudou os duendes! Os presentes já podem ir para o trenó. Feliz Natal, amiguinho! Até a próxima! |
+| 9 Árvore de Natal | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje vamos montar a árvore de Natal! Cada desafio põe um enfeite nela. São oito desafios. Vamos lá! · *encerramento:* A árvore ficou pronta! Olha que linda, toda iluminada! Feliz Natal, amiguinho! Até a próxima! |
+| 10 Renas e o Trenó | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje é a noite de Natal, e o trenó vai sair voando! Vamos ajudar as renas? São oito desafios. Vamos lá! · *encerramento:* Lá vai o trenó, voando pelo céu! As renas conseguiram! Feliz Natal, amiguinho! Até a próxima! |
+| 11 Ceia e os Doces | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje é dia de ceia de Natal! Vamos arrumar a mesa juntos? São oito desafios. Vamos lá! · *encerramento:* A mesa ficou pronta! Que ceia gostosa! Feliz Natal, amiguinho! Até a próxima! |
+| 12 Boneco de Neve | *abertura:* Oi, amiguinho! A Tuti voltou! Olha quanta neve! Hoje vamos montar um boneco de neve juntos! São doze desafios. Vamos lá! · *encerramento:* Olha que lindo o nosso boneco de neve! Você me ajudou muito! Feliz Natal, amiguinho! Até a próxima! |
+| 13 Jonas | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje a história é de Jonas e o grande peixe! São doze desafios. Vamos lá! · *encerramento:* Jonas foi até Nínive e contou a todos sobre Deus! Deus sempre cuida de nós. Até a próxima, amiguinho! |
+| 14 Jogo da Memória | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje é dia de jogo da memória! Preste bem atenção, que são doze desafios. Vamos lá! · *encerramento:* Parabéns, amiguinho! Você lembrou de tudo! Até a próxima! |
+| 15 Cartinha | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje eu vou escrever uma cartinha para o Papai Noel! Você me ajuda? São doze desafios. Vamos lá! · *encerramento:* A cartinha foi voando para o Polo Norte! O Papai Noel já está lendo! Feliz Natal, amiguinho! Até a próxima! |
+| 16 Criação do Mundo | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje a história é de como Deus criou o mundo! São doze desafios. Vamos lá! · *encerramento:* Uhuu! Você completou os doze desafios! Deus fez tudo com muito amor. Vem jogar o próximo quiz comigo! · *p1_pergunta:* Socorro! O passarinho fugiu! Você me ajuda a achar? Rápido, aponta pra ele! · *gancho:* Você é demais! São doze desafios, e o último é o mais difícil de todos. Vamos? · *surpresa:* Agora vem um desafio surpresa! · *metade:* Metade! Você está indo muito bem! · *ultimo:* E agora, o último desafio! O mais difícil de todos! |
+| 17 Natal na Floresta | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje tem festa de Natal na floresta! Os bichinhos precisam da nossa ajuda. São doze desafios. Vamos lá! · *encerramento:* Uhuu! Você completou os doze desafios! Feliz Natal, amiguinho! Vem jogar o próximo quiz comigo! · *p1_pergunta:* Socorro! O esquilo fugiu! Você me ajuda a achar? Rápido, aponta pra ele! · *gancho:* Você é demais! São doze desafios, e o último é o mais difícil de todos. Vamos? · *surpresa:* Agora vem um desafio surpresa! · *metade:* Metade! Você está indo muito bem! · *ultimo:* E agora, o último desafio! O mais difícil de todos! |
+| 18 Estações do Ano | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje vamos brincar com as quatro estações do ano: primavera, verão, outono e inverno! São doze desafios. Vamos lá! · *encerramento:* Uhuu! Você completou os doze desafios! Primavera, verão, outono e inverno! Vem jogar o próximo quiz comigo! · *p1_pergunta:* Socorro! A borboleta fugiu! Você me ajuda a achar? Rápido, aponta pra ela! · *gancho:* Você é demais! São doze desafios, e o último é o mais difícil de todos. Vamos? · *surpresa:* Agora vem um desafio surpresa! · *metade:* Metade! Você está indo muito bem! · *ultimo:* E agora, o último desafio! O mais difícil de todos! |
+| 19 Natal no Verão | *abertura:* Oi, amiguinho! A Tuti voltou! Aqui no Brasil o Natal é no verão, e hoje a festa é na praia! São doze desafios. Vamos lá! · *encerramento:* Uhuu! Você completou os doze desafios! Feliz Natal, amiguinho! Vem jogar o próximo quiz comigo! · *p1_pergunta:* Socorro! O Papai Noel fugiu! Você me ajuda a achar? Rápido, aponta pra ele! · *gancho:* Você é demais! São doze desafios, e o último é o mais difícil de todos. Vamos? · *surpresa:* Agora vem um desafio surpresa! · *metade:* Metade! Você está indo muito bem! · *ultimo:* E agora, o último desafio! O mais difícil de todos! |
+| 20 Polo Norte | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje vamos visitar o Polo Norte, a casa do Papai Noel! Brrr, que frio! São doze desafios. Vamos lá! · *encerramento:* Uhuu! Você completou os doze desafios! Feliz Natal, amiguinho! Vem jogar o próximo quiz comigo! · *p1_pergunta:* Socorro! O pinguim fugiu! Você me ajuda a achar? Rápido, aponta pra ele! · *gancho:* Você é demais! São doze desafios, e o último é o mais difícil de todos. Vamos? · *surpresa:* Agora vem um desafio surpresa! · *metade:* Metade! Você está indo muito bem! · *ultimo:* E agora, o último desafio! O mais difícil de todos! |
+| 21 Daniel e os Leões | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje a história é de Daniel e os leões! São doze desafios. Vamos lá! · *encerramento:* Uhuu! Você completou os doze desafios! Deus cuidou de Daniel, e cuida de você também. Vem jogar o próximo quiz comigo! · *p1_pergunta:* Socorro! O leãozinho fugiu! Você me ajuda a achar? Rápido, aponta pra ele! · *gancho:* Você é demais! São doze desafios, e o último é o mais difícil de todos. Vamos? · *surpresa:* Agora vem um desafio surpresa! · *metade:* Metade! Você está indo muito bem! · *ultimo:* E agora, o último desafio! O mais difícil de todos! |
+| 22 Véspera de Natal | *abertura:* Oi, amiguinho! A Tuti voltou! Hoje é véspera de Natal! São doze desafios. Vamos lá! · *encerramento:* Uhuu! Você completou os doze desafios! Agora é hora de dormir, que o Papai Noel já vem. Vem jogar o próximo quiz comigo! · *p1_pergunta:* Socorro! O biscoito fugiu! Você me ajuda a achar? Rápido, aponta pra ele! · *gancho:* Você é demais! São doze desafios, e o último é o mais difícil de todos. Vamos? · *surpresa:* Agora vem um desafio surpresa! · *metade:* Metade! Você está indo muito bem! · *ultimo:* E agora, o último desafio! O mais difícil de todos! |
+| 23 Reis Magos | *abertura:* Oi, amiguinho! Hoje a gente vai passear com os reis magos! · *encerramento:* Uhuu! Que passeio gostoso! Os reis magos encontraram o menino Jesus e deram os presentes com muito carinho. Vem brincar comigo de novo! · *gancho:* Hoje a gente vai passear com os reis magos. São doze brincadeiras, e a última é uma surpresa. Vem comigo? · *surpresa:* Olha, a estrela está passeando! Vamos passear também? · *metade:* Já passeamos um montão! Está gostoso brincar com você! · *ultimo:* Estamos chegando! Agora vem a brincadeira surpresa! |
+| 24 Ovelhinha Perdida | *abertura:* Oi, amiguinho! Hoje a gente vai brincar com o pastor e as ovelhinhas! · *encerramento:* Uhuu! O pastor achou a ovelhinha e voltou todo feliz, com ela no colo! Jesus cuida da gente assim, com muito carinho. Vem brincar comigo de novo! · *p1_pergunta:* Ih! A ovelhinha saiu para passear! Cadê ela? · *gancho:* Hoje a gente vai brincar com o pastor e as ovelhinhas. São doze brincadeiras, e a última é uma surpresa. Vem comigo? · *surpresa:* Uma ovelhinha foi passear longe! Vamos procurar com o pastor? · *metade:* Já procuramos um montão! Está gostoso brincar com você! · *ultimo:* Estamos quase achando! Agora vem a brincadeira surpresa! |
+
+## Fora do formato
+
+- Vídeo 1 (Arca de Noé): 8 desafios, roteiro antigo em `v1-arca-de-noe/`.
+- Vídeos 5, 6 e 7 (inglês: animais, números e cores): aulas com "sua vez", não quizzes de 12 desafios; ver `src/v5`, `src/v6` e `src/v7`.

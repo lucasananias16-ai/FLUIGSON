@@ -1,5 +1,7 @@
 # Como fazer um novo vídeo (guia para a próxima sessão)
 
+> **Antes de escrever um roteiro, leia `regras/README.md`** (regras do canal em vigor, a mais nova de 30/11/2026) e confira o `banco-de-perguntas-usadas.md`. Depois de exportar, rode `node src/banco.js`.
+
 Leia primeiro o `README.md`. Este arquivo é o roteiro de trabalho. Os Vídeos 1 a 5 são o molde; o Vídeo 4 é o mais indicado para um quiz de cards e desafios, e o Vídeo 5 para um vídeo com mais de uma língua ou de uma voz.
 
 ## Combinados com o dono do canal
