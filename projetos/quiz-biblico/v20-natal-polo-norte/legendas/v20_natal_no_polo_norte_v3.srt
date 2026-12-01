@@ -1,0 +1,273 @@
+1
+00:00:00,350 --> 00:00:03,830
+Olha os ursos-polares! Qual é o grandão?
+
+2
+00:00:10,470 --> 00:00:12,870
+O da esquerda! Que ursão!
+
+3
+00:00:14,533 --> 00:00:17,623
+Isso! Tem mais onze no gelo. Bora?
+
+4
+00:00:19,440 --> 00:00:21,670
+O pinguim pescou uns peixinhos.
+
+5
+00:00:21,850 --> 00:00:23,050
+Conte comigo!
+
+6
+00:00:23,440 --> 00:00:24,640
+Um...
+
+7
+00:00:24,790 --> 00:00:25,990
+dois...
+
+8
+00:00:26,300 --> 00:00:27,500
+três...
+
+9
+00:00:27,790 --> 00:00:28,990
+quatro!
+
+10
+00:00:29,680 --> 00:00:32,690
+Quatro peixinhos! Que pescaria!
+
+11
+00:00:35,773 --> 00:00:39,233
+Um destes pinguins é diferente! Qual é?
+
+12
+00:00:51,473 --> 00:00:53,103
+O de cachecol vermelho!
+
+13
+00:00:53,243 --> 00:00:55,233
+Os outros têm cachecol azul!
+
+14
+00:00:57,290 --> 00:00:59,950
+Opa! Agora uma bem quentinha!
+
+15
+00:01:01,983 --> 00:01:04,303
+Faz muito frio no Polo Norte!
+
+16
+00:01:04,553 --> 00:01:06,043
+O que a gente veste?
+
+17
+00:01:06,693 --> 00:01:07,893
+O maiô...
+
+18
+00:01:08,373 --> 00:01:09,573
+o casaco...
+
+19
+00:01:10,263 --> 00:01:11,463
+ou o chinelo?
+
+20
+00:01:23,583 --> 00:01:25,763
+O casaco! Quentinho!
+
+21
+00:01:28,683 --> 00:01:30,313
+De quem é essa sombra?
+
+22
+00:01:30,963 --> 00:01:32,163
+Da foca...
+
+23
+00:01:32,883 --> 00:01:34,233
+do urso-polar...
+
+24
+00:01:34,983 --> 00:01:36,183
+ou do pinguim?
+
+25
+00:01:48,303 --> 00:01:51,693
+Do urso-polar! Ele é
+branquinho como a neve!
+
+26
+00:01:54,617 --> 00:01:56,517
+Quem não mora no Polo Norte?
+
+27
+00:01:57,167 --> 00:01:58,367
+O pinguim...
+
+28
+00:01:58,927 --> 00:02:00,127
+o camelo...
+
+29
+00:02:00,697 --> 00:02:01,897
+ou a foca?
+
+30
+00:02:13,887 --> 00:02:16,027
+O camelo! Ha ha!
+
+31
+00:02:16,127 --> 00:02:18,237
+Ele gosta do deserto quentinho!
+
+32
+00:02:20,320 --> 00:02:23,270
+Seis já foram! Tá indo bem demais!
+
+33
+00:02:25,250 --> 00:02:26,680
+Olhe a fila no céu!
+
+34
+00:02:26,930 --> 00:02:28,270
+O que vem depois?
+
+35
+00:02:28,920 --> 00:02:30,120
+O floco...
+
+36
+00:02:30,670 --> 00:02:31,870
+o presente...
+
+37
+00:02:32,580 --> 00:02:33,780
+ou a estrela?
+
+38
+00:02:46,090 --> 00:02:49,740
+A estrela! Floco,
+estrela, floco, estrela!
+
+39
+00:02:52,650 --> 00:02:55,160
+O que está faltando na
+casinha do Papai Noel?
+
+40
+00:02:55,810 --> 00:02:57,010
+A chaminé...
+
+41
+00:02:57,630 --> 00:02:58,830
+a janela...
+
+42
+00:02:59,410 --> 00:03:00,610
+ou a porta?
+
+43
+00:03:12,470 --> 00:03:16,080
+A chaminé! É por ela
+que sai a fumacinha!
+
+44
+00:03:18,983 --> 00:03:21,483
+Onde o Papai Noel guarda os presentes?
+
+45
+00:03:22,133 --> 00:03:23,553
+No saco vermelho...
+
+46
+00:03:24,303 --> 00:03:25,503
+no balde...
+
+47
+00:03:26,053 --> 00:03:27,253
+ou no aquário?
+
+48
+00:03:39,363 --> 00:03:42,833
+No saco vermelho! Cheinho de presentes!
+
+49
+00:03:45,823 --> 00:03:47,643
+Olhe bem onde o pinguim está.
+
+50
+00:03:52,963 --> 00:03:54,913
+As cartas trocaram de lugar!
+
+51
+00:03:55,163 --> 00:03:56,673
+Onde está o pinguim?
+
+52
+00:03:57,223 --> 00:03:58,423
+No um...
+
+53
+00:03:58,703 --> 00:03:59,903
+no dois...
+
+54
+00:04:00,353 --> 00:04:01,553
+ou no três?
+
+55
+00:04:13,653 --> 00:04:16,993
+No número um! Achou o
+pinguim de primeira!
+
+56
+00:04:19,917 --> 00:04:22,497
+O que deixa o céu do
+Polo Norte colorido?
+
+57
+00:04:23,147 --> 00:04:24,437
+O arco-íris...
+
+58
+00:04:25,187 --> 00:04:26,387
+a aurora...
+
+59
+00:04:26,877 --> 00:04:28,127
+ou os fogos?
+
+60
+00:04:40,337 --> 00:04:43,657
+A aurora! Verde e roxa, que lindo!
+
+61
+00:04:45,733 --> 00:04:48,333
+Só falta um. Capricha!
+
+62
+00:04:50,140 --> 00:04:52,120
+O pinguim se escondeu no gelo!
+
+63
+00:04:52,420 --> 00:04:53,930
+Você consegue encontrar?
+
+64
+00:05:06,160 --> 00:05:09,200
+Achou! Ele estava atrás do iglu!
+
+65
+00:05:09,570 --> 00:05:11,360
+Que esconderijo gelado!
+
+66
+00:05:14,173 --> 00:05:18,683
+Brrr! Que passeio gelado! Feliz Natal!
+
+67
+00:05:18,843 --> 00:05:20,503
+Escolhe o próximo quiz!
