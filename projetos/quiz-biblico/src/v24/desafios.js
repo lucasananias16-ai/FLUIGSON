@@ -12,6 +12,7 @@ const cr = require('../art/criacao');
 const animais = require('../art/animais');
 const objetos = require('../art/objetos');
 const pessoas = require('../art/pessoas');
+const oficina = require('../art/oficina');
 
 const MENTA = '#CFF1E0';
 const ROSA = '#FFD9E4';
@@ -118,6 +119,27 @@ module.exports = [
       { id: 'ovelha', rotulo: 'Ovelha', arte: op.ovelha, fundo: MENTA },
       { id: 'pastor', rotulo: 'Pastor', arte: op.pastor, fundo: LIMAO },
       { id: 'passarinho', rotulo: 'Passarinho', arte: animais.pomba, fundo: CEU, certa: true },
+    ],
+  },
+  // ---- só na versão 2 (regra de variação de 30/11/2026, seção 8)
+  {
+    n: 15,
+    tipo: 'intruso',
+    texto: 'O que não tem no pasto?',
+    opcoes: [
+      { id: 'grama', rotulo: 'Grama', arte: op.grama, fundo: LIMAO },
+      { id: 'flor', rotulo: 'Flor', arte: flor, fundo: ROSA },
+      { id: 'trenzinho', rotulo: 'Trenzinho', arte: oficina.trenzinho, fundo: LILAS, certa: true },
+    ],
+  },
+  {
+    n: 16,
+    tipo: 'sombra',
+    texto: 'Quem será?',
+    opcoes: [
+      { id: 'passarinho', rotulo: 'Passarinho', arte: animais.pomba, fundo: CEU },
+      { id: 'pastor', rotulo: 'Pastor', arte: op.pastor, fundo: LIMAO },
+      { id: 'ovelha', rotulo: 'Ovelha', arte: op.ovelha, fundo: MENTA, certa: true },
     ],
   },
 ];

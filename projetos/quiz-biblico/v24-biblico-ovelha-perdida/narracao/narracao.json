@@ -384,6 +384,156 @@
       "texto": "Uhuu! O pastor achou a ovelhinha e voltou todo feliz, com ela no colo! Jesus cuida da gente assim, com muito carinho. Vem brincar comigo de novo!",
       "dur": 11.35,
       "estilo": "animada"
+    },
+    "v24_p15_pergunta": {
+      "texto": "O que não tem no pasto? A grama... a flor... ou o trenzinho?",
+      "dur": 6.35,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.12
+        },
+        {
+          "ini": 2.02,
+          "fim": 2.68
+        },
+        {
+          "ini": 3.68,
+          "fim": 4.39
+        },
+        {
+          "ini": 5.39,
+          "fim": 6.35
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v24_p15_resposta": {
+      "texto": "O trenzinho! Piuí! Ele anda é no trilho!",
+      "dur": 2.85,
+      "estilo": "animada"
+    },
+    "v24_p16_pergunta": {
+      "texto": "Olha uma sombra atrás do morro! Quem será? O passarinho... o pastor... ou a ovelha?",
+      "dur": 8.58,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.92
+        },
+        {
+          "ini": 2.42,
+          "fim": 3.12
+        },
+        {
+          "ini": 4.02,
+          "fim": 4.93
+        },
+        {
+          "ini": 5.93,
+          "fim": 6.67
+        },
+        {
+          "ini": 7.67,
+          "fim": 8.58
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v24_p16_resposta": {
+      "texto": "A ovelha! Achamos a ovelhinha!",
+      "dur": 2.93,
+      "estilo": "animada"
+    },
+    "v24_r2_gancho": {
+      "texto": "Eba! Tem mais onze no pasto. Vamos?",
+      "dur": 3.42,
+      "estilo": "animada"
+    },
+    "v24_r2_p2_pergunta": {
+      "texto": "Quantas ovelhinhas? Conta comigo!",
+      "dur": 2.84,
+      "estilo": "animada"
+    },
+    "v24_r2_contagem": {
+      "texto": "Um... dois... três... quatro!",
+      "dur": 4.7,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.5
+        },
+        {
+          "ini": 1.35,
+          "fim": 2.01
+        },
+        {
+          "ini": 2.86,
+          "fim": 3.5
+        },
+        {
+          "ini": 4.35,
+          "fim": 4.7
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v24_r2_p2_resposta": {
+      "texto": "Quatro ovelhinhas! Que fofura!",
+      "dur": 2.36,
+      "estilo": "animada"
+    },
+    "v24_r2_metade": {
+      "texto": "Passamos da metade! A ovelhinha está adorando!",
+      "dur": 3.61,
+      "estilo": "animada"
+    },
+    "v24_r2_p7_pergunta": {
+      "texto": "As cartas se misturaram! Onde ela ficou? No um... no dois... ou no três?",
+      "dur": 7.82,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.57
+        },
+        {
+          "ini": 2.07,
+          "fim": 3.02
+        },
+        {
+          "ini": 3.82,
+          "fim": 4.42
+        },
+        {
+          "ini": 5.32,
+          "fim": 6.07
+        },
+        {
+          "ini": 6.97,
+          "fim": 7.82
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v24_r2_p7_resposta": {
+      "texto": "No número três! Lá está ela!",
+      "dur": 2.55,
+      "estilo": "animada"
+    },
+    "v24_r2_ultimo": {
+      "texto": "Última brincadeira! Tem alguém atrás do morro!",
+      "dur": 3.16,
+      "estilo": "animada"
+    },
+    "v24_r2_encerramento": {
+      "texto": "Uhuu! O pastor achou a ovelhinha e voltou todo feliz, com ela no colo! Jesus cuida da gente assim, com muito carinho. Até o próximo quiz!",
+      "dur": 10.56,
+      "estilo": "animada"
+    },
+    "v24_r2_p1_resposta": {
+      "texto": "Achou! Atrás do arbusto!",
+      "dur": 2.573,
+      "estilo": "animada"
     }
   }
 }

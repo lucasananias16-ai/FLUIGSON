@@ -95,13 +95,15 @@ const comNeve = (opts = {}) => {
  * pinguim passa correndo e se esconde, a Tuti pula e pede ajuda; a contagem
  * é de 5 s e, depois da resposta, vem o gancho dos 12 desafios.
  */
-function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } = {}) {
+function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false, num = null, idPergunta = null, idGancho = 'v24_v2_gancho', idResposta = 'v24_p1_resposta' } = {}) {
   const d = desafio(1);
   const m = manifesto();
-  const fq = v2 ? m.v24_v2_p1_pergunta : m.v24_p1_pergunta;
-  const fg = m.v24_v2_gancho;
+  // `idPergunta` e `idGancho`: outras falas (versão 2 de 30/11/2026)
+  const idQ = idPergunta || (v2 ? 'v24_v2_p1_pergunta' : 'v24_p1_pergunta');
+  const fq = m[idQ];
+  const fg = m[idGancho];
   const CONT1 = v2 ? 5 : CONT;
-  const fr = m.v24_p1_resposta;
+  const fr = m[idResposta];
   const T = v2 ? { banner: -0.4, selo: -0.2, pergunta: 0.35, voo: 1.3 } : { banner: 0.1, selo: 0.35, pergunta: 1.2 };
   T.fimPergunta = T.pergunta + fq.dur;
   T.contagem = T.fimPergunta + 0.6;
@@ -127,10 +129,10 @@ function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } =
       { t: T.saida, tipo: 'sopro', ganho: 0.4 },
     ]);
   const itens = [
-    { t: T.pergunta, id: v2 ? 'v24_v2_p1_pergunta' : 'v24_p1_pergunta', dur: fq.dur },
-    { t: T.resposta, id: 'v24_p1_resposta', dur: fr.dur },
+    { t: T.pergunta, id: idQ, dur: fq.dur },
+    { t: T.resposta, id: idResposta, dur: fr.dur },
   ];
-  if (v2) itens.push({ t: T.gancho, id: 'v24_v2_gancho', dur: fg.dur });
+  if (v2) itens.push({ t: T.gancho, id: idGancho, dur: fg.dur });
   const falas = itens.map(({ t, id }) => ({ t, id }));
   const fala = vozes(itens);
 
@@ -164,7 +166,7 @@ function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } =
   const css = P.cssBase() + CSS_ANEL;
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.cenaAchar()}<g id="neveF"></g></svg>` +
-    P.bannerHtml(NUM[d.n], d.texto) +
+    P.bannerHtml(num || NUM[d.n], d.texto) +
     anelSvg(arvore.x, arvore.y - 160, 300, 230) +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
@@ -221,18 +223,20 @@ function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } =
 // =====================================================================
 // 2 · Contar as renas
 // =====================================================================
-function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+/** `r2` (versão 2 de 30/11/2026): desafio rápido, com quatro ovelhinhas e falas curtas. */
+function criarContar({ tGlobal0 = 0, entrada = null, saida = null, num = null, r2 = false } = {}) {
   const d = desafio(2);
   const m = manifesto();
-  const fq = m.v24_p2_pergunta;
-  const fc = m.v24_p2_contagem;
-  const fr = m.v24_p2_resposta;
-  const PX = noel.RENAS_X; // centro de cada rena (ver noel.cenaRenas)
+  const ID = r2 ? { q: 'v24_r2_p2_pergunta', c: 'v24_r2_contagem', r: 'v24_r2_p2_resposta' } : { q: 'v24_p2_pergunta', c: 'v24_p2_contagem', r: 'v24_p2_resposta' };
+  const fq = m[ID.q];
+  const fc = m[ID.c];
+  const fr = m[ID.r];
+  const PX = r2 ? noel.RENAS_X.slice(0, 4) : noel.RENAS_X; // centro de cada rena (ver noel.cenaRenas)
   const LY = PX.map((_, i) => 720 + (i % 2 ? 20 : 0)); // o número fica em cima do camelo
   const GRANDE = { x: 1160, y: 560 }; // o 5 grandão do final
   const NOTAS = [523.25, 587.33, 659.25, 698.46, 783.99]; // dó, ré, mi, fá, sol
 
-  const T = { banner: 0.1, selo: 0.35, pergunta: 1.2 };
+  const T = { banner: 0.1, selo: 0.35, pergunta: r2 ? 0.9 : 1.2 };
   T.fimPergunta = T.pergunta + fq.dur;
   T.conta = T.fimPergunta + 0.7;
   T.numeros = fc.partes.map((p) => T.conta + p.ini); // instante de cada número
@@ -248,9 +252,9 @@ function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   T.numeros.forEach((t, i) => sons.push({ t, tipo: 'nota', freq: NOTAS[i], ganho: 0.18 }));
   sons.push({ t: T.festa, tipo: 'acerto', ganho: 0.55 }, { t: T.saida, tipo: 'sopro', ganho: 0.4 });
   const itens = [
-    { t: T.pergunta, id: 'v24_p2_pergunta', dur: fq.dur },
-    { t: T.conta, id: 'v24_p2_contagem', dur: fc.dur },
-    { t: T.resposta, id: 'v24_p2_resposta', dur: fr.dur },
+    { t: T.pergunta, id: ID.q, dur: fq.dur },
+    { t: T.conta, id: ID.c, dur: fc.dur },
+    { t: T.resposta, id: ID.r, dur: fr.dur },
   ];
   const falas = itens.map(({ t, id }) => ({ t, id }));
   const fala = vozes(itens);
@@ -268,7 +272,7 @@ function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const css = P.cssBase() + CSS_ANEL;
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.cenaRenas()}<g id="neveF"></g></svg>` +
-    P.bannerHtml(NUM[d.n], d.texto) +
+    P.bannerHtml(num || NUM[d.n], d.texto) +
     `<svg id="extra" viewBox="0 0 1920 1080"></svg>` +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
@@ -299,6 +303,7 @@ function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
       marcas += `<g opacity="${f(some)}">${numero(PX.length, GRANDE.x, GRANDE.y - 10 * Math.sin((t - T.festa) * 2 * Math.PI * 0.9), 300 * Z.outBack(k5, 2), '#4DA3FF')}</g>`;
     }
     ops.push({ id: 'extra', html: marcas });
+    if (r2) ops.push({ id: 'p5', style: 'display:none' }); // na versão 2 são só quatro ovelhinhas
     ops.push({ id: 'timer', style: 'transform:scale(0)' });
     ops.push({ id: 'neveF', html: noel.flocos(tG) });
     ops.push({ id: 'tuti', html: tutiFrame(t, { track, fala, pulos, tGlobal: tG }) });
@@ -384,8 +389,8 @@ function criarFalta(opts = {}) {
 // =====================================================================
 // 4 · De quem é a sombra?
 // =====================================================================
-function criarSombra(opts = {}) {
-  const d = desafio(4);
+function criarSombra({ n: nD = 4, ...opts } = {}) {
+  const d = desafio(nD); // 4, ou 16 na versão 2 (passarinho, pastor e ovelha)
   kit.resetIds();
   // a sombra é sempre a do desenho da opção certa; o painel usa nomes internos próprios, para não se misturar com os dos cards
   const figura = kit.withOutline(6.5, d.opcoes.find((o) => o.certa).arte).replace(/(id="|url\(#)k(\d+)/g, '$1painel$2');
@@ -421,8 +426,8 @@ function criarSombra(opts = {}) {
         num: NUM[4],
         q: d,
         narrDir: NARR,
-        idPergunta: 'v24_p4_pergunta',
-        idResposta: 'v24_p4_resposta',
+        idPergunta: `v24_p${nD}_pergunta`,
+        idResposta: `v24_p${nD}_resposta`,
         contagem: CONT,
         layout: { cx: [816, 1136, 1456], cy: 260, escala: 300 / 440, timer: { x: 1356, y: 880 } },
         extra,
@@ -469,7 +474,7 @@ function criarSequencia(opts = {}) {
 // =====================================================================
 // 6 · Qual é o maior?
 // =====================================================================
-function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+function criarComparar({ tGlobal0 = 0, entrada = null, saida = null, num = null } = {}) {
   const d = desafio(6);
   const m = manifesto();
   const fq = m.v24_p6_pergunta;
@@ -528,7 +533,7 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const css = P.cssBase({ timer: { x: 1780, y: 330 } }) + CSS_ANEL;
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.cenaComparar()}<g id="neveF"></g></svg>` +
-    P.bannerHtml(NUM[d.n], d.texto) +
+    P.bannerHtml(num || NUM[d.n], d.texto) +
     anelSvg(ANEL.x, ANEL.y, 300, 330) +
     `<svg id="extra" viewBox="0 0 1920 1080"></svg>` +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
@@ -585,7 +590,7 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
 // =====================================================================
 // 7 · O diferente: três meias vermelhas e uma verde
 // =====================================================================
-function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null, num = null } = {}) {
   const d = desafio(7);
   const m = manifesto();
   const fq = m.v24_p7_pergunta;
@@ -615,7 +620,7 @@ function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const artes = X.map((_, i) => () => (i === CERTO ? dn.leaozinho('feliz') : noel.ovelha()));
   const enfeites = artes.map((fn, i) => `<svg id="e${i}" viewBox="0 0 1000 1000" style="position:absolute;left:${X[i] - 177}px;top:380px;width:340px;height:340px;transform:scale(0)">${kit.withOutline(6.5 / 0.34, fn)}</svg>`).join('');
   const css = P.cssBase() + CSS_ANEL;
-  const body = `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` + P.bannerHtml(NUM[d.n], d.texto) + enfeites + anelSvg(X[CERTO] - 7, 540, 175, 185) + `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
+  const body = `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` + P.bannerHtml(num || NUM[d.n], d.texto) + enfeites + anelSvg(X[CERTO] - 7, 540, 175, 185) + `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
   function frame(t) {
     const tG = t + tGlobal0;
@@ -644,12 +649,12 @@ function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
 // =====================================================================
 // 10 · Memória: onde está o presente?
 // =====================================================================
-function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null, num = null, idPergunta = 'v24_p10_pergunta', idResposta = 'v24_p10_resposta' } = {}) {
   const d = desafio(10);
   const m = manifesto();
   const fm = m.v24_p10_mostrar;
-  const fq = m.v24_p10_pergunta; // partes: aviso, pergunta, "no um", "no dois", "no três"
-  const fr = m.v24_p10_resposta;
+  const fq = m[idPergunta]; // partes: aviso, pergunta, "no um", "no dois", "no três"
+  const fr = m[idResposta];
   const CARD = P.CARD;
   const SX = [432, 920, 1408];
   const CY = 232;
@@ -699,8 +704,8 @@ function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   sons.push({ t: T.saida, tipo: 'sopro', ganho: 0.4 });
   const itens = [
     { t: T.mostrar, id: 'v24_p10_mostrar', dur: fm.dur },
-    { t: T.pergunta, id: 'v24_p10_pergunta', dur: fq.dur },
-    { t: T.resposta, id: 'v24_p10_resposta', dur: fr.dur },
+    { t: T.pergunta, id: idPergunta, dur: fq.dur },
+    { t: T.resposta, id: idResposta, dur: fr.dur },
   ];
   const falas = itens.map(({ t, id }) => ({ t, id }));
   const fala = vozes(itens);
@@ -745,7 +750,7 @@ function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` +
     `<div id="burst">${P.raios()}</div>` +
-    P.bannerHtml(NUM[d.n], d.texto) +
+    P.bannerHtml(num || NUM[d.n], d.texto) +
     cardsHtml +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
@@ -846,7 +851,7 @@ const ids = (n) => ({ mostrar: `v24_p${n}_mostrar`, pergunta: `v24_p${n}_pergunt
 // =====================================================================
 // Mostrar: os desenhos aparecem e somem numa nuvem
 // =====================================================================
-function criarMostrar(n, { tGlobal0 = 0, entrada = null, saida = null } = {}) {
+function criarMostrar(n, { tGlobal0 = 0, entrada = null, saida = null, num = null } = {}) {
   const d = desafio(n);
   const cfg = d.mostrar;
   const fm = manifesto()[ids(n).mostrar];
@@ -891,7 +896,7 @@ function criarMostrar(n, { tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const css = P.cssBase();
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` +
-    P.bannerHtml(NUM[d.n], d.texto) +
+    P.bannerHtml(num || NUM[d.n], d.texto) +
     vazio +
     itensHtml +
     nuvensHtml +

@@ -28,6 +28,10 @@ const PARTES = {
   v24_p8_pergunta: { partes: 5, pausas: [0.5, 0.9, 1.0, 1.0] }, // o aviso, a pergunta e as três opções
   v24_p9_pergunta: TRES_OPCOES,
   v24_p10_pergunta: { partes: 5, pausas: [0.5, 0.8, 0.9, 0.9] },
+  v24_p15_pergunta: TRES_OPCOES,
+  v24_p16_pergunta: DUAS_FRASES,
+  v24_r2_p7_pergunta: { partes: 5, pausas: [0.5, 0.8, 0.9, 0.9] },
+  v24_r2_contagem: { partes: 4, pausas: [0.85, 0.85, 0.85], minParte: 0.15 },
 };
 
 function falas() {
@@ -42,6 +46,8 @@ function falas() {
   lista.push({ id: 'v24_encerramento', texto: roteiro.encerramento, tipo: 'fala' });
   // versão 2 (padrão novo): falas a mais, gravadas na mesma pasta
   if (roteiro.v2) for (const [k, texto] of Object.entries(roteiro.v2)) lista.push({ id: `v24_v2_${k}`, texto, tipo: 'fala' });
+  // versão 2 de 30/11/2026 (regra de variação)
+  for (const [k, texto] of Object.entries(roteiro.r2 || {})) lista.push({ id: `v24_r2_${k}`, texto, tipo: /pergunta/.test(k) && roteiro.r2voz[k] ? 'pergunta' : 'fala', vozTexto: (roteiro.r2voz || {})[k] });
   for (const [k, texto] of Object.entries(roteiro.shorts || {})) lista.push({ id: `v24_s_${k}`, texto, tipo: 'fala' });
   return lista.map((f) => Object.assign(f, PARTES[f.id] || {}));
 }
