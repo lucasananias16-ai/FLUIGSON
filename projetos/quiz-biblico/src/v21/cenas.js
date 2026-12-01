@@ -89,10 +89,11 @@ const comNeve = (opts = {}) => {
  * leãozinho passa correndo e se esconde atrás da pedra, a Tuti pula e pede ajuda; a contagem
  * é de 5 s e, depois da resposta, vem o gancho dos 12 desafios.
  */
-function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } = {}) {
+function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false, num = null, idPergunta = null } = {}) {
   const d = desafio(1);
   const m = manifesto();
-  const fq = v2 ? m.v21_v2_p1_pergunta : m.v21_p1_pergunta;
+  const idQ = idPergunta || (v2 ? 'v21_v2_p1_pergunta' : 'v21_p1_pergunta'); // `idPergunta`: outra fala de entrada (versão 2 de 30/11)
+  const fq = m[idQ];
   const fg = m.v21_v2_gancho;
   const CONT1 = v2 ? 5 : CONT;
   const fr = m.v21_p1_resposta;
@@ -121,7 +122,7 @@ function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } =
       { t: T.saida, tipo: 'sopro', ganho: 0.4 },
     ]);
   const itens = [
-    { t: T.pergunta, id: v2 ? 'v21_v2_p1_pergunta' : 'v21_p1_pergunta', dur: fq.dur },
+    { t: T.pergunta, id: idQ, dur: fq.dur },
     { t: T.resposta, id: 'v21_p1_resposta', dur: fr.dur },
   ];
   if (v2) itens.push({ t: T.gancho, id: 'v21_v2_gancho', dur: fg.dur });
@@ -158,7 +159,7 @@ function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } =
   const css = P.cssBase() + CSS_ANEL;
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.cenaAchar()}<g id="neveF"></g></svg>` +
-    P.bannerHtml(d.n, d.texto) +
+    P.bannerHtml(num || d.n, d.texto) +
     anelSvg(arvore.x, arvore.y - 170, 300, 200) +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
@@ -215,7 +216,7 @@ function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } =
 // =====================================================================
 // 2 · Contar as renas
 // =====================================================================
-function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+function criarContar({ tGlobal0 = 0, entrada = null, saida = null, num = null } = {}) {
   const d = desafio(2);
   const m = manifesto();
   const fq = m.v21_p2_pergunta;
@@ -262,7 +263,7 @@ function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const css = P.cssBase() + CSS_ANEL;
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.cenaRenas()}<g id="neveF"></g></svg>` +
-    P.bannerHtml(d.n, d.texto) +
+    P.bannerHtml(num || d.n, d.texto) +
     `<svg id="extra" viewBox="0 0 1920 1080"></svg>` +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
@@ -378,8 +379,8 @@ function criarFalta(opts = {}) {
 // =====================================================================
 // 4 · De quem é a sombra?
 // =====================================================================
-function criarSombra(opts = {}) {
-  const d = desafio(4);
+function criarSombra({ n: nD = 4, ...opts } = {}) {
+  const d = desafio(nD); // 4, ou 14 na versão 2 (rei, leão e anjo)
   kit.resetIds();
   // a sombra é sempre a do desenho da opção certa; o painel usa nomes internos próprios, para não se misturar com os dos cards
   const figura = kit.withOutline(6.5, d.opcoes.find((o) => o.certa).arte).replace(/(id="|url\(#)k(\d+)/g, '$1painel$2');
@@ -415,8 +416,8 @@ function criarSombra(opts = {}) {
         num: 4,
         q: d,
         narrDir: NARR,
-        idPergunta: 'v21_p4_pergunta',
-        idResposta: 'v21_p4_resposta',
+        idPergunta: `v21_p${nD}_pergunta`,
+        idResposta: `v21_p${nD}_resposta`,
         contagem: CONT,
         layout: { cx: [816, 1136, 1456], cy: 260, escala: 300 / 440, timer: { x: 1356, y: 880 } },
         extra,
@@ -462,7 +463,7 @@ function criarSequencia(opts = {}) {
 // =====================================================================
 // 6 · Qual é o maior?
 // =====================================================================
-function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+function criarComparar({ tGlobal0 = 0, entrada = null, saida = null, num = null } = {}) {
   const d = desafio(6);
   const m = manifesto();
   const fq = m.v21_p6_pergunta;
@@ -521,7 +522,7 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const css = P.cssBase({ timer: { x: 1780, y: 330 } }) + CSS_ANEL;
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.cenaComparar()}<g id="neveF"></g></svg>` +
-    P.bannerHtml(d.n, d.texto) +
+    P.bannerHtml(num || d.n, d.texto) +
     anelSvg(ANEL.x, ANEL.y, 300, 330) +
     `<svg id="extra" viewBox="0 0 1920 1080"></svg>` +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
@@ -578,53 +579,72 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
 // =====================================================================
 // 7 · O diferente: três leões acordados e um dormindo
 // =====================================================================
-function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+/**
+ * `r2`: abre o vídeo (versão 2, regra de 30/11/2026): os leões já estão na tela
+ * balançando no quadro 0, com o "zZ" subindo do dorminhoco; a pergunta é
+ * curta e a contagem é de 5 s.
+ */
+function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null, num = null, r2 = false } = {}) {
   const d = desafio(7);
   const m = manifesto();
-  const fq = m.v21_p7_pergunta;
-  const fr = m.v21_p7_resposta;
+  const idQ = r2 ? 'v21_r2_p1_pergunta' : 'v21_p7_pergunta';
+  const idR = r2 ? 'v21_r2_p1_resposta' : 'v21_p7_resposta';
+  const fq = m[idQ];
+  const fr = m[idR];
+  const CONTd = r2 ? 5 : CONT;
+  const AP = r2 ? -1 : 0.5; // quando os leões entram (na versão 2 já estão lá)
   const X = [760, 1040, 1320, 1600];
   const CERTO = 1;
-  const T = { banner: 0.1, selo: 0.35, pergunta: 1.2 };
+  const T = r2 ? { banner: -0.4, selo: -0.2, pergunta: 0.3 } : { banner: 0.1, selo: 0.35, pergunta: 1.2 };
   T.fimPergunta = T.pergunta + fq.dur;
-  T.contagem = T.fimPergunta + 0.6;
-  T.revela = T.contagem + CONT + 0.1;
-  T.resposta = T.revela + 1.7;
+  T.contagem = T.fimPergunta + (r2 ? 0.4 : 0.6);
+  T.revela = T.contagem + CONTd + 0.1;
+  T.resposta = T.revela + (r2 ? 1.0 : 1.7);
   T.fimResposta = T.resposta + fr.dur;
-  T.saida = T.fimResposta + 0.9;
+  T.saida = T.fimResposta + (r2 ? 0.3 : 0.9);
   const dur = T.saida + 0.75;
-  const sons = [{ t: T.selo, tipo: 'plim', ganho: 0.5 }].concat(P.sonsContagem(T, CONT)).concat([{ t: T.revela + 0.95, tipo: 'acerto', ganho: 0.6 }, { t: T.saida, tipo: 'sopro', ganho: 0.4 }]);
-  X.forEach((_, i) => sons.push({ t: 0.5 + 0.12 * i + 0.3, tipo: 'pouso', ganho: 0.4 }));
+  const sons = [r2 ? { t: 0.02, tipo: 'pouso', ganho: 0.45 } : { t: T.selo, tipo: 'plim', ganho: 0.5 }].concat(P.sonsContagem(T, CONTd)).concat([{ t: T.revela + 0.95, tipo: 'acerto', ganho: 0.6 }, { t: T.saida, tipo: 'sopro', ganho: 0.4 }]);
+  if (!r2) X.forEach((_, i) => sons.push({ t: 0.5 + 0.12 * i + 0.3, tipo: 'pouso', ganho: 0.4 }));
   const itens = [
-    { t: T.pergunta, id: 'v21_p7_pergunta', dur: fq.dur },
-    { t: T.resposta, id: 'v21_p7_resposta', dur: fr.dur },
+    { t: T.pergunta, id: idQ, dur: fq.dur },
+    { t: T.resposta, id: idR, dur: fr.dur },
   ];
   const falas = itens.map(({ t, id }) => ({ t, id }));
   const fala = vozes(itens);
-  const track = P.pensando([{ t: 0, pose: P.OLHANDO }, { t: T.pergunta - 0.3, pose: P.APONTANDO, dur: 0.45 }, { t: T.fimPergunta + 0.15, pose: P.PENSANDO, dur: 0.5 }], T);
+  const track = P.pensando([{ t: 0, pose: r2 ? P.APONTANDO : P.OLHANDO }, { t: Math.max(0.01, T.pergunta - 0.3), pose: P.APONTANDO, dur: 0.45 }, { t: T.fimPergunta + 0.15, pose: P.PENSANDO, dur: 0.5 }], T);
   track.push({ t: T.revela + 0.85, pose: P.COMEMORA, dur: 0.28 }, { t: T.resposta + 1.0, pose: P.APONTANDO, dur: 0.5 }, { t: T.saida, pose: P.OLHANDO, dur: 0.5 });
   const pulos = [{ t: T.revela + 0.95, n: 2, altura: 74, periodo: 0.44 }];
+  if (r2) pulos.unshift({ t: 0.02, n: 1, altura: 50, periodo: 0.42 }); // a Tuti já pula no quadro 0
   kit.resetIds();
   const artes = X.map((_, i) => () => noel.leaozinho(i === CERTO ? 'dormindo' : 'feliz'));
   const enfeites = artes.map((fn, i) => `<svg id="e${i}" viewBox="0 0 1000 1000" style="position:absolute;left:${X[i] - 177}px;top:380px;width:340px;height:340px;transform:scale(0)">${kit.withOutline(6.5 / 0.34, fn)}</svg>`).join('');
   const css = P.cssBase() + CSS_ANEL;
-  const body = `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` + P.bannerHtml(d.n, d.texto) + enfeites + anelSvg(X[CERTO] - 7, 540, 175, 185) + `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
+  const body = `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` + P.bannerHtml(num || d.n, d.texto) + enfeites + anelSvg(X[CERTO] - 7, 540, 175, 185) + (r2 ? `<svg id="zz" viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0;width:1920px;height:1080px"></svg>` : '') + `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
   function frame(t) {
     const tG = t + tGlobal0;
     const ops = P.opsBanner(t, T);
     X.forEach((x, i) => {
-      const kIn = Z.outBack(Z.prog(t, 0.5 + 0.12 * i, 0.5), 1.6);
+      const kIn = Z.outBack(Z.prog(t, AP + 0.12 * i, 0.5), 1.6);
       // os leões dão pulinhos desencontrados; na resposta, o que dorme pula mais alto
       const certo = i === CERTO;
       const kR = Z.prog(t, T.revela + 0.3, 0.6);
-      let dy = -10 * Math.pow(Math.max(0, Math.sin((tG * 2 * Math.PI) / 1.9 + i * 1.7)), 2);
+      let dy = (r2 && t < T.revela ? -22 : -10) * Math.pow(Math.max(0, Math.sin((tG * 2 * Math.PI) / 1.9 + i * 1.7)), 2);
       if (certo && t > T.revela + 0.9) dy -= 30 * Math.abs(Math.sin((t - T.revela - 0.9) * Math.PI * 2.2)) * (1 - Z.prog(t, T.resposta + 3, 0.6));
       const sc = kIn * (certo ? 1 + 0.18 * Z.outBack(kR, 2) : 1 - 0.12 * kR) * (1 - Z.prog(t, T.saida, 0.4));
       ops.push({ id: `e${i}`, style: `position:absolute;left:${x - 177}px;top:380px;width:340px;height:340px;transform-origin:50% 88%;transform:translate(0px,${f(dy)}px) scale(${f(sc)});opacity:${f(certo ? 1 : 1 - 0.5 * kR)}` });
     });
     ops.push(opsAnel(t, T.revela + 0.3, 2.6, X[CERTO] - 7, 540, 0.04));
-    ops.push(...P.opsTimer(t, T, CONT));
+    if (r2) {
+      // o "zZ" do dorminhoco: três letras sobem em fila, crescendo e sumindo
+      let zz = '';
+      for (let k = 0; k < 3; k++) {
+        const ph = (((t * 0.55 + k / 3) % 1) + 1) % 1;
+        zz += `<text x="${f(X[CERTO] + 70 + 70 * ph)}" y="${f(440 - 190 * ph)}" font-family="Fredoka" font-weight="700" font-size="${f(46 + 64 * ph)}" fill="#fff" stroke="${LINE}" stroke-width="10" paint-order="stroke" opacity="${f(Math.sin(Math.PI * ph) * (1 - Z.prog(t, T.saida, 0.4)))}">${k % 2 ? 'z' : 'Z'}</text>`;
+      }
+      ops.push({ id: 'zz', html: zz });
+    }
+    ops.push(...P.opsTimer(t, T, CONTd));
     ops.push({ id: 'tuti', html: tutiFrame(t, { track, fala, pulos, tGlobal: tG }) });
     const vida = t - (T.revela + 0.95);
     ops.push({ id: 'fx', html: vida >= 0 && t < T.saida + 0.7 ? `<g opacity="${f(1 - Z.prog(t, T.saida, 0.5))}">${confete(vida)}</g>` : '' });
@@ -637,12 +657,12 @@ function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
 // =====================================================================
 // 10 · Memória: onde está o presente?
 // =====================================================================
-function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null, num = null, idResposta = 'v21_p10_resposta' } = {}) {
   const d = desafio(10);
   const m = manifesto();
   const fm = m.v21_p10_mostrar;
   const fq = m.v21_p10_pergunta; // partes: aviso, pergunta, "no um", "no dois", "no três"
-  const fr = m.v21_p10_resposta;
+  const fr = m[idResposta];
   const CARD = P.CARD;
   const SX = [432, 920, 1408];
   const CY = 232;
@@ -693,7 +713,7 @@ function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const itens = [
     { t: T.mostrar, id: 'v21_p10_mostrar', dur: fm.dur },
     { t: T.pergunta, id: 'v21_p10_pergunta', dur: fq.dur },
-    { t: T.resposta, id: 'v21_p10_resposta', dur: fr.dur },
+    { t: T.resposta, id: idResposta, dur: fr.dur },
   ];
   const falas = itens.map(({ t, id }) => ({ t, id }));
   const fala = vozes(itens);
@@ -738,7 +758,7 @@ function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` +
     `<div id="burst">${P.raios()}</div>` +
-    P.bannerHtml(d.n, d.texto) +
+    P.bannerHtml(num || d.n, d.texto) +
     cardsHtml +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
@@ -833,4 +853,159 @@ function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   return { num: 7, dur, html, frame, sons, falas, T };
 }
 
-module.exports = { criarAchar, criarContar, criarFalta, criarSombra, criarEscolher, criarComparar, criarDiferente, criarSequencia, criarMemoria };
+// =====================================================================
+// Versão 2 (30/11/2026): o final "quem sumiu?", com as cenas do Vídeo 24
+// =====================================================================
+const NUM = roteiro.ordemV2;
+const NOTAS3 = [523.25, 659.25, 783.99]; // dó, mi, sol: um sininho para cada um que aparece
+const ids = (n) => ({ mostrar: `v21_p${n}_mostrar`, pergunta: `v21_p${n}_pergunta`, resposta: `v21_p${n}_resposta` });
+
+// =====================================================================
+// Mostrar: os desenhos aparecem e somem numa nuvem
+// =====================================================================
+function criarMostrar(n, { tGlobal0 = 0, entrada = null, saida = null } = {}) {
+  const d = desafio(n);
+  const cfg = d.mostrar;
+  const fm = manifesto()[ids(n).mostrar];
+  const N = cfg.itens.length;
+  const T = { banner: 0.1, selo: 0.35, fala: 0.9 };
+  T.fimFala = T.fala + fm.dur;
+  T.ap = cfg.modo === 'aparece' ? cfg.itens.map((_, i) => T.fimFala + 0.5 + 1.1 * i) : cfg.itens.map((_, i) => 0.45 + 0.12 * i);
+  T.puff = cfg.modo === 'aparece' ? T.ap[N - 1] + 1.6 : Math.max(T.fimFala, T.ap[N - 1] + 0.5) + 2.2;
+  T.volta = T.puff + 0.75;
+  const dur = cfg.modo === 'sumiu' ? T.volta + 1.8 : T.puff + 1.3;
+  T.saida = dur + 10; // a faixa da pergunta fica: a cena seguinte é a pergunta do mesmo desafio
+
+  const sons = [{ t: T.selo, tipo: 'plim', ganho: 0.5 }];
+  T.ap.forEach((t, i) => sons.push(cfg.modo === 'aparece' ? { t: t + 0.05, tipo: 'nota', freq: NOTAS3[i % 3], ganho: 0.3 } : { t: t + 0.3, tipo: 'pouso', ganho: 0.3 }));
+  sons.push({ t: T.puff, tipo: 'sopro', ganho: 0.5 });
+  if (cfg.modo === 'sumiu') sons.push({ t: T.volta, tipo: 'virada', ganho: 0.4, semente: 3 });
+  const falas = [{ t: T.fala, id: ids(n).mostrar }];
+
+  const env = falaEnvelope(path.join(NARR, `${ids(n).mostrar}.wav`));
+  const fala = (t) => (t >= T.fala && t <= T.fimFala ? env(t - T.fala) : null);
+  const track = [
+    { t: 0, pose: P.OLHANDO },
+    { t: T.fala - 0.3, pose: P.APONTANDO, dur: 0.45 },
+    { t: T.fimFala + 0.2, pose: P.OLHANDO, dur: 0.5 },
+    { t: T.puff - 0.2, pose: P.PENSANDO, dur: 0.5 },
+  ];
+
+  kit.resetIds();
+  const tam = (it) => 1000 * it.s;
+  const itensHtml = cfg.itens
+    .map((it, i) => `<svg id="m${i}" viewBox="0 0 1000 1000" style="position:absolute;left:${f(it.x - tam(it) / 2)}px;top:${f(it.y - tam(it) / 2)}px;width:${f(tam(it))}px;height:${f(tam(it))}px;transform:scale(0)">${kit.withOutline(6.5 / it.s, it.arte)}</svg>`)
+    .join('');
+  const nuvem = kit.withOutline(14, () => kit.cloud([[-120, 20, 90], [-40, -50, 110], [70, -30, 100], [140, 30, 80], [0, 50, 100]], { fill: '#FFFFFF', shade: '#E3DDF2' }));
+  const nuvensHtml = cfg.itens
+    .map((it, i) => `<svg id="n${i}" viewBox="-260 -200 520 400" style="position:absolute;left:${f(it.x - 200)}px;top:${f(it.y - 160)}px;width:400px;height:320px;transform:scale(0)">${nuvem}</svg>`)
+    .join('');
+  let vazio = '';
+  if (cfg.modo === 'sumiu') {
+    const it = cfg.itens[cfg.falta];
+    vazio = `<div id="vazio" style="position:absolute;left:${f(it.x - 100)}px;top:${f(it.y - 100)}px;width:200px;height:200px;border-radius:40px;background:#FFF1B8;border:7px dashed ${LINE};font-size:130px;font-weight:700;display:flex;align-items:center;justify-content:center;transform:scale(0)">?</div>`;
+  }
+  const css = P.cssBase();
+  const body =
+    `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` +
+    P.bannerHtml(NUM[d.n] || d.n, d.texto) +
+    vazio +
+    itensHtml +
+    nuvensHtml +
+    `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
+  const html = stageHtml(css, body);
+
+  function frame(t) {
+    const tG = t + tGlobal0;
+    const ops = P.opsBanner(t, T);
+    cfg.itens.forEach((it, i) => {
+      const kIn = Z.outBack(Z.prog(t, T.ap[i], 0.4), 1.8);
+      const some = Z.prog(t, T.puff + 0.18, 0.12);
+      let sc = kIn * (1 - some);
+      if (cfg.modo === 'sumiu' && i !== cfg.falta) sc += some * Z.outBack(Z.prog(t, T.volta + 0.06 * i, 0.4), 1.8);
+      const bob = 6 * Math.sin((tG * 2 * Math.PI) / 2.4 + i * 1.3);
+      ops.push({ id: `m${i}`, style: `position:absolute;left:${f(it.x - tam(it) / 2)}px;top:${f(it.y - tam(it) / 2)}px;width:${f(tam(it))}px;height:${f(tam(it))}px;transform:translate(0px,${f(bob)}px) scale(${f(sc)})` });
+      const kN = Z.prog(t, T.puff + 0.03 * i, 0.75);
+      ops.push({ id: `n${i}`, style: `position:absolute;left:${f(it.x - 200)}px;top:${f(it.y - 160)}px;width:400px;height:320px;opacity:${f(1 - Z.prog(kN, 0.6, 0.4))};transform:scale(${f(1.15 * Z.outCubic(Math.min(1, kN * 2)))})` });
+    });
+    if (cfg.modo === 'sumiu') {
+      const k = Z.outBack(Z.prog(t, T.volta + 0.25, 0.4), 2);
+      ops.push({ id: 'vazio', style: `transform:scale(${f(k * (1 + 0.04 * Math.sin(t * 2 * Math.PI * 1.2)))})` });
+    }
+    ops.push({ id: 'timer', style: 'transform:scale(0)' });
+    ops.push({ id: 'tuti', html: tutiFrame(t, { track, fala, tGlobal: tG }) });
+    ops.push({ id: 'fade', style: veu(t, dur, { entrada, saida }) });
+    return ops;
+  }
+  return { num: n, dur, html, frame, sons, falas, T };
+}
+
+// =====================================================================
+// Pergunta com lembrete: três cards e a faixa de cima
+// =====================================================================
+function criarLembrete(n, opts = {}) {
+  const d = desafio(n);
+  const lem = d.lembrete;
+  kit.resetIds();
+  const M = Math.max(lem.antes.length, lem.depois.length);
+  const PASSO = 160;
+  const LARG = M * PASSO + 40;
+  const X0 = 960 - LARG / 2;
+  const pos = (i, m) => 960 - (m * PASSO) / 2 + i * PASSO + 14; // canto de cada desenho, centrado na faixa
+  const desenho = (fn, x) => `<g transform="translate(${f(x)},196) scale(0.13)">${kit.withOutline(6.5 / 0.13, fn)}</g>`;
+  const caixa = (x) =>
+    `<rect x="${f(x)}" y="200" width="122" height="122" rx="28" fill="#FFF1B8" stroke="${LINE}" stroke-width="6" stroke-dasharray="16 12"/>` +
+    `<text x="${f(x + 61)}" y="296" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="100" fill="${LINE}">?</text>`;
+  const antes = lem.antes
+    .map((e, i) => {
+      const x = pos(i, lem.antes.length);
+      if (e.vazio) return caixa(x);
+      if (e.cinza) return `<g transform="translate(${f(x)},196) scale(0.13)">${pasto.sombra(kit.withOutline(6.5 / 0.13, e.cinza), `cinza${n}`)}</g>`;
+      return desenho(e.arte, x);
+    })
+    .join('');
+  const depois = lem.depois
+    .map((e, i) => {
+      const x = pos(i, lem.depois.length);
+      const num = e.num
+        ? `<circle cx="${f(x + 14)}" cy="208" r="26" fill="#2E8BFF" stroke="${LINE}" stroke-width="5"/><text x="${f(x + 14)}" y="222" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="38" fill="#fff">${e.num}</text>`
+        : '';
+      return desenho(e.arte, x) + num;
+    })
+    .join('');
+  const fita =
+    `<svg id="fila" viewBox="0 0 1920 1080" style="position:absolute;left:0;top:0;width:1920px;height:1080px">` +
+    `<rect x="${f(X0)}" y="186" width="${f(LARG)}" height="150" rx="40" fill="#fff" stroke="${LINE}" stroke-width="7"/>` +
+    `<g id="fitaA">${antes}</g><g id="fitaD" style="opacity:0">${depois}</g></svg>`;
+  const extra = {
+    antes: fita,
+    sons: (T) => [{ t: T.revela + 0.9, tipo: 'plim', ganho: 0.35 }],
+    ops: (t, T) => {
+      const kIn = Z.outBack(Z.prog(t, 0.3, 0.5), 1.4);
+      const k = Z.prog(t, T.revela + 0.9, 0.5);
+      return [
+        { id: 'fila', style: `position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:960px 260px;transform:scale(${f(kIn * (1 - Z.prog(t, T.saida, 0.4)))})` },
+        { id: 'fitaA', style: `opacity:${f(1 - k)}` },
+        { id: 'fitaD', style: `opacity:${f(k)}` },
+      ];
+    },
+  };
+  return criarCenaCards(
+    comNeve(Object.assign(
+      {
+        num: NUM[n] || n,
+        q: d,
+        narrDir: NARR,
+        idPergunta: ids(n).pergunta,
+        idResposta: ids(n).resposta,
+        contagem: CONT,
+        primeiraOpcao: d.primeiraOpcao || 1,
+        layout: { cx: [470, 920, 1370], cy: 350, escala: 0.8, timer: { x: 1160, y: 930 } },
+        extra,
+      },
+      opts
+    ))
+  );
+}
+
+module.exports = { criarAchar, criarContar, criarFalta, criarSombra, criarEscolher, criarComparar, criarDiferente, criarSequencia, criarMemoria, criarMostrar, criarLembrete };

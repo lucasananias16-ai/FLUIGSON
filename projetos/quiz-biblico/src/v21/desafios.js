@@ -19,6 +19,9 @@ const LIMAO = '#FFF1B8';
 const LILAS = '#E4DAFB';
 const PESSEGO = '#FFE0C7';
 const NOITE = '#34498F';
+const VAZIO = { vazio: true };
+const tres = (artes, s = 0.36) => artes.map(([arte, x]) => ({ arte, x, y: 590, s }));
+const anjo = () => pessoas.anjo();
 
 module.exports = [
   { n: 1, tipo: 'achar', texto: 'Ache o leãozinho!' },
@@ -109,6 +112,30 @@ module.exports = [
       { id: 'bravos', rotulo: 'Bravos', arte: dn.leao('bravo'), fundo: ROSA },
       { id: 'mansinhos', rotulo: 'Mansinhos', arte: dn.leao('manso'), fundo: LIMAO, certa: true },
       { id: 'fugiram', rotulo: 'Fugiram', arte: dn.leaoFugindo, fundo: CEU },
+    ],
+  },
+  // ---- só na versão 2 (regra de variação de 30/11/2026)
+  {
+    n: 13,
+    tipo: 'sumiu',
+    texto: 'Quem sumiu?',
+    mostrar: { modo: 'sumiu', falta: 2, itens: tres([[dn.rei, 720], [anjo, 1070], [dn.leao('feliz'), 1420]]) },
+    lembrete: { antes: [{ arte: dn.rei }, { arte: anjo }, VAZIO], depois: [dn.rei, anjo, dn.leao('feliz')].map((arte) => ({ arte })) },
+    primeiraOpcao: 2,
+    opcoes: [
+      { id: 'rei', rotulo: 'Rei', arte: dn.rei, fundo: LILAS },
+      { id: 'anjo', rotulo: 'Anjo', arte: anjo, fundo: CEU },
+      { id: 'leaozinho', rotulo: 'Leãozinho', arte: dn.leao('feliz'), fundo: LIMAO, certa: true },
+    ],
+  },
+  {
+    n: 14,
+    tipo: 'sombra',
+    texto: 'De quem é a sombra?',
+    opcoes: [
+      { id: 'rei', rotulo: 'Rei', arte: dn.rei, fundo: LILAS },
+      { id: 'leao', rotulo: 'Leão', arte: dn.leao('feliz'), fundo: LIMAO, certa: true },
+      { id: 'anjo', rotulo: 'Anjo', arte: anjo, fundo: CEU },
     ],
   },
 ];

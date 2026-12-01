@@ -32,7 +32,8 @@ for (const v of Object.keys(NOMES).map(Number)) {
   }
   // posição na tela: `ordemV3`/`ordemV2` (versões reordenadas), `ordem` (vídeos 23 e 24) ou o próprio número
   const ordem = roteiro.ordemV3 || roteiro.ordemV2 || roteiro.ordem || null;
-  const lig0 = (roteiro.ordemV3 && roteiro.v3) || roteiro.v2 || {};
+  const lig0 = roteiro.r2 || (roteiro.ordemV3 && roteiro.v3) || roteiro.v2 || {};
+  const nova = Boolean(roteiro.r2 || roteiro.ordemV3); // versão refeita pela regra de 30/11
   const itens = desafios.map((d) => ({ d, pos: ordem ? ordem[d.n] : d.n })).filter((x) => x.pos).sort((a, b) => a.pos - b.pos);
   for (const { d, pos } of itens) {
     const r = Object.assign({}, roteiro.desafios[d.n], (roteiro.v2falas || {})[d.n]);
@@ -41,8 +42,8 @@ for (const v of Object.keys(NOMES).map(Number)) {
     const opcoes = (d.opcoes || []).map((o) => (o.certa ? `**${o.rotulo}**` : o.rotulo)).join(', ');
     linhas.push(`| ${v} ${NOMES[v]} | ${pos} | ${TIPO[d.tipo] || d.tipo} | ${limpa(r.pergunta)} | ${opcoes || '(cena)'} | ${limpa(r.resposta)} |`);
   }
-  const lig = Object.assign(roteiro.ordemV3 ? {} : { abertura: roteiro.abertura, encerramento: roteiro.encerramento }, lig0);
-  for (const k of Object.keys(lig)) if (/^p\d+_/.test(k) && roteiro.ordemV3) delete lig[k];
+  const lig = Object.assign(nova ? {} : { abertura: roteiro.abertura, encerramento: roteiro.encerramento }, lig0);
+  for (const k of Object.keys(lig)) if (/^p\d+_/.test(k) && nova) delete lig[k];
   ligacoes.push(`| ${v} ${NOMES[v]} | ${Object.entries(lig).filter(([, t]) => t).map(([k, t]) => `*${k}:* ${limpa(t)}`).join(' · ')} |`);
 }
 

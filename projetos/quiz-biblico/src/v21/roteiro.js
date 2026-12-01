@@ -32,6 +32,27 @@ module.exports = {
     },
     11: { pergunta: 'Quem Deus mandou para cuidar de Daniel? O anjo... o pescador... ou o padeiro?', resposta: 'O anjo! Ele fechou a boca dos leões!' },
     12: { pergunta: 'O que os leões fizeram com Daniel? Ficaram bravos... ficaram mansinhos... ou fugiram?', resposta: 'Ficaram mansinhos! Deus cuidou de Daniel!' },
+    // só na versão 2 (regra de variação de 30/11/2026): o final "quem sumiu?" e a sombra com outras opções
+    13: {
+      mostrar: 'Olhe bem: o rei, o anjo e o leãozinho.',
+      pergunta: 'Eita! Um deles sumiu! Quem saiu de fininho? O rei... o anjo... ou o leãozinho?',
+      perguntaVoz: 'Eita, um deles sumiu!!... Quem saiu de fininho?!... O rei... o anjo... ou o leãozinho?!',
+      resposta: 'O leãozinho! Foi tirar um cochilo!',
+    },
+    14: { pergunta: 'De quem é essa sombra? Do rei... do leão... ou do anjo?', resposta: 'Do leão! Olha a juba dele!' },
+  },
+  // versão 2: número de dentro → número na tela (o 8 antigo, "sol, lua", saiu; o 4 virou o 14)
+  ordemV2: { 7: 1, 2: 2, 5: 3, 3: 4, 1: 5, 6: 6, 9: 7, 10: 8, 11: 9, 14: 10, 12: 11, 13: 12 },
+  // versão 2: falas novas; `p<número na tela>_...` troca a fala daquele desafio
+  r2: {
+    p1_pergunta: 'Psiu! Tem um leão dormindo! Qual é? Aponta pra ele!',
+    p1_resposta: 'Achou! Olha o soninho dele!',
+    gancho: 'Boa! Tem mais onze. Preparado?',
+    p5_pergunta: 'Opa! O leãozinho se escondeu! Cadê ele?',
+    metade: 'Já foi metade! Os leões estão torcendo por você!',
+    p8_resposta: 'No número dois! O anjo não escapa de você!',
+    ultimo: 'Agora o último! Olho vivo!',
+    encerramento: 'Uhuu! Você completou os doze desafios! Deus cuidou de Daniel, e cuida de você também. Tem mais quiz te esperando. Vem!',
   },
   encerramento: 'Deus cuidou de Daniel, e cuida de você também! Até a próxima, amiguinho!',
   v2: {

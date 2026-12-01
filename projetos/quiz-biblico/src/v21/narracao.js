@@ -27,6 +27,8 @@ const PARTES = {
   v21_p10_pergunta: { partes: 5, pausas: [0.5, 0.8, 0.9, 0.9] },
   v21_p11_pergunta: TRES_OPCOES,
   v21_p12_pergunta: TRES_OPCOES,
+  v21_p13_pergunta: { partes: 5, pausas: [0.5, 0.9, 1.0, 1.0] },
+  v21_p14_pergunta: TRES_OPCOES,
 };
 
 function falas() {
@@ -41,6 +43,8 @@ function falas() {
   lista.push({ id: 'v21_encerramento', texto: roteiro.encerramento, tipo: 'fala' });
   // versão 2 (padrão novo): falas a mais, gravadas na mesma pasta
   if (roteiro.v2) for (const [k, texto] of Object.entries(roteiro.v2)) lista.push({ id: `v21_v2_${k}`, texto, tipo: 'fala' });
+  // versão 2 de 30/11/2026 (regra de variação)
+  for (const [k, texto] of Object.entries(roteiro.r2 || {})) lista.push({ id: `v21_r2_${k}`, texto, tipo: 'fala' });
   for (const [k, texto] of Object.entries(roteiro.shorts || {})) lista.push({ id: `v21_s_${k}`, texto, tipo: 'fala' });
   return lista.map((f) => Object.assign(f, PARTES[f.id] || {}));
 }

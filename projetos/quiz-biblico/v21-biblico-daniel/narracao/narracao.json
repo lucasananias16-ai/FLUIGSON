@@ -401,6 +401,111 @@
       "texto": "Acertou as três? Tenta de novo!",
       "dur": 2.607,
       "estilo": "animada"
+    },
+    "v21_p13_mostrar": {
+      "texto": "Olhe bem: o rei, o anjo e o leãozinho.",
+      "dur": 3.6,
+      "estilo": "animada"
+    },
+    "v21_p13_pergunta": {
+      "texto": "Eita! Um deles sumiu! Quem saiu de fininho? O rei... o anjo... ou o leãozinho?",
+      "dur": 9.07,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.06
+        },
+        {
+          "ini": 2.56,
+          "fim": 3.9
+        },
+        {
+          "ini": 4.8,
+          "fim": 5.36
+        },
+        {
+          "ini": 6.36,
+          "fim": 7.07
+        },
+        {
+          "ini": 8.07,
+          "fim": 9.07
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v21_p13_resposta": {
+      "texto": "O leãozinho! Foi tirar um cochilo!",
+      "dur": 3.1,
+      "estilo": "animada"
+    },
+    "v21_p14_pergunta": {
+      "texto": "De quem é essa sombra? Do rei... do leão... ou do anjo?",
+      "dur": 6.62,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.45
+        },
+        {
+          "ini": 2.35,
+          "fim": 3.04
+        },
+        {
+          "ini": 4.04,
+          "fim": 4.79
+        },
+        {
+          "ini": 5.79,
+          "fim": 6.62
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v21_p14_resposta": {
+      "texto": "Do leão! Olha a juba dele!",
+      "dur": 2.43,
+      "estilo": "animada"
+    },
+    "v21_r2_p1_pergunta": {
+      "texto": "Psiu! Tem um leão dormindo! Qual é? Aponta pra ele!",
+      "dur": 4.9,
+      "estilo": "animada"
+    },
+    "v21_r2_p1_resposta": {
+      "texto": "Achou! Olha o soninho dele!",
+      "dur": 2.361,
+      "estilo": "animada"
+    },
+    "v21_r2_gancho": {
+      "texto": "Boa! Tem mais onze. Preparado?",
+      "dur": 3.33,
+      "estilo": "animada"
+    },
+    "v21_r2_p5_pergunta": {
+      "texto": "Opa! O leãozinho se escondeu! Cadê ele?",
+      "dur": 3.57,
+      "estilo": "animada"
+    },
+    "v21_r2_metade": {
+      "texto": "Já foi metade! Os leões estão torcendo por você!",
+      "dur": 3.13,
+      "estilo": "animada"
+    },
+    "v21_r2_p8_resposta": {
+      "texto": "No número dois! O anjo não escapa de você!",
+      "dur": 4.05,
+      "estilo": "animada"
+    },
+    "v21_r2_ultimo": {
+      "texto": "Agora o último! Olho vivo!",
+      "dur": 2.66,
+      "estilo": "animada"
+    },
+    "v21_r2_encerramento": {
+      "texto": "Uhuu! Você completou os doze desafios! Deus cuidou de Daniel, e cuida de você também. Tem mais quiz te esperando. Vem!",
+      "dur": 8.499,
+      "estilo": "animada"
     }
   }
 }
