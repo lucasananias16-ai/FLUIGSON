@@ -1,0 +1,276 @@
+1
+00:00:00,340 --> 00:00:02,440
+Olha quantas meias de Natal!
+
+2
+00:00:02,840 --> 00:00:04,000
+Conta comigo!
+
+3
+00:00:04,080 --> 00:00:05,250
+Um...
+
+4
+00:00:05,330 --> 00:00:06,530
+dois...
+
+5
+00:00:06,890 --> 00:00:08,090
+três...
+
+6
+00:00:08,500 --> 00:00:09,700
+quatro...
+
+7
+00:00:10,080 --> 00:00:11,280
+cinco!
+
+8
+00:00:11,860 --> 00:00:13,850
+Cinco meias! Muito bem!
+
+9
+00:00:15,333 --> 00:00:19,193
+Isso! É véspera de Natal. Vem brincar!
+
+10
+00:00:20,700 --> 00:00:22,280
+Qual meia é a maior?
+
+11
+00:00:22,930 --> 00:00:24,130
+A da esquerda...
+
+12
+00:00:24,870 --> 00:00:26,070
+ou a da direita?
+
+13
+00:00:33,120 --> 00:00:35,620
+A da esquerda! Que meião!
+
+14
+00:00:38,340 --> 00:00:42,240
+Ih! O biscoito sumiu! Cadê ele?
+
+15
+00:00:54,480 --> 00:00:57,400
+Achou! Ele estava atrás da poltrona!
+
+16
+00:00:57,600 --> 00:00:59,150
+Que biscoito levado!
+
+17
+00:01:02,050 --> 00:01:04,110
+O Papai Noel chega com fome!
+
+18
+00:01:04,360 --> 00:01:06,100
+O que a gente deixa para ele?
+
+19
+00:01:06,750 --> 00:01:08,380
+O leite com biscoito...
+
+20
+00:01:09,130 --> 00:01:10,330
+o sapato...
+
+21
+00:01:10,780 --> 00:01:11,980
+ou a pedra?
+
+22
+00:01:23,970 --> 00:01:26,870
+O leite com biscoito! Que delícia!
+
+23
+00:01:29,783 --> 00:01:30,983
+Olhe a fila!
+
+24
+00:01:31,063 --> 00:01:32,373
+O que vem depois?
+
+25
+00:01:33,023 --> 00:01:34,223
+A vela...
+
+26
+00:01:34,713 --> 00:01:35,913
+o presente...
+
+27
+00:01:36,543 --> 00:01:37,743
+ou o sino?
+
+28
+00:01:49,693 --> 00:01:52,843
+O sino! Vela, sino, vela, sino!
+
+29
+00:01:55,540 --> 00:01:58,630
+Uma destas meias é diferente! Qual é?
+
+30
+00:02:10,860 --> 00:02:13,990
+A de bolinhas! As outras são lisas!
+
+31
+00:02:16,067 --> 00:02:19,607
+Metade! Falta pouco
+pro Papai Noel chegar!
+
+32
+00:02:21,650 --> 00:02:23,570
+O que a gente veste para dormir?
+
+33
+00:02:24,220 --> 00:02:25,420
+O pijama...
+
+34
+00:02:26,080 --> 00:02:27,280
+o casaco...
+
+35
+00:02:27,910 --> 00:02:29,110
+ou a bermuda?
+
+36
+00:02:41,300 --> 00:02:43,820
+O pijama! Bem quentinho!
+
+37
+00:02:46,750 --> 00:02:48,720
+De quem é essa sombra?
+
+38
+00:02:49,370 --> 00:02:50,570
+Do sino...
+
+39
+00:02:51,140 --> 00:02:52,340
+da meia...
+
+40
+00:02:52,800 --> 00:02:54,000
+ou da vela?
+
+41
+00:03:06,020 --> 00:03:08,950
+Da meia! A meia de Natal!
+
+42
+00:03:11,850 --> 00:03:14,210
+O que não combina com a noite de Natal?
+
+43
+00:03:14,860 --> 00:03:16,060
+A vela...
+
+44
+00:03:16,590 --> 00:03:17,880
+o guarda-sol...
+
+45
+00:03:18,630 --> 00:03:19,830
+ou o sino?
+
+46
+00:03:31,890 --> 00:03:34,120
+O guarda-sol! Ha ha!
+
+47
+00:03:34,330 --> 00:03:35,970
+De noite não tem sol!
+
+48
+00:03:38,933 --> 00:03:40,773
+Olhe bem onde a meia está.
+
+49
+00:03:45,783 --> 00:03:47,903
+As cartas trocaram de lugar!
+
+50
+00:03:48,153 --> 00:03:49,493
+Onde está a meia?
+
+51
+00:03:50,043 --> 00:03:51,243
+No um...
+
+52
+00:03:51,563 --> 00:03:52,763
+no dois...
+
+53
+00:03:53,303 --> 00:03:54,503
+ou no três?
+
+54
+00:04:06,603 --> 00:04:09,803
+No número três! Essa meia não te engana!
+
+55
+00:04:12,717 --> 00:04:14,367
+Quando o Papai Noel chega?
+
+56
+00:04:15,017 --> 00:04:16,217
+De manhã...
+
+57
+00:04:16,767 --> 00:04:17,967
+de tarde...
+
+58
+00:04:18,527 --> 00:04:19,727
+ou de noite?
+
+59
+00:04:31,707 --> 00:04:35,167
+De noite! Quando todo
+mundo está dormindo!
+
+60
+00:04:37,233 --> 00:04:41,003
+Agora a surpresa: vamos
+deixar a sala quentinha!
+
+61
+00:04:43,017 --> 00:04:45,027
+O que está faltando na lareira?
+
+62
+00:04:45,677 --> 00:04:46,877
+A neve...
+
+63
+00:04:47,367 --> 00:04:48,567
+a flor...
+
+64
+00:04:48,997 --> 00:04:50,197
+ou o fogo?
+
+65
+00:05:02,277 --> 00:05:05,597
+O fogo! Agora a sala fica quentinha!
+
+66
+00:05:08,407 --> 00:05:11,947
+Uhuu! Você completou os doze desafios!
+
+67
+00:05:12,257 --> 00:05:15,017
+Agora é hora de dormir,
+que o Papai Noel já vem.
+
+68
+00:05:15,577 --> 00:05:18,717
+Boa noite! Volta amanhã
+pra brincar mais!
