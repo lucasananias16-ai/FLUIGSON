@@ -9,7 +9,7 @@ Esta versão troca a que está no Studio: abre no leão dorminhoco, tem outra or
 | Descrição e tags | do `v21_v2_titulo_descricao_tags.txt` (primeiro parágrafo novo e capítulos na ordem nova) |
 | Miniatura | `v21_v2_thumbnail.png` ("QUAL DORME?", fundo verde). É **uma só**: não usar o "Testar e comparar" |
 | Legendas | `legendas/v21_daniel_e_os_leoes_v2.srt` |
-| Playlist | Quiz Bíblico (a mesma do antigo) |
+| Playlist | Quiz Bíblico Infantil (a mesma do antigo) |
 | Agendamento | **sexta-feira, 04/12/2026, às 16h** (horário de São Paulo) |
 
 ## Ordem para trocar sem risco
