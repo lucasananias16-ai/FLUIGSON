@@ -274,6 +274,21 @@
       "texto": "A última! Quantos passarinhos?",
       "dur": 2.53,
       "estilo": "animada"
+    },
+    "s5p_q1": {
+      "texto": "Quantos pinguins? Conte rápido!",
+      "dur": 2.17,
+      "estilo": "animada"
+    },
+    "s5p_q2": {
+      "texto": "E quantos ursos-polares?",
+      "dur": 1.8,
+      "estilo": "animada"
+    },
+    "s5p_q3": {
+      "texto": "A última! Quantos presentes?",
+      "dur": 2.66,
+      "estilo": "animada"
     }
   }
 }

@@ -427,6 +427,55 @@ const SHORTS = [
       tags: ['quiz infantil', 'de quem é a sombra', 'polo norte', 'animais do frio', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
     },
   },
+  {
+    // S3 · qual é o maior? (o Natal no Polo Norte, que abre com essa pergunta na versão 3)
+    id: 'v20_short5',
+    pasta: 'v20-natal-polo-norte',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const pl = require('../art/polo');
+      const tres = (arte, escalas, certa, fundo, fundoOpc) => ({ painel: 'texto', texto: '?', fundo, opcoes: escalas.map((e, i) => ({ arte, escala: e, fundo: fundoOpc, certa: i === certa })) });
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s3m_q1', 's3_e_agora', 's3_ultima'], r: ['s3m_r1', 's3m_r2', 's3m_r3'], fim: 's3_fim' },
+        fundo: fundos.neve,
+        tutiOpts: { gorro: true },
+        perguntas: [tres(pl.ursoPolar, [0.6, 0.78, 1], 2, '#E4DAFB', '#CFE6FF'), tres(pl.pinguim, [1, 0.6, 0.78], 0, '#CFE6FF', '#FFD9E4'), tres(pl.iglu, [0.78, 1, 0.62], 1, '#FFD9E4', '#CFF1E0')],
+      });
+    },
+    textos: {
+      titulo: 'Qual é o maior? 🐻‍❄️ Acerta as 3? #shorts',
+      descricao: 'Urso-polar, pinguim e iglu: qual é o maior? Você tem 3 segundos! 🐧\n\nQuiz completo: Quiz de Natal para Crianças 🐧 O Natal no Polo Norte (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'qual é o maior', 'grande e pequeno', 'polo norte', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
+  {
+    // S5 · conte rápido! (o Natal no Polo Norte)
+    id: 'v20_short6',
+    pasta: 'v20-natal-polo-norte',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const pl = require('../art/polo');
+      const objetos = require('../art/objetos');
+      const nums = (lista, certo, fundo) => lista.map((x) => ({ texto: String(x), fundo, certa: x === certo }));
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s5p_q1', 's5p_q2', 's5p_q3'], r: ['s5_r1', 's5_r2', 's5_r3'], fim: 's3_fim' },
+        fundo: fundos.neve,
+        tutiOpts: { gorro: true },
+        perguntas: [
+          { painel: 'contar', arte: pl.pinguim, n: 3, fundo: '#CFE6FF', opcoes: nums([2, 3, 4], 3, '#FFF1B8') },
+          { painel: 'contar', arte: pl.ursoPolar, n: 4, fundo: '#E4DAFB', opcoes: nums([4, 5, 3], 4, '#CFF1E0') },
+          { painel: 'contar', arte: objetos.presente, n: 5, fundo: '#CFF1E0', opcoes: nums([3, 4, 5], 5, '#FFD9E4') },
+        ],
+      });
+    },
+    textos: {
+      titulo: 'Conte rápido! 🐧 Acerta as 3? #shorts',
+      descricao: 'Pinguins, ursos-polares e presentes: conte rápido em 3 segundos! 🐧\n\nQuiz completo: Quiz de Natal para Crianças 🐧 O Natal no Polo Norte (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'contar até 5', 'números para crianças', 'polo norte', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
   // ---- Shorts nativos "3 em 1" (padrão de Shorts v2, 23/11/2026): um formato por dia, em rodízio ----
   {
     // S1 · qual é o diferente?

@@ -54,6 +54,10 @@ const FALAS = [
   { id: 's5o_q1', texto: 'Quantas ovelhinhas? Conte comigo!', tipo: 'fala' },
   { id: 's5o_q2', texto: 'E quantas flores?', tipo: 'fala' },
   { id: 's5o_q3', texto: 'A última! Quantos passarinhos?', tipo: 'fala' },
+  // Vídeo 20 · o Natal no Polo Norte (conte rápido)
+  { id: 's5p_q1', texto: 'Quantos pinguins? Conte rápido!', tipo: 'fala' },
+  { id: 's5p_q2', texto: 'E quantos ursos-polares?', tipo: 'fala' },
+  { id: 's5p_q3', texto: 'A última! Quantos presentes?', tipo: 'fala' },
   // S3 · qual é o maior?
   { id: 's3m_q1', texto: 'Qual é o maior? Rápido!', tipo: 'fala' },
   { id: 's3m_r1', texto: 'O da direita!', tipo: 'fala' },
