@@ -11,6 +11,7 @@ const cr = require('../art/criacao');
 const dn = require('../art/daniel');
 const ceia = require('../art/ceia');
 const sala = require('../art/sala');
+const floresta = require('../art/floresta');
 const objetos = require('../art/objetos');
 
 const MENTA = '#CFF1E0';
@@ -110,6 +111,17 @@ module.exports = [
       { id: 'manha', rotulo: 'De manhã', arte: vp.horaDe('manha'), fundo: PESSEGO },
       { id: 'tarde', rotulo: 'De tarde', arte: vp.horaDe('tarde'), fundo: CEU },
       { id: 'noite', rotulo: 'De noite', arte: vp.horaDe('noite'), fundo: LILAS, certa: true },
+    ],
+  },
+  // ---- só na versão 2 (regra de variação de 30/11/2026): o guarda-sol no lugar da boia
+  {
+    n: 13,
+    tipo: 'intruso',
+    texto: 'O que não combina?',
+    opcoes: [
+      { id: 'vela', rotulo: 'Vela', arte: vela, fundo: PESSEGO },
+      { id: 'guardasol', rotulo: 'Guarda-sol', arte: floresta.guardaSol, fundo: CEU, certa: true },
+      { id: 'sino', rotulo: 'Sino', arte: sala.sino, fundo: LILAS },
     ],
   },
 ];

@@ -30,7 +30,21 @@ module.exports = {
       resposta: 'No número três! Você tem olho bom!',
     },
     11: { pergunta: 'O que a gente veste para dormir? O pijama... o casaco... ou a bermuda?', resposta: 'O pijama! Bem quentinho!' },
-    12: { pergunta: 'Quando o Papai Noel chega? De manhã... de tarde... ou de noite?', resposta: 'De noite! Quando todo mundo está dormindo!' },
+    12: { pergunta: 'Quando o Papai Noel chega? De manhã... de tarde... ou de noite?', resposta: 'De noite! Quando todo mundo está dormindo!' },    // só na versão 2 (regra de variação de 30/11/2026): o intruso com o guarda-sol no lugar da boia
+    13: { pergunta: 'O que não combina com a noite de Natal? A vela... o guarda-sol... ou o sino?', resposta: 'O guarda-sol! Ha ha! De noite não tem sol!' },
+  },
+  // versão 2: número de dentro → número na tela (o 9 antigo, da boia, virou o 13)
+  ordemV2: { 2: 1, 6: 2, 1: 3, 3: 4, 8: 5, 7: 6, 11: 7, 4: 8, 13: 9, 10: 10, 12: 11, 5: 12 },
+  // versão 2: falas novas; `p<número na tela>_...` troca a fala daquele desafio
+  r2: {
+    p1_pergunta: 'Olha quantas meias de Natal! Conta comigo!',
+    gancho: 'Isso! É véspera de Natal. Vem brincar!',
+    p3_pergunta: 'Ih! O biscoito sumiu! Cadê ele?',
+    p6_resposta: 'A de bolinhas! As outras são lisas!',
+    metade: 'Metade! Falta pouco pro Papai Noel chegar!',
+    p10_resposta: 'No número três! Essa meia não te engana!',
+    ultimo: 'Agora a surpresa: vamos deixar a sala quentinha!',
+    encerramento: 'Uhuu! Você completou os doze desafios! Agora é hora de dormir, que o Papai Noel já vem. Boa noite! Volta amanhã pra brincar mais!',
   },
   encerramento: 'Agora é hora de dormir, que o Papai Noel já vem! Feliz Natal, amiguinho!',
   v2: {

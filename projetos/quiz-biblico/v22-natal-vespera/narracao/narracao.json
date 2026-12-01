@@ -366,6 +366,74 @@
       "texto": "Uhuu! Você completou os doze desafios! Agora é hora de dormir, que o Papai Noel já vem. Vem jogar o próximo quiz comigo!",
       "dur": 10.16,
       "estilo": "animada"
+    },
+    "v22_p13_pergunta": {
+      "texto": "O que não combina com a noite de Natal? A vela... o guarda-sol... ou o sino?",
+      "dur": 7.6,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.11
+        },
+        {
+          "ini": 3.01,
+          "fim": 3.74
+        },
+        {
+          "ini": 4.74,
+          "fim": 5.78
+        },
+        {
+          "ini": 6.78,
+          "fim": 7.6
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v22_p13_resposta": {
+      "texto": "O guarda-sol! Ha ha! De noite não tem sol!",
+      "dur": 3.92,
+      "estilo": "animada"
+    },
+    "v22_r2_p1_pergunta": {
+      "texto": "Olha quantas meias de Natal! Conta comigo!",
+      "dur": 3.53,
+      "estilo": "animada"
+    },
+    "v22_r2_gancho": {
+      "texto": "Isso! É véspera de Natal. Vem brincar!",
+      "dur": 3.75,
+      "estilo": "animada"
+    },
+    "v22_r2_p3_pergunta": {
+      "texto": "Ih! O biscoito sumiu! Cadê ele?",
+      "dur": 3.74,
+      "estilo": "animada"
+    },
+    "v22_r2_p6_resposta": {
+      "texto": "A de bolinhas! As outras são lisas!",
+      "dur": 2.979,
+      "estilo": "animada"
+    },
+    "v22_r2_metade": {
+      "texto": "Metade! Falta pouco pro Papai Noel chegar!",
+      "dur": 3.41,
+      "estilo": "animada"
+    },
+    "v22_r2_p10_resposta": {
+      "texto": "No número três! Essa meia não te engana!",
+      "dur": 3.04,
+      "estilo": "animada"
+    },
+    "v22_r2_ultimo": {
+      "texto": "Agora a surpresa: vamos deixar a sala quentinha!",
+      "dur": 3.61,
+      "estilo": "animada"
+    },
+    "v22_r2_encerramento": {
+      "texto": "Uhuu! Você completou os doze desafios! Agora é hora de dormir, que o Papai Noel já vem. Boa noite! Volta amanhã pra brincar mais!",
+      "dur": 10.171,
+      "estilo": "animada"
     }
   }
 }

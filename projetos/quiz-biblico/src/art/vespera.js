@@ -12,14 +12,16 @@ const { tuti } = require('../tuti');
 
 // ------------------------------------------------------------ desenhos de card (prancheta 1000 x 1000)
 /** Meia de Natal; `cor` é a cor da meia (a boca é branca). */
-function meiaCor(cor = '#E25A52', escuro = '#C2443D') {
+function meiaCor(cor = '#E25A52', escuro = '#C2443D', { bolinhas = false } = {}) {
   const forma = 'M360 220 L640 220 L640 600 C640 700 700 740 780 780 C860 830 800 920 700 910 C580 900 480 840 420 760 C370 690 360 640 360 560Z';
   return () =>
     shadow(560, 922, 300) +
     P(forma, cor) +
     P('M420 760 C400 700 420 660 470 640 C520 700 520 780 470 830Z', '#FFFFFF', { sw: o(0.7) }) +
     P('M690 905 C640 860 660 790 720 760 C800 790 840 850 800 890Z', '#FFFFFF', { sw: o(0.7) }) +
-    L('M380 400 L620 400 M380 480 L620 480', { color: escuro, sw: o(1.6) }) +
+    (bolinhas
+      ? [[430, 340], [560, 330], [500, 430], [420, 520], [570, 530], [520, 640], [600, 720], [690, 820]].map(([x, y]) => Ci(x, y, 34, '#FFFFFF', { sw: 0 })).join('')
+      : L('M380 400 L620 400 M380 480 L620 480', { color: escuro, sw: o(1.6) })) +
     R(330, 150, 340, 120, 40, '#FFFFFF') +
     L('M390 200 Q500 180 610 200', { color: '#E3DDF2', sw: o(0.8) }) +
     tube('M500 150 L500 90', 10, '#8F5A2E');

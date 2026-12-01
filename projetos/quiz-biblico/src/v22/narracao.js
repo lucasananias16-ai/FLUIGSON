@@ -27,6 +27,7 @@ const PARTES = {
   v22_p10_pergunta: { partes: 5, pausas: [0.5, 0.8, 0.9, 0.9] },
   v22_p11_pergunta: TRES_OPCOES,
   v22_p12_pergunta: TRES_OPCOES,
+  v22_p13_pergunta: TRES_OPCOES,
 };
 
 function falas() {
@@ -42,6 +43,8 @@ function falas() {
   // versão 2 (padrão novo): falas a mais, gravadas na mesma pasta
   if (roteiro.v2) for (const [k, texto] of Object.entries(roteiro.v2)) lista.push({ id: `v22_v2_${k}`, texto, tipo: 'fala' });
   for (const [k, texto] of Object.entries(roteiro.shorts || {})) lista.push({ id: `v22_s_${k}`, texto, tipo: 'fala' });
+  // versão 2 de 30/11/2026 (regra de variação)
+  for (const [k, texto] of Object.entries(roteiro.r2 || {})) lista.push({ id: `v22_r2_${k}`, texto, tipo: 'fala' });
   return lista.map((f) => Object.assign(f, PARTES[f.id] || {}));
 }
 
