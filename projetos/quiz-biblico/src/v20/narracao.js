@@ -17,6 +17,7 @@ const roteiro = require('./roteiro');
 const ROOT = path.resolve(__dirname, '..', '..');
 const TRES_OPCOES = { partes: 4, pausas: [0.9, 1.0, 1.0] };
 const PARTES = {
+  v20_v3_contagem: { partes: 4, pausas: [0.85, 0.85, 0.85], minParte: 0.15 },
   v20_p2_contagem: { partes: 5, pausas: [0.85, 0.85, 0.85, 0.85], minParte: 0.15 },
   v20_p3_pergunta: { partes: 5, pausas: [0.5, 0.9, 1.0, 1.0] }, // duas frases e as três opções
   v20_p4_pergunta: TRES_OPCOES,
@@ -41,6 +42,7 @@ function falas() {
   lista.push({ id: 'v20_encerramento', texto: roteiro.encerramento, tipo: 'fala' });
   // versão 2 (padrão novo): falas a mais, gravadas na mesma pasta
   if (roteiro.v2) for (const [k, texto] of Object.entries(roteiro.v2)) lista.push({ id: `v20_v2_${k}`, texto, tipo: 'fala' });
+  for (const [k, texto] of Object.entries(roteiro.v3 || {})) lista.push({ id: `v20_v3_${k}`, texto, tipo: 'fala' });
   for (const [k, texto] of Object.entries(roteiro.shorts)) lista.push({ id: `v20_s_${k}`, texto, tipo: 'fala' });
   return lista.map((f) => Object.assign(f, PARTES[f.id] || {}));
 }

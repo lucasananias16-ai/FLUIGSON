@@ -91,7 +91,7 @@ const comNeve = (opts = {}) => {
  * pinguim passa correndo e se esconde, a Tuti pula e pede ajuda; a contagem
  * é de 5 s e, depois da resposta, vem o gancho dos 12 desafios.
  */
-function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } = {}) {
+function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false, num = null } = {}) {
   const d = desafio(1);
   const m = manifesto();
   const fq = v2 ? m.v20_v2_p1_pergunta : m.v20_p1_pergunta;
@@ -160,7 +160,7 @@ function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } =
   const css = P.cssBase() + CSS_ANEL;
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.cenaAchar()}<g id="neveF"></g></svg>` +
-    P.bannerHtml(d.n, d.texto) +
+    P.bannerHtml(num || d.n, d.texto) +
     anelSvg(arvore.x, arvore.y - 340, 200, 200) +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
@@ -217,13 +217,16 @@ function criarAchar({ tGlobal0 = 0, entrada = null, saida = null, v2 = false } =
 // =====================================================================
 // 2 · Contar as renas
 // =====================================================================
-function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+/** `num`: número na tela (versão 3); `v3`: conta só 4 peixinhos, com as falas da versão 3. */
+function criarContar({ tGlobal0 = 0, entrada = null, saida = null, num = null, v3 = false } = {}) {
   const d = desafio(2);
   const m = manifesto();
   const fq = m.v20_p2_pergunta;
-  const fc = m.v20_p2_contagem;
-  const fr = m.v20_p2_resposta;
-  const PX = noel.RENAS_X; // centro de cada rena (ver noel.cenaRenas)
+  const idC = v3 ? 'v20_v3_contagem' : 'v20_p2_contagem';
+  const idR = v3 ? 'v20_v3_p2_resposta' : 'v20_p2_resposta';
+  const fc = m[idC];
+  const fr = m[idR];
+  const PX = v3 ? noel.RENAS_X.slice(0, 4) : noel.RENAS_X; // centro de cada peixinho (ver noel.cenaRenas)
   const LY = PX.map((_, i) => 740 + (i % 2 ? 20 : 0)); // o número fica em cima do peixinho
   const GRANDE = { x: 1160, y: 560 }; // o 5 grandão do final
   const NOTAS = [523.25, 587.33, 659.25, 698.46, 783.99]; // dó, ré, mi, fá, sol
@@ -245,8 +248,8 @@ function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   sons.push({ t: T.festa, tipo: 'acerto', ganho: 0.55 }, { t: T.saida, tipo: 'sopro', ganho: 0.4 });
   const itens = [
     { t: T.pergunta, id: 'v20_p2_pergunta', dur: fq.dur },
-    { t: T.conta, id: 'v20_p2_contagem', dur: fc.dur },
-    { t: T.resposta, id: 'v20_p2_resposta', dur: fr.dur },
+    { t: T.conta, id: idC, dur: fc.dur },
+    { t: T.resposta, id: idR, dur: fr.dur },
   ];
   const falas = itens.map(({ t, id }) => ({ t, id }));
   const fala = vozes(itens);
@@ -264,7 +267,7 @@ function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const css = P.cssBase() + CSS_ANEL;
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.cenaRenas()}<g id="neveF"></g></svg>` +
-    P.bannerHtml(d.n, d.texto) +
+    P.bannerHtml(num || d.n, d.texto) +
     `<svg id="extra" viewBox="0 0 1920 1080"></svg>` +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
@@ -295,6 +298,7 @@ function criarContar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
       marcas += `<g opacity="${f(some)}">${numero(PX.length, GRANDE.x, GRANDE.y - 10 * Math.sin((t - T.festa) * 2 * Math.PI * 0.9), 300 * Z.outBack(k5, 2), '#4DA3FF')}</g>`;
     }
     ops.push({ id: 'extra', html: marcas });
+    if (v3) ops.push({ id: 'p5', style: 'display:none' }); // na versão 3 são só quatro peixinhos
     ops.push({ id: 'timer', style: 'transform:scale(0)' });
     ops.push({ id: 'neveF', html: noel.flocos(tG) });
     ops.push({ id: 'tuti', html: tutiFrame(t, { track, fala, pulos, tGlobal: tG, gorro: true }) });
@@ -464,33 +468,44 @@ function criarSequencia(opts = {}) {
 // =====================================================================
 // 6 · Qual é o maior?
 // =====================================================================
-function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+/**
+ * `v3`: abre o vídeo (regra de 30/11/2026): os ursos já estão balançando no quadro 0, a pergunta é curta
+ * ("Qual é o grandão?"), a contagem é de 5 s e a resposta vem logo.
+ */
+function criarComparar({ tGlobal0 = 0, entrada = null, saida = null, num = null, v3 = false } = {}) {
   const d = desafio(6);
   const m = manifesto();
-  const fq = m.v20_p6_pergunta;
+  const idQ = v3 ? 'v20_v3_p1_pergunta' : 'v20_p6_pergunta';
+  const fq = m[idQ];
   const fr = m.v20_p6_resposta;
+  const CONTc = v3 ? 5 : CONT;
   // onde fica a régua de cada um na cena (ver noel.cenaComparar)
   // `NOEL` é o urso grande, à esquerda; `DUENDE` é o pequeno, à direita
   const NOEL = { x: noel.GRANDE.x - 300, topo: noel.CHAO - 360, chao: noel.CHAO };
   const DUENDE = { x: noel.PEQUENO.x + 150, topo: noel.CHAO - 165, chao: noel.CHAO };
   const ANEL = { x: noel.GRANDE.x, y: noel.CHAO - 190 };
 
-  const T = { banner: 0.1, selo: 0.35, pergunta: 1.2 };
-  T.noel = T.pergunta + fq.partes[1].ini - 0.12; // "o da esquerda...": o grande se mexe um instante antes
-  T.duende = T.pergunta + fq.partes[2].ini - 0.12; // "ou o da direita?": o pequeno pula
+  const T = v3 ? { banner: -0.4, selo: -0.2, pergunta: 0.3 } : { banner: 0.1, selo: 0.35, pergunta: 1.2 };
+  if (v3) {
+    T.duende = T.pergunta + 0.35; // "olha os ursos-polares": o pequeno pula
+    T.noel = T.pergunta + fq.dur - 1.0; // "qual é o grandão?": o grande se mexe
+  } else {
+    T.noel = T.pergunta + fq.partes[1].ini - 0.12; // "o da esquerda...": o grande se mexe um instante antes
+    T.duende = T.pergunta + fq.partes[2].ini - 0.12; // "ou o da direita?": o pequeno pula
+  }
   T.fimPergunta = T.pergunta + fq.dur;
-  T.contagem = T.fimPergunta + 0.6;
-  T.revela = T.contagem + CONT + 0.1;
-  T.resposta = T.revela + 1.7;
+  T.contagem = T.fimPergunta + (v3 ? 0.4 : 0.6);
+  T.revela = T.contagem + CONTc + 0.1;
+  T.resposta = T.revela + (v3 ? 1.3 : 1.7);
   T.fimResposta = T.resposta + fr.dur;
   // "Mas o duendezinho ajuda muito!": começa a segunda frase
   const fr2 = temposPorPausas(wav('v20_p6_resposta'), emFrases(fr.texto))[1];
   T.mas = T.resposta + fr2.ini;
-  T.saida = T.fimResposta + 0.9;
+  T.saida = T.fimResposta + (v3 ? 0.5 : 0.9);
   const dur = T.saida + 0.75;
 
-  const sons = [{ t: T.selo, tipo: 'plim', ganho: 0.5 }]
-    .concat(P.sonsContagem(T, CONT))
+  const sons = [v3 ? { t: 0.02, tipo: 'pouso', ganho: 0.45 } : { t: T.selo, tipo: 'plim', ganho: 0.5 }]
+    .concat(P.sonsContagem(T, CONTc))
     .concat([
       { t: T.duende, tipo: 'pouso', ganho: 0.24 },
       { t: T.noel, tipo: 'pouso', ganho: 0.4 },
@@ -498,7 +513,7 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
       { t: T.saida, tipo: 'sopro', ganho: 0.4 },
     ]);
   const itens = [
-    { t: T.pergunta, id: 'v20_p6_pergunta', dur: fq.dur },
+    { t: T.pergunta, id: idQ, dur: fq.dur },
     { t: T.resposta, id: 'v20_p6_resposta', dur: fr.dur },
   ];
   const falas = itens.map(({ t, id }) => ({ t, id }));
@@ -506,9 +521,9 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
 
   const track = P.pensando(
     [
-      { t: 0, pose: P.OLHANDO },
-      { t: T.pergunta - 0.3, pose: 'perguntando', dur: 0.45 },
-      { t: T.duende - 0.35, pose: P.APONTANDO, dur: 0.45 },
+      { t: 0, pose: v3 ? P.APONTANDO : P.OLHANDO },
+      { t: Math.max(0.01, T.pergunta - 0.3), pose: v3 ? P.APONTANDO : 'perguntando', dur: 0.45 },
+      { t: v3 ? T.noel - 0.2 : T.duende - 0.35, pose: v3 ? 'perguntando' : P.APONTANDO, dur: 0.45 },
       { t: T.fimPergunta + 0.15, pose: P.PENSANDO, dur: 0.5 },
     ],
     T
@@ -518,12 +533,13 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   track.push({ t: T.mas, pose: P.FELIZ, dur: 0.6 });
   track.push({ t: T.saida, pose: P.OLHANDO, dur: 0.5 });
   const pulos = [{ t: T.revela + 0.95, n: 2, altura: 74, periodo: 0.44 }];
+  if (v3) pulos.unshift({ t: 0.02, n: 1, altura: 50, periodo: 0.42 }); // a Tuti já pula no quadro 0
 
   kit.resetIds();
   const css = P.cssBase({ timer: { x: 1780, y: 330 } }) + CSS_ANEL;
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.cenaComparar()}<g id="neveF"></g></svg>` +
-    P.bannerHtml(d.n, d.texto) +
+    P.bannerHtml(num || d.n, d.texto) +
     anelSvg(ANEL.x, ANEL.y, 300, 330) +
     `<svg id="extra" viewBox="0 0 1920 1080"></svg>` +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
@@ -549,10 +565,12 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
 
     // cada um se mexe quando a Tuti fala o nome dele
     const kO = Z.bump(Z.prog(t, T.duende, 0.5));
-    ops.push(grupo('ov', { dy: -34 * kO }));
+    // na versão 3 os dois ursos balançam desde o quadro 0, até a resposta
+    const bal = v3 ? 1 - Z.prog(t, T.revela, 0.3) : 0;
+    ops.push(grupo('ov', { dy: -34 * kO - 12 * bal * Math.abs(Math.sin(t * 2 * Math.PI * 0.9)), rot: 3 * bal * Math.sin(t * 2 * Math.PI * 0.9) }));
     const kC = Z.bump(Z.prog(t, T.noel, 0.55));
     const cresce = 0.035 * Z.outBack(Z.prog(t, T.revela + 0.8, 0.6), 2.2); // na resposta, o Papai Noel "cresce"
-    ops.push(grupo('ca', { sc: 1 + 0.03 * kC + cresce, dy: -6 * kC }));
+    ops.push(grupo('ca', { sc: 1 + 0.03 * kC + cresce, dy: -6 * kC - 8 * bal * Math.abs(Math.sin(t * 2 * Math.PI * 0.7 + 1)), rot: -2 * bal * Math.sin(t * 2 * Math.PI * 0.7 + 1) }));
     ops.push(opsAnel(t, T.revela + 0.3, 2.4, ANEL.x, ANEL.y, 0.018));
     ops.push({ id: 'neveF', html: noel.flocos(tG) });
 
@@ -561,7 +579,7 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
     const kR = Z.outCubic(Z.prog(t, T.revela + 0.5, 1.0));
     ops.push({ id: 'extra', html: kR > 0 ? `<g opacity="${f(some)}">${regua(DUENDE.x, DUENDE, kR, '#4DA3FF', 30)}${regua(NOEL.x, NOEL, kR, '#FFD23F')}</g>` : '' });
 
-    ops.push(...P.opsTimer(t, T, CONT));
+    ops.push(...P.opsTimer(t, T, CONTc));
     ops.push({ id: 'tuti', html: tutiFrame(t, { track, fala, pulos, tGlobal: tG, gorro: true }) });
     const vida = t - (T.revela + 0.95);
     let fx = '';
@@ -580,7 +598,7 @@ function criarComparar({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
 // =====================================================================
 // 7 · O diferente: três pinguins de cachecol azul e um de cachecol vermelho
 // =====================================================================
-function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null, num = null } = {}) {
   const d = desafio(7);
   const m = manifesto();
   const fq = m.v20_p7_pergunta;
@@ -610,7 +628,7 @@ function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const artes = X.map((_, i) => () => noel.pinguimCachecol(i === CERTO ? '#E25A52' : '#4DA3FF')());
   const enfeites = artes.map((fn, i) => `<svg id="e${i}" viewBox="0 0 1000 1000" style="position:absolute;left:${X[i] - 177}px;top:380px;width:340px;height:340px;transform:scale(0)">${kit.withOutline(6.5 / 0.34, fn)}</svg>`).join('');
   const css = P.cssBase() + CSS_ANEL;
-  const body = `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` + P.bannerHtml(d.n, d.texto) + enfeites + anelSvg(X[CERTO] - 7, 540, 175, 185) + `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
+  const body = `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` + P.bannerHtml(num || d.n, d.texto) + enfeites + anelSvg(X[CERTO] - 7, 540, 175, 185) + `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);
   function frame(t) {
     const tG = t + tGlobal0;
@@ -639,12 +657,12 @@ function criarDiferente({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
 // =====================================================================
 // 10 · Memória: onde está o presente?
 // =====================================================================
-function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
+function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null, num = null, idResposta = 'v20_p10_resposta' } = {}) {
   const d = desafio(10);
   const m = manifesto();
   const fm = m.v20_p10_mostrar;
   const fq = m.v20_p10_pergunta; // partes: aviso, pergunta, "no um", "no dois", "no três"
-  const fr = m.v20_p10_resposta;
+  const fr = m[idResposta];
   const CARD = P.CARD;
   const SX = [432, 920, 1408];
   const CY = 232;
@@ -695,7 +713,7 @@ function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const itens = [
     { t: T.mostrar, id: 'v20_p10_mostrar', dur: fm.dur },
     { t: T.pergunta, id: 'v20_p10_pergunta', dur: fq.dur },
-    { t: T.resposta, id: 'v20_p10_resposta', dur: fr.dur },
+    { t: T.resposta, id: idResposta, dur: fr.dur },
   ];
   const falas = itens.map(({ t, id }) => ({ t, id }));
   const fala = vozes(itens);
@@ -740,7 +758,7 @@ function criarMemoria({ tGlobal0 = 0, entrada = null, saida = null } = {}) {
   const body =
     `<svg id="bg" viewBox="0 0 1920 1080">${noel.fundoNeve()}</svg>` +
     `<div id="burst">${P.raios()}</div>` +
-    P.bannerHtml(d.n, d.texto) +
+    P.bannerHtml(num || d.n, d.texto) +
     cardsHtml +
     `<div id="timer"></div><div id="tuti"></div><svg id="fx" viewBox="0 0 1920 1080"></svg><div id="fade"></div>`;
   const html = stageHtml(css, body);

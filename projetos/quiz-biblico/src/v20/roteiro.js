@@ -32,6 +32,20 @@ module.exports = {
     12: { pergunta: 'O que deixa o céu do Polo Norte colorido? O arco-íris... a aurora... ou os fogos?', resposta: 'A aurora! Verde e roxa, que lindo!' },
   },
   encerramento: 'Que passeio gelado e gostoso! Feliz Natal, amiguinho! Até a próxima!',
+  // Versão 3 (regra de variação de 30/11/2026): outra ordem, outra abertura, outro final e falas de ligação novas.
+  // `ordemV3`: número de dentro → número na tela.
+  ordemV3: { 6: 1, 2: 2, 7: 3, 3: 4, 4: 5, 9: 6, 8: 7, 5: 8, 11: 9, 10: 10, 12: 11, 1: 12 },
+  v3: {
+    p1_pergunta: 'Olha os ursos-polares! Qual é o grandão?',
+    gancho: 'Isso! Tem mais onze no gelo. Bora?',
+    contagem: 'Um... dois... três... quatro!',
+    p2_resposta: 'Quatro peixinhos! Que pescaria!',
+    quentinha: 'Opa! Agora uma bem quentinha!',
+    metade: 'Seis já foram! Tá indo bem demais!',
+    p10_resposta: 'No número um! Achou o pinguim de primeira!',
+    ultimo: 'Só falta um. Capricha!',
+    encerramento: 'Brrr! Que passeio gelado! Feliz Natal! Escolhe o próximo quiz!',
+  },
   // Shorts nativos (padrão de Shorts v2, 23/11/2026): "3 em 1" das sombras do Polo Norte
   shorts: {
     sombra_q1: 'De quem é essa sombra? Rápido!',

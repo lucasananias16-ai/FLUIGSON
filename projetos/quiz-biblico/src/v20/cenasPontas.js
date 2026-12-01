@@ -126,15 +126,16 @@ function criarAbertura({ tGlobal0 = 0, entrada = '#fff', saida = CEU } = {}) {
  * `v2`: padrão novo (19/11/2026). Festa maior por ter completado os 12, o
  * convite para o próximo quiz e uns 10 s finais com a Tuti dançando.
  */
-function criarEncerramento({ tGlobal0 = 0, entrada = CEU, saida = '#fff', v2 = false } = {}) {
-  const idFala = v2 ? 'v20_v2_encerramento' : 'v20_encerramento';
+function criarEncerramento({ tGlobal0 = 0, entrada = CEU, saida = '#fff', v2 = false, v3 = false } = {}) {
+  // `v3` (regra de 30/11/2026): o mesmo final da versão 2, com a fala nova
+  const idFala = v3 ? 'v20_v3_encerramento' : v2 ? 'v20_v2_encerramento' : 'v20_encerramento';
   const fa = falaDe(idFala);
   const arq = path.join(NARR, `${idFala}.wav`);
   const T = { fala: 1.3 }; // depois do sino de festa, para a primeira frase sair limpa
   T.fimFala = T.fala + fa.dur;
   const dur = T.fimFala + (v2 ? 10 : 3.2);
   // frases: que passeio gelado e gostoso | feliz Natal, amiguinho | até a próxima
-  const F = temposPorPausas(arq, emFrases(v2 ? roteiro.v2.encerramento : roteiro.encerramento), roteiro.cortes[idFala]).map((x) => ({ ini: T.fala + x.ini, fim: T.fala + x.fim }));
+  const F = temposPorPausas(arq, emFrases(v3 ? roteiro.v3.encerramento : v2 ? roteiro.v2.encerramento : roteiro.encerramento), roteiro.cortes[idFala]).map((x) => ({ ini: T.fala + x.ini, fim: T.fala + x.fim }));
   T.frases = F;
 
   const env = falaEnvelope(arq);

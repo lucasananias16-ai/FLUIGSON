@@ -401,6 +401,69 @@
       "texto": "Uhuu! Você completou os doze desafios! Feliz Natal, amiguinho! Vem jogar o próximo quiz comigo!",
       "dur": 7.223,
       "estilo": "animada"
+    },
+    "v20_v3_p1_pergunta": {
+      "texto": "Olha os ursos-polares! Qual é o grandão?",
+      "dur": 3.33,
+      "estilo": "animada"
+    },
+    "v20_v3_gancho": {
+      "texto": "Isso! Tem mais onze no gelo. Bora?",
+      "dur": 2.94,
+      "estilo": "animada"
+    },
+    "v20_v3_contagem": {
+      "texto": "Um... dois... três... quatro!",
+      "dur": 4.7,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.5
+        },
+        {
+          "ini": 1.35,
+          "fim": 2.01
+        },
+        {
+          "ini": 2.86,
+          "fim": 3.5
+        },
+        {
+          "ini": 4.35,
+          "fim": 4.7
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v20_v3_p2_resposta": {
+      "texto": "Quatro peixinhos! Que pescaria!",
+      "dur": 2.825,
+      "estilo": "animada"
+    },
+    "v20_v3_quentinha": {
+      "texto": "Opa! Agora uma bem quentinha!",
+      "dur": 2.51,
+      "estilo": "animada"
+    },
+    "v20_v3_metade": {
+      "texto": "Seis já foram! Tá indo bem demais!",
+      "dur": 2.777,
+      "estilo": "animada"
+    },
+    "v20_v3_p10_resposta": {
+      "texto": "No número um! Achou o pinguim de primeira!",
+      "dur": 3.18,
+      "estilo": "animada"
+    },
+    "v20_v3_ultimo": {
+      "texto": "Só falta um. Capricha!",
+      "dur": 2.45,
+      "estilo": "animada"
+    },
+    "v20_v3_encerramento": {
+      "texto": "Brrr! Que passeio gelado! Feliz Natal! Escolhe o próximo quiz!",
+      "dur": 6.17,
+      "estilo": "animada"
     }
   }
 }
