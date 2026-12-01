@@ -209,18 +209,18 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 23 Reis Magos | 10 | T08 sequência | Olha a filinha! Quem vem agora? O camelo... a estrela... ou o presente? | **Camelo**, Estrela, Presente | O camelo! Ele não perde a fila! |
 | 23 Reis Magos | 11 | T05 o que falta | Ué, o céu ficou escurinho! Quem está faltando? O sol... a nuvem... ou a estrela? | Sol, Nuvem, **Estrela** | A estrela! Voltou a brilhar! |
 | 23 Reis Magos | 12 | T10 cartas | As cartas dançaram! Onde ele ficou? No um... no dois... ou no três? | Coroa, **Menino Jesus**, Presente | No número um! Que olhinho esperto! |
-| 24 Ovelhinha Perdida | 1 | T01 achar | Ih! A ovelhinha saiu para passear! Cadê ela? | (cena) | Achou! Estava atrás do arbusto! Oi, ovelhinha! |
-| 24 Ovelhinha Perdida | 2 | T11 quem chegou primeiro | Quem chegou primeiro? A ovelha... o pastor... ou o passarinho? | Ovelha, Pastor, **Passarinho** | O passarinho! Chegou voando! |
+| 24 Ovelhinha Perdida | 1 | T01 achar | A ovelhinha saiu para passear! Cadê ela? | (cena) | Achou! Atrás do arbusto! |
+| 24 Ovelhinha Perdida | 2 | T02 contar | Quantas ovelhinhas? Conta comigo! | (cena) | Quatro ovelhinhas! Que fofura! |
 | 24 Ovelhinha Perdida | 3 | T03 3 opções | Quem cuida das ovelhinhas com carinho? O pescador... o pastor... ou o padeiro? | Pescador, **Pastor**, Padeiro | O pastor! Ele ama as ovelhinhas! |
 | 24 Ovelhinha Perdida | 4 | T07 diferente | Tem um engraçadinho no meio das ovelhas! Quem é? | (cena) | O leãozinho! Ha ha! Ele quis brincar também! |
-| 24 Ovelhinha Perdida | 5 | T04 sombra | Olha uma sombra atrás do morro! Quem será? O camelo... o leão... ou a ovelha? | Camelo, Leão, **Ovelha** | A ovelha! Quase achamos! |
-| 24 Ovelhinha Perdida | 6 | T02 contar | Quantas ovelhinhas estão no pasto? Conte comigo! | (cena) | Cinco ovelhinhas! Que fofura! |
-| 24 Ovelhinha Perdida | 7 | T06 maior/menor | Qual ovelha é a grandona? A da esquerda... ou a da direita? | (cena) | A da direita! Que ovelhona! |
-| 24 Ovelhinha Perdida | 8 | T12 quem sumiu | Um amigo foi dar uma voltinha! Quem foi? A ovelha... o passarinho... ou o camelo? | **Ovelha**, Passarinho, Camelo | A ovelha! Sempre ela! |
-| 24 Ovelhinha Perdida | 9 | T08 sequência | Olha a filinha! Quem vem agora? A ovelha... a flor... ou a pedra? | Ovelha, **Flor**, Pedra | A flor! Que fila cheirosa! |
-| 24 Ovelhinha Perdida | 10 | T09 intruso | O que não tem no pasto? A grama... a flor... ou o foguete? | Grama, Flor, **Foguete** | O foguete! Ha ha! Ovelha não vai para a lua! |
+| 24 Ovelhinha Perdida | 5 | T11 quem chegou primeiro | Quem chegou primeiro? A ovelha... o pastor... ou o passarinho? | Ovelha, Pastor, **Passarinho** | O passarinho! Chegou voando! |
+| 24 Ovelhinha Perdida | 6 | T06 maior/menor | Qual ovelha é a grandona? A da esquerda... ou a da direita? | (cena) | A da direita! Que ovelhona! |
+| 24 Ovelhinha Perdida | 7 | T10 cartas | As cartas se misturaram! Onde ela ficou? No um... no dois... ou no três? | **Ovelhinha**, Flor, Cajado | No número três! Lá está ela! |
+| 24 Ovelhinha Perdida | 8 | T08 sequência | Olha a filinha! Quem vem agora? A ovelha... a flor... ou a pedra? | Ovelha, **Flor**, Pedra | A flor! Que fila cheirosa! |
+| 24 Ovelhinha Perdida | 9 | T09 intruso | O que não tem no pasto? A grama... a flor... ou o trenzinho? | Grama, Flor, **Trenzinho** | O trenzinho! Piuí! Ele anda é no trilho! |
+| 24 Ovelhinha Perdida | 10 | T12 quem sumiu | Um amigo foi dar uma voltinha! Quem foi? A ovelha... o passarinho... ou o camelo? | **Ovelha**, Passarinho, Camelo | A ovelha! Sempre ela! |
 | 24 Ovelhinha Perdida | 11 | T05 o que falta | O pastor está sem uma coisa! O que será? O guarda-chuva... o cajado... ou a coroa? | Guarda-chuva, **Cajado**, Coroa | O cajado! Agora ele pode procurar! |
-| 24 Ovelhinha Perdida | 12 | T10 cartas | As cartas dançaram! Onde ela ficou? No um... no dois... ou no três? | **Ovelhinha**, Flor, Cajado | No número três! Achamos a ovelhinha! |
+| 24 Ovelhinha Perdida | 12 | T04 sombra | Olha uma sombra atrás do morro! Quem será? O passarinho... o pastor... ou a ovelha? | Passarinho, Pastor, **Ovelha** | A ovelha! Achamos a ovelhinha! |
 
 ## Falas de ligação
 
@@ -245,7 +245,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 21 Daniel e os Leões | *gancho:* Boa! Tem mais onze. Preparado? · *metade:* Já foi metade! Os leões estão torcendo por você! · *ultimo:* Agora o último! Olho vivo! · *encerramento:* Uhuu! Você completou os doze desafios! Deus cuidou de Daniel, e cuida de você também. Tem mais quiz te esperando. Vem! |
 | 22 Véspera de Natal | *gancho:* Isso! É véspera de Natal. Vem brincar! · *metade:* Metade! Falta pouco pro Papai Noel chegar! · *ultimo:* Agora a surpresa: vamos deixar a sala quentinha! · *encerramento:* Uhuu! Você completou os doze desafios! Agora é hora de dormir, que o Papai Noel já vem. Boa noite! Volta amanhã pra brincar mais! |
 | 23 Reis Magos | *abertura:* Oi, amiguinho! Hoje a gente vai passear com os reis magos! · *encerramento:* Uhuu! Que passeio gostoso! Os reis magos encontraram o menino Jesus e deram os presentes com muito carinho. Vem brincar comigo de novo! · *gancho:* Hoje a gente vai passear com os reis magos. São doze brincadeiras, e a última é uma surpresa. Vem comigo? · *surpresa:* Olha, a estrela está passeando! Vamos passear também? · *metade:* Já passeamos um montão! Está gostoso brincar com você! · *ultimo:* Estamos chegando! Agora vem a brincadeira surpresa! |
-| 24 Ovelhinha Perdida | *abertura:* Oi, amiguinho! Hoje a gente vai brincar com o pastor e as ovelhinhas! · *encerramento:* Uhuu! O pastor achou a ovelhinha e voltou todo feliz, com ela no colo! Jesus cuida da gente assim, com muito carinho. Vem brincar comigo de novo! · *p1_pergunta:* Ih! A ovelhinha saiu para passear! Cadê ela? · *gancho:* Hoje a gente vai brincar com o pastor e as ovelhinhas. São doze brincadeiras, e a última é uma surpresa. Vem comigo? · *surpresa:* Uma ovelhinha foi passear longe! Vamos procurar com o pastor? · *metade:* Já procuramos um montão! Está gostoso brincar com você! · *ultimo:* Estamos quase achando! Agora vem a brincadeira surpresa! |
+| 24 Ovelhinha Perdida | *gancho:* Eba! Tem mais onze no pasto. Vamos? · *contagem:* Um... dois... três... quatro! · *metade:* Passamos da metade! A ovelhinha está adorando! · *ultimo:* Última brincadeira! Tem alguém atrás do morro! · *encerramento:* Uhuu! O pastor achou a ovelhinha e voltou todo feliz, com ela no colo! Jesus cuida da gente assim, com muito carinho. Até o próximo quiz! |
 
 ## Fora do formato
 
