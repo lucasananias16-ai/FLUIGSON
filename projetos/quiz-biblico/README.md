@@ -1,5 +1,7 @@
 # Quiz Bíblico Infantil
 
+> **Para começar uma sessão:** `CLAUDE.md` (combinados e mapa dos arquivos), `COMO-FAZER-UM-NOVO-VIDEO.md` (passo a passo), `ESTRUTURA-DO-CODIGO.md` (como o código monta um vídeo) e `ESTADO-ATUAL.md` (onde o trabalho parou). Este README guarda a história de cada vídeo e as regras de desenho.
+
 Produção dos vídeos piloto do canal: quiz bíblico para crianças de 3 a 7 anos, apresentado pela mascote Tuti.
 Roteiro de origem: documento "Roteiros dos vídeos piloto: Quiz Bíblico Infantil".
 

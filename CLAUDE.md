@@ -1,3 +1,15 @@
+# Projetos deste repositório
+
+Este repositório tem mais de um projeto. Antes de trabalhar, veja de qual se trata.
+
+## Quizzito (canal de quiz infantil no YouTube)
+
+Tudo o que for sobre o canal **Quizzito**, a mascote **Tuti**, vídeos de quiz, Shorts, miniaturas, roteiros ou "o próximo vídeo" é o projeto em `projetos/quiz-biblico/`. Antes de responder ou mexer em qualquer coisa desse projeto, leia `projetos/quiz-biblico/CLAUDE.md` e siga o que está lá (responder em português do Brasil, regras da chave do Google, fluxo de produção). As instruções do Opensquad, mais abaixo, não valem para esse projeto.
+
+@projetos/quiz-biblico/CLAUDE.md
+
+---
+
 # Opensquad — Project Instructions
 
 This project uses **Opensquad**, a multi-agent orchestration framework.

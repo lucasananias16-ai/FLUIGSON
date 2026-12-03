@@ -1,0 +1,87 @@
+# Estado atual do projeto
+
+Atualizado em 03/12/2026. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
+
+O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é o que o dono informou ou planejou; o que foi de fato enviado e programado só ele confirma.
+
+## Vídeos longos
+
+"Versão que vale" é o arquivo de montagem em `src/`. Só os vídeos 16 em diante seguem o padrão novo (começa no desafio 1, barra 1/12, reganchos).
+
+| Vídeo | Tema | Playlist | Versão que vale | Arquivo final | Publicação |
+|---|---|---|---|---|---|
+| 1 a 15 | Arca de Noé, Davi e Golias, Natal de Jesus, Papai Noel, três de inglês, série de Natal, Jonas, Jogo da Memória, Cartinha | conforme o tema | `vN/video.js` | `vN_...mp4` | publicados ou programados antes de 23/11 |
+| 16 | A Criação do Mundo | Quiz Bíblico Infantil | `v16/video_v2.js` | `v16_a_criacao_do_mundo_v2` | 25/11 |
+| 17 | Natal na Floresta | Quiz de Natal | `v17/video_v2.js` | `v17_natal_na_floresta_v2` | 27/11 (planejado) |
+| 18 | Estações do Ano | Aprendendo com a Tuti | `v18/video_v2.js` | `v18_estacoes_do_ano_v2` | 28/11 |
+| 19 | Natal no Verão | Quiz de Natal | `v19/video_v2.js` | `v19_natal_no_verao_v2` | 30/11 |
+| 20 | Natal no Polo Norte | Quiz de Natal | `v20/video_v3.js` | `v20_natal_no_polo_norte_v3` | 02/12 |
+| 21 | Daniel e os Leões | Quiz Bíblico Infantil | `v21/video_v2.js` | `v21_daniel_e_os_leoes_v2` | 04/12 |
+| 23 | Os Reis Magos e a Estrela | Quiz de Natal | `v23/video.js` | `v23_os_reis_magos_e_a_estrela` | 05/12 |
+| 22 | A Véspera de Natal | Quiz de Natal | `v22/video_v2.js` | `v22_a_vespera_de_natal_v2` | 07/12 |
+| 24 | A Ovelhinha Perdida | Quiz Bíblico Infantil | `v24/video_v2.js` | `v24_a_ovelhinha_perdida_v2` | **a definir** |
+
+O próximo vídeo novo é o **25**.
+
+### Histórico para a regra de variação
+
+| Vídeo | Abertura | Final | Miniatura |
+|---|---|---|---|
+| 20 (v3) | maior ou menor | achar | "QUAL É MAIOR?", laranja, Tuti pensando |
+| 21 (v2) | diferente | quem sumiu | "QUAL DORME?", verde, Tuti apontando |
+| 23 | sombra | cartas | ação "QUEM É?", vermelha |
+| 22 (v2) | contar (5) | o que falta | "QUANTAS?", azul-turquesa, Tuti de braços para cima |
+| 24 (v2) | achar | sombra | "CADÊ ELA?", rosa, Tuti pensando |
+
+A ordem completa de cada um está no `banco-de-perguntas-usadas.md`.
+
+## Shorts
+
+Formato "3 em 1" (o que vale):
+
+| Vídeo | Shorts |
+|---|---|
+| 16 | `v16_short4`, `v16_short5` |
+| 17 | `v17_short4` |
+| 19 | `v19_short4` |
+| 20 | `v20_short4` (sombra), `v20_short5` (qual é o maior), `v20_short6` (conte rápido) |
+| 21 | `v21_short1`, `v21_short2`, `v21_short3` |
+| 22 | `v22_short1`, `v22_short2`, `v22_short3` |
+| 23 | `v23_short1`, `v23_short2`, `v23_short3` |
+| 24 | `v24_short1`, `v24_short2`, `v24_short3` |
+
+Os outros (`vN_short1` a `3` dos vídeos 2 a 20) são do formato antigo, corte de uma pergunta do vídeo longo. A agenda antiga deles está em `vNN-tema/shorts/como-publicar-shorts.md` e **está com datas velhas**.
+
+## Pastas no Google Drive
+
+Todas dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucvRMg8`). As pastas dos vídeos 1 a 15 existem com o nome `N. Tema`; procurar pelo nome.
+
+| Vídeo | Pasta | Subpasta `shorts` |
+|---|---|---|
+| 16 | `1wGp7khJdnv_EYKcN8mWZGe0MT9r39Bvy` | `1nM47qPKUOoxQw5Nar2ncsNCkN5K17GDw` |
+| 17 | `1Rwp_S6clOhfj2l7G700HriQLbJRYmsqf` | `1BY9OaEZWhw7VzdW0ZeIqr-gpOl4TIIEp` |
+| 18 | `1v3xtOtPEKNBIwZh8s7wJL7x7mJtS_3_x` | |
+| 19 | `1oYCuirkkQOtVrqSB7rCT103TrFpmRiv9` | `1ZcH1Zv2m6gx0f42h4hpBgfdZYvKgAy9t` |
+| 20 | `13ZRSNmXOWyiNTOiH9qfByvCXiMA1th1o` | `1R-xt_ulmkms2k_6s82XbWyfR0OFTXxFj` |
+| 21 | `18tV8osk6OQr5n_8N492R7g-JOmSTCLK0` | `1mpgROhrssRVhrZ6ra95IvY6CvC5GPFwT` |
+| 22 | `1SKvTRa7vILkZ3jaTGs7csocF4ygoa-rw` | `1Dc_A_fGc6HvMbZevsoCn9NgQKkpx2ze4` |
+| 23 | `18gySmTWKFUeOfXjIEA-Hl4ul0I5ZfPJZ` | `1FbyNQTit5L8x-idIx61ADDpWwSMQotNh` |
+| 24 | `1Crk8DH1LmzeNwdj-LLdedi2-nWnE7nSL` | `1niyrZkLwnOMaoYpdVz1O5vjkemE_JBoG` |
+
+Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no computador dele. Para renderizar um de novo, rodar o arquivo de montagem; a narração guardada garante o mesmo áudio.
+
+## Pendências
+
+1. **Do dono, no Studio:** subir e programar o Polo Norte v3, o Daniel v2, a Véspera v2 e a Ovelhinha v2; trocar os agendados antigos (mostrar título, data e ID antes de excluir); subir os Shorts `v20_short5` e `v20_short6`.
+2. **Data do Vídeo 24:** a definir. O `como-publicar_v2.md` dele está com a data em aberto.
+3. **Datas velhas nos guias:** os `como-publicar.md` originais dos vídeos 18 e 20 a 23 e as agendas de Shorts ainda trazem as datas de antes de 30/11. Os guias `_v2` e `_v3` estão certos.
+4. **Véspera v2:** na cena de achar o biscoito a lareira aparece acesa, e o final é acender a lareira. Oferecido ao dono apagar o fogo naquela cena; sem resposta.
+5. **Natal no Verão:** se o arquivo enviado ao YouTube em 30/11 foi o de antes da correção, a cena da sombra mostra um guarda-chuva em vez da resposta certa. Só o dono consegue conferir.
+6. **Arquivo que falta:** a regra de variação cita um `rotina-upload-quizzito.md` que não está no projeto. Vale o `ROTINA-DE-UPLOAD.md` até o dono mandar o outro.
+7. **"Testar e comparar" do Studio** está como "Não qualificada" no canal; por isso uma miniatura só por vídeo.
+
+## Como começar uma sessão nova
+
+1. Abrir a sessão no repositório, **no branch que tem a pasta `projetos/quiz-biblico`**.
+2. Dizer o que quer ("bora pro próximo vídeo", "refaz o V19"...). O `CLAUDE.md` desta pasta já explica o resto ao Claude.
+3. Se for gravar voz, anexar o arquivo da chave do Google Cloud na conversa.

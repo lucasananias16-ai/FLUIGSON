@@ -1,66 +1,129 @@
-# Como fazer um novo vídeo (guia para a próxima sessão)
+# Como fazer um vídeo, um Short ou uma versão nova
 
-> **Antes de escrever um roteiro, leia `regras/README.md`** (regras do canal em vigor, a mais nova de 30/11/2026) e confira o `banco-de-perguntas-usadas.md`. Depois de exportar, rode `node src/banco.js`.
+Roteiro de trabalho da sessão. Antes dele, leia `CLAUDE.md` (combinados) e `regras/README.md` (regras do canal). Para entender o código, `ESTRUTURA-DO-CODIGO.md`. Para saber em que pé estão os vídeos, `ESTADO-ATUAL.md`.
 
-Leia primeiro o `README.md`. Este arquivo é o roteiro de trabalho. Os Vídeos 1 a 5 são o molde; o Vídeo 4 é o mais indicado para um quiz de cards e desafios, e o Vídeo 5 para um vídeo com mais de uma língua ou de uma voz.
+O molde mais atual de um vídeo longo é o **Vídeo 24 versão 2** (`src/v24/`, `video_v2.js`) para tema bíblico e o **Vídeo 22 versão 2** (`src/v22/`) para Natal.
 
-## Combinados com o dono do canal
+## A. Vídeo longo novo
 
-- Responda em português do Brasil. O dono escreve por voz, então frases soltas são normais.
-- Cada etapa é validada antes da próxima, mas o dono já autorizou aprovar em bloco quando ele pedir ("pode aprovar todas as etapas"). Sem essa frase, peça aprovação.
-- Quem publica no YouTube é o dono. Eu entrego o pacote pronto. Deixar o vídeo Público é o passo 7 do guia de publicação e já está autorizado pelo dono (decisão de 14/11/2026), depois da revisão do vídeo em Privado.
-- **Vídeos 1 e 2 estão publicados e não podem mudar.** Depois de mexer em código compartilhado (`src/anim/`, `src/art/`, `src/kit.js`, `src/tuti.js`), rode `node src/v1/video.js`, `node src/v2/video.js`, `node src/v3/video.js` e `node src/v4/video.js`: todas as cenas têm de sair como "sem mudanças".
-- A chave do Google Cloud nunca entra no repositório nem no chat. Peça ao dono para anexar a chave de novo e use só via `GOOGLE_APPLICATION_CREDENTIALS`.
-- Não crie pull request sem pedido. Commit e push só na branch de trabalho.
+### 1. Proposta ("bora pro próximo vídeo")
 
-## Gostos já definidos pelo dono
+1. Escolher o tema pela rotina (`ROTINA-DE-UPLOAD.md`) e pelo que já existe (`ESTADO-ATUAL.md`).
+2. Montar os 12 desafios conferindo a **regra de variação** (`regras/regra-de-variacao-quizzito.md`) contra os dois vídeos anteriores na ordem de publicação e contra o `banco-de-perguntas-usadas.md`:
+   - o tipo do desafio 1 não repete o dos 2 vídeos anteriores;
+   - no máximo 2 posições com o mesmo tipo em relação a cada um dos 2 anteriores;
+   - pelo menos 2 tipos que o vídeo anterior não usou;
+   - o tipo do final é diferente do dos 2 anteriores;
+   - nenhuma pergunta, trio de opções, resposta ou piada repetida;
+   - a contagem varia de 3 a 7 e não repete a do vídeo anterior;
+   - falas de ligação (gancho, metade, último, despedida) novas, e nenhuma da lista de aposentadas (seção F).
+3. Escrever `vNN-tema/01-narrativa.md` com a tabela dos 12 desafios, as falas e a ideia da miniatura. Commit. Apresentar ao dono e **parar**.
 
-- Mascote **Tuti**, voz Leda no estilo "animada", trilha composta por código, calma.
-- Cards que chegam virados e numerados, viram quando a Tuti fala cada opção, e na resposta os errados viram de costas e o certo gira e brilha.
-- Pelo menos **10 segundos** para pensar antes da resposta.
-- Thumbnail no modelo C: Tuti, "QUIZ" grande, cena da história e três cards numerados.
-- Título no padrão "Quiz Bíblico ... para crianças: você acerta todas?".
-- Efeitos sonoros nunca em cima da voz da Tuti.
+### 2. Produção ("executa todas as etapas")
 
-## Etapas e onde mexer
+Sem pedir aprovação entre as etapas:
 
-1. **Narrativa.** Criar `vN-nome/01-narrativa.md` e `src/vN/roteiro.js` (abertura, perguntas, respostas, encerramento; `contagem: 10`). Modelo: `src/v4/roteiro.js`.
-2. **Imagens.** Registrar as perguntas em `src/vN/desafios.js` (ou `opcoes.js`), desenhar o que for novo em `src/art/` e gerar as folhas de conferência com um script como `src/render-v2-imagens.js`. Regras de desenho no README.
-3. **Narração.** Criar `src/vN/narracao.js` com `narrar()` de `src/narrar.js` (modelo: `src/v2/narracao.js`, que corta as perguntas em partes nas pausas). Os áudios aprovados ficam em `vN-nome/narracao/` e não devem ser regravados sem motivo: a voz é generativa e cada gravação sai diferente.
-4. **Animação e edição.** Para perguntas de três cards use `criarCenaCards` (`src/anim/cenaCards.js`). Tipos especiais ficam em `src/vN/cenas.js` (modelo: `src/v2/cenas.js`: achar, contar, sombra, comparar, memória). Abertura e encerramento em `src/vN/cenasPontas.js`. A montagem é `src/vN/video.js` chamando `montar()` de `src/anim/montar.js`. Conferir com fotos de instantes-chave e, no fim, com o vídeo pronto.
-5. **Legendas.** Saem sozinhas da montagem (`.srt` e `mapa-do-video.json` em `vN-nome/`).
-6. **Pacote do YouTube.** `src/vN/thumbnail.js` (usa `src/thumb.js`), `src/vN/pacote-youtube.js` e um `como-publicar.md` baseado no do Vídeo 2.
-7. **Publicação.** Do dono.
+1. **Código do vídeo.** Copiar `src/` do molde para `src/vNN/` e trocar tema, textos e `require` do cenário. Criar o cenário em `src/art/` se for novo (mesmos nomes e `id` dos outros).
+2. **Roteiro** (`roteiro.js`) e **desafios** (`desafios.js`).
+3. **Narração.** `GOOGLE_APPLICATION_CREDENTIALS=<chave> node src/vNN/narracao.js`. Conferir no resultado a duração de cada fala e, no `narracao.json`, as partes das perguntas (cada opção costuma ter de 0,5 a 1 s).
+4. **Ritmo do começo.** Listar o início de cada cena e conferir: desafio 1 começa até 0:02, com movimento no quadro 0 e cronômetro de **5 s**; gancho de **uma frase, até 4 s**; desafio 2 **começa até 0:20** e é rápido (contar junto ou cronômetro de 5 s). Se passar, encurtar a fala (regravar com texto menor) ou os intervalos da cena.
+   ```bash
+   node -e "const {emOrdem}=require('./src/anim/montar');for(const c of emOrdem(require('./src/vNN/video').roteiro()).lista)console.log(c.nome,c.t0.toFixed(1),c.dur.toFixed(1))"
+   ```
+5. **Folhas de conferência** com `node ferramentas/folha.js` e **olhar todas as cenas**: abertura no quadro 0, sombra, contar, cartas, final, encerramento e também as "iguais". Conferir a Tuti (gorro ou não), o número da faixa, a barra de progresso e se nada cobre o que a criança precisa ver.
+6. **Render.** `node src/vNN/video.js`, em segundo plano (uns 10 minutos).
+7. **Conferência do vídeo.** `node ferramentas/conferir.js vNN/video.js vNN-tema <nome>` tem de terminar em "tudo certo". `node ferramentas/semmud.js` tem de dar "sem mudanças" em todos os outros.
+8. **Miniatura** (`thumbnail.js`): uma só, mostrando o desafio de abertura; estilo, cor de fundo e pose da Tuti diferentes das 2 anteriores; selo QUIZZITO no alto à esquerda; canto de baixo à direita livre. Olhar a imagem pronta.
+9. **Textos** (`pacote-youtube.js`): título no padrão, primeiro parágrafo só deste vídeo, capítulos na ordem real.
+10. **Guia** `vNN-tema/youtube/como-publicar.md`: arquivos, data e hora de agendamento, playlist.
+11. **Três Shorts** (seção B).
+12. **Fechamento:** `node src/banco.js`; `node ferramentas/semmud.js --gravar vNN/video.js`; atualizar `ESTADO-ATUAL.md` e a lista de vídeos do `README.md`; commit e push.
+13. **Drive e entrega** (seção D).
 
-8. **Pasta no Google Drive (sempre, sem esperar o dono pedir).** Ao terminar o vídeo, criar no Drive do dono, dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucvRMg8`), uma pasta chamada `N. Tema` (ex.: `7. Cores em Inglês`, `8. Natal - Oficina dos Duendes`) e subir a thumbnail, o arquivo de título/descrição/tags, o `.srt` e o `como-publicar.md`. O envio daqui aceita até 10 MB por arquivo, então o MP4 não sobe: avisar o dono para baixar o vídeo da conversa e arrastar para a pasta. Instrução dada pelo dono em 14/11/2026.
+## B. Shorts
 
-9. **Shorts.** Cada vídeo longo rende de 2 a 3 Shorts (rotina em `ROTINA-DE-UPLOAD.md`). Um Short é uma pergunta de cards do vídeo, em pé, no molde `src/shorts/molde.js`: registre em `SHORTS`, em `src/shorts/gerar.js` (vídeo, número da pergunta, fundo de `src/shorts/fundos.js`, selo e textos) e rode `node src/shorts/gerar.js <id>` (`--fotos` para conferir antes). O MP4 sai em `_rascunho/video/shorts/` com uns 6 MB, acima do limite de envio ao Drive daqui (cerca de 3 MB por arquivo, medido em 16/11/2026): ele vai para o dono pela conversa e o dono arrasta. No Drive, criar a subpasta `shorts/` dentro da pasta do vídeo de origem, com os textos e o `como-publicar-shorts.md`. A fala final ("Você acertou? Tem muito mais desafios no quiz completo!") é a mesma para todos e fica em `shorts/narracao/`. O molde serve para perguntas de três cards (`deVideo`: escolher, intruso, sombra sem o painel, sequência sem a fila) e para o jogo da memória (`memoriaDeVideo`, cena genérica em `src/shorts/memoria.js`, que pede as falas `_mostrar`, `_pergunta` e `_resposta` do desafio).
-10. **Agenda.** Todo guia de publicação informa a data e a hora de agendamento conforme `ROTINA-DE-UPLOAD.md`: vídeo longo seg, qua e sex às 16h (até 24/12, 2 dos 3 da semana são de Natal); Short 1 por dia às 17h (horários fixados pelo dono em 16/11/2026), sempre depois do vídeo longo de origem estar no ar; no máximo 3 envios por dia; nunca publicar na hora, sempre programar.
+Regra: `regras/padrao-shorts-quizzito-v2.md`. Short nativo "3 em 1", 15 a 25 s, cronômetro de 3 s, loop, **um por dia às 17h**. Cada vídeo longo ganha **três**, com formatos diferentes entre si, chamados `vNN_short1`, `vNN_short2`, `vNN_short3`.
 
-## Conferências automáticas antes de entregar
+1. Escolher três formatos entre: de quem é a sombra, qual é o diferente, qual é o maior, o que não combina, conte rápido.
+2. Registrar cada um em `SHORTS`, em `src/shorts/gerar.js`, copiando um item parecido (os do Vídeo 20 a 24 servem de molde). Usar o fundo e o gorro do tema.
+3. Falas novas em `src/shorts/narracao.js` e `GOOGLE_APPLICATION_CREDENTIALS=<chave> node src/shorts/narracao.js`. Reaproveitar as comuns ("E agora?", "Três!", "O da direita!"...).
+4. `node src/shorts/gerar.js vNN_short1 vNN_short2 vNN_short3`.
+5. Olhar quadros do MP4 pronto e conferir o volume:
+   ```bash
+   mkdir -p _rascunho/folhas && ffmpeg -y -loglevel error -i _rascunho/video/shorts/vNN_short1.mp4 -vf "fps=1/2.4,scale=270:-1,tile=9x1" -frames:v 1 _rascunho/folhas/vNN_short1.png
+   ```
+   Conferir a resposta certa de cada rodada e, nos de contar, se o cronômetro não cobre o que se conta.
 
-- Formato: H.264 1080p 30 fps, AAC estéreo 48 kHz; volume perto de −15,5 LUFS e pico abaixo de −0,5 dBFS.
-- Nenhum quadro preto ou congelado (`blackdetect`, `freezedetect` do ffmpeg).
-- Cada fala no instante previsto (correlação do envelope do áudio final com o de cada WAV).
-- Legendas com o mesmo texto da narração aprovada.
-- Dizer com honestidade o que foi medido e o que só o ouvido do dono confirma (tom da voz, mixagem).
+## C. Refazer um vídeo (versão nova)
 
-## Para gastar menos cota
+Serve para trocar um vídeo agendado ou aplicar uma regra nova. **Não é do zero**: reaproveita cenas, arte, trilha e narração.
 
-- Sessão nova por vídeo, com este guia e o README como contexto.
-- Conferir cenas por folhas de contato, não quadro a quadro, e só o vídeo final no fim.
-- Trocar para um modelo maior só para desenhar algo novo ou resolver um bug que travou.
+1. O vídeo antigo fica intocado. Tudo o que é novo ganha outro nome: `video_v2.js`, `thumbnail_v2.js`, `pacote-youtube_v2.js`, `como-publicar_v2.md`, arquivo final `..._v2.mp4`, trechos `trechos-vNNv2`, mapa `mapa-do-video_v2.json`.
+2. No `roteiro.js`, acrescentar (sem apagar nada):
+   - `ordemV2: { número de dentro: número na tela }`;
+   - `r2: { ... }` com as falas novas. `gancho`, `metade`, `ultimo`, `encerramento` são as de ligação; `p<número na tela>_pergunta` e `p<número na tela>_resposta` trocam a fala daquele desafio;
+   - desafios que só existem na versão nova, com números de dentro novos (13, 14...).
+3. No `narracao.js`, gravar as falas de `r2` com o prefixo `vNN_r2_`.
+4. Nas cenas, acrescentar **opções** que valem só na versão nova (`num`, `r2`, `idPergunta`, `idResposta`, `rapido`...), com o comportamento antigo como padrão. Depois de cada mudança, `node ferramentas/semmud.js vNN` tem de dar "sem mudanças".
+5. Daí em diante é igual ao vídeo novo: ritmo, folhas, render, conferência, miniatura, textos, guia, banco, Drive.
+6. No guia, explicar a troca no Studio: subir o novo, programar, conferir e só excluir o antigo depois de mostrar título, data e ID ao Claude.
 
-## Armadilhas já encontradas
+Exemplos prontos: Vídeo 20 versão 3, Vídeos 21, 22 e 24 versão 2.
 
-- A voz às vezes faz uma pausa grande no meio de uma frase (no Vídeo 3, "nascimento | de Jesus"). O corte automático das frases erra nesse caso: confira as legendas e, se preciso, indique as pausas certas em `cortes` no `roteiro.js` do vídeo.
-- Cenas com figuras no alto (como a estrela escondida do desafio 1) não podem ficar atrás da faixa da pergunta, que cobre os primeiros 176 px.
-- Efeitos sonoros que tocam junto com a fala (sino de acerto, escadinha de notas) ficam abaixo da voz; meça com a comparação de envelopes antes de entregar.
-- Ao copiar as cenas de outro vídeo, os nomes dos áudios (`v3_p4_pergunta`...) vêm junto. Se os desafios mudarem de número, confira se cada cena `dN` toca só áudios `_pN_`. No Vídeo 4 a cena da sombra tocou o áudio da pergunta de cores até a conferência das legendas mostrar a diferença; a checagem de sincronia sozinha não pega isso.
-- Acessórios na Tuti (o gorro do Vídeo 4) ficam desligados por padrão, para não mudar vídeos antigos. Ligue com `gorro: true` em `tuti()` e em `tutiFrame()`.
-- Narração com mais de uma voz ou língua (Vídeo 5): marque no texto `{en: ...}` e o nome do bicho; o gerador grava cada trecho com a voz do `roteiro.js` e emenda. Pontuação logo depois da marca fica junto do trecho, e frases soltas de uma palavra em português (como "e") saem estranhas: reescreva para não haver. A pausa de 3 segundos para a criança repetir fica na cena, não no áudio.
-- A conferência do inglês precisa de ouvido humano: avise o dono, com a lista das palavras, para ouvir principalmente as mais difíceis.
-- Acessórios da Tuti nas cenas de cards passam por `tutiOpts` de `criarCenaCards`. No Vídeo 4 a Tuti ficou sem gorro nessas cenas até isso ser corrigido: confira a Tuti em todas as cenas, não só na abertura.
-- Rode `freezedetect` no vídeo final: um trecho parado de mais de 3 s costuma ser uma fala sem ninguém se mexendo na tela.
-- Perguntas com uma lista falada antes das opções ("bola, ursinho, bola...") confundem o corte em partes: a voz faz pausas na lista e engole as das opções. Mostre a lista na tela e deixe a fala curta. Confira sempre a duração de cada parte no `narracao.json` (opções costumam ter de 0,5 a 1 s).
-- Para fazer um vídeo com o mesmo formato e outro cenário, crie um módulo de arte com os mesmos nomes de cena e os mesmos `id` (como `art/oficina.js` fez com `art/noel.js`) e troque só o `require`.
+## D. Drive e entrega
+
+- Pasta de cada vídeo: `Meu Drive > Pv > Nova pasta > NN. Tema` (ids em `ESTADO-ATUAL.md`). Vídeo novo: criar a pasta e uma subpasta `shorts`.
+- Sobem daqui: miniatura, arquivo de título/descrição/tags, `.srt`, `como-publicar.md` e, na subpasta `shorts`, os textos dos Shorts. Enviar sem converter para formato do Google.
+- **O MP4 não sobe daqui** (limite de uns 3 MB): mandar pela conversa e avisar que é para arrastar para a pasta.
+- Mandar pela conversa todos os arquivos do pacote, com uma legenda curta.
+- No fim, avisar no formato "vNN pronto" e listar o que o dono precisa fazer no Studio.
+
+## E. O que conferir antes de entregar
+
+- H.264 1080p 30 quadros por segundo; volume perto de −15,6 LUFS; pico abaixo de −0,5 dBFS.
+- Nenhuma tela preta nem imagem parada por mais de 3 s.
+- Cada fala no instante previsto (desvio de poucos milissegundos).
+- Legendas com o mesmo texto da narração.
+- Todas as cenas olhadas nas folhas.
+- Vídeos antigos "sem mudanças".
+- Dizer ao dono o que foi medido e o que só ele confirma (tom da voz, mixagem, gosto).
+
+## F. Falas aposentadas
+
+Não usar de novo:
+
+- "Socorro! O ... fugiu!"
+- "Você é demais!"
+- "São doze desafios, e o último é o mais difícil de todos"
+- "Agora vem um desafio surpresa!"
+- "Metade! Você está indo muito bem!"
+- "E agora, o último desafio! O mais difícil de todos!"
+- "Vem jogar o próximo quiz comigo!"
+- "Você tem olho bom!"
+- "São doze brincadeiras, e a última é uma surpresa" / "Vem comigo?"
+- "Está gostoso brincar com você!"
+- "As cartas dançaram!"
+- "Vem brincar comigo de novo!"
+
+E cada fala de ligação já usada num vídeo (estão no fim do `banco-de-perguntas-usadas.md`) não volta em outro.
+
+## G. Armadilhas já encontradas
+
+- **Sombra errada.** A cena da sombra mostrava o desenho de outro vídeo (um guarda-chuva) em quatro vídeos seguidos, porque a cena foi copiada e ninguém olhou. Hoje a figura vem da opção certa, mas a lição vale: olhar **todas** as cenas.
+- **Cards virando cedo.** Pergunta com duas frases sem `primeiraOpcao: 2` faz o primeiro card virar na segunda frase.
+- **"Ué!" no começo da fala.** A voz corta errado frases que começam com "Ué!" ou "Ué,". Trocar por "Eita!", "Opa!", "Ih!".
+- **Pausa no meio da frase.** A voz às vezes para onde não devia ("nascimento | de Jesus") e o corte das legendas erra. Conferir as legendas e, se preciso, indicar as pausas em `cortes`, no `roteiro.js`.
+- **Lista falada antes das opções** ("bola, ursinho, bola...") confunde o corte em partes. Mostrar a lista na tela e deixar a fala curta.
+- **Áudio de outro desafio.** Ao copiar cenas, os nomes dos áudios vêm junto. A conferência das legendas pega isso; a de sincronia sozinha não.
+- **Coisas cobrindo coisas.** O número grande do contar em cima do que foi contado; o cronômetro em cima dos objetos nos Shorts de contar; a palavra do regancho em cima da barra; figuras atrás da faixa da pergunta (os primeiros 176 px); janela ou lua atrás dos cards.
+- **Tuti sem gorro nas cenas de cards.** O gorro passa por `tutiOpts` em `criarCenaCards` e nos reganchos.
+- **Efeito sonoro em cima da voz.** O sino de acerto toca antes da resposta, nunca junto.
+- **Cobrança do Google Cloud.** Um erro 403 na narração foi cobrança desativada; o dono reativou e bastou repetir.
+- **Desafio 2 depois de 0:20.** Quase sempre é o gancho ou a resposta do desafio 1 comprida demais. Encurtar o texto resolve mais que apertar intervalos.
+- **História que não fecha.** Ao mudar a ordem, uma cena pode contradizer outra (a lareira acesa numa cena e "falta o fogo" no final). Reler o vídeo como história depois de reordenar.
+
+## H. Para gastar menos
+
+- Uma sessão por vídeo, começando por `CLAUDE.md`.
+- Conferir por folhas, não quadro a quadro; o vídeo inteiro só no fim.
+- Renderizar em segundo plano e adiantar miniatura, textos e guia enquanto isso.
