@@ -6,6 +6,7 @@ Arquivos do Lucas, guardados aqui como vieram. Quando dois divergem, vale o mais
 |---|---|---|
 | `regra-de-variacao-quizzito.md` | 30/11/2026 | Variação de roteiro, falas e miniatura. Vale a partir do Vídeo 25, para os ajustes do 24 e para as versões 2 do 21 e do 22. Muda três pontos do padrão de 19/11 (seção 10) |
 | `refazer-v21-v22-roteiro-v2.md` | 30/11/2026 | Nova ordem, falas e miniatura do Vídeo 21 (pronto até qui 03/12) e do Vídeo 22 (pronto até dom 06/12) |
+| `rotina-upload-quizzito.md` | citada pela regra de 30/11 | Rotina de upload, do jeito que o dono mandou. O resumo de trabalho continua em `ROTINA-DE-UPLOAD.md` |
 | `padrao-shorts-quizzito-v2.md` | 23/11/2026 | Shorts nativos "3 em 1", 1 por dia |
 | `padrao-novos-videos-quizzito.md` | 19/11/2026 | Padrão dos vídeos longos (abertura no desafio 1, barra 1/12, reganchos) |
 | `mapear-e-substituir-agendados.md` | 19/11/2026 | Como trocar um vídeo agendado no Studio (confirmar antes de excluir) |

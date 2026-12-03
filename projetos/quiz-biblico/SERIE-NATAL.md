@@ -16,6 +16,7 @@ Vídeos de quiz de Natal, todos com a Tuti de gorro de Papai Noel, na playlist *
 | 10 | Vídeo 20 | **O Natal no Polo Norte**: a casa do Papai Noel, os bichinhos do frio e a aurora | Gelo do Polo Norte | Pronto |
 | 11 | Vídeo 22 | **A Véspera de Natal**: a lareira, as meias, o leite com biscoito e a hora de dormir | Sala à noite | Pronto |
 | 12 | Vídeo 23 | **Os Reis Magos e a Estrela**: a viagem pelo deserto, de camelo, até o menino Jesus | Deserto à noite | Pronto |
+| 13 | Vídeo 25 | **As Luzes de Natal**: cores e formas com as lâmpadas e os enfeites da árvore | Sala à noite, com a árvore grande | Pronto |
 
 O vídeo bíblico "Desafios do Natal de Jesus" (Vídeo 3) fica na playlist Quiz Bíblico Infantil e não entra na contagem desta série.
 

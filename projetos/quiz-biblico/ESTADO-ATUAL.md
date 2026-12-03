@@ -1,6 +1,6 @@
 # Estado atual do projeto
 
-Atualizado em 03/12/2026. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
+Atualizado em 03/12/2026, depois do Vídeo 25. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
 
 O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é o que o dono informou ou planejou; o que foi de fato enviado e programado só ele confirma.
 
@@ -19,9 +19,10 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 21 | Daniel e os Leões | Quiz Bíblico Infantil | `v21/video_v2.js` | `v21_daniel_e_os_leoes_v2` | 04/12 |
 | 23 | Os Reis Magos e a Estrela | Quiz de Natal | `v23/video.js` | `v23_os_reis_magos_e_a_estrela` | 05/12 |
 | 22 | A Véspera de Natal | Quiz de Natal | `v22/video_v2.js` | `v22_a_vespera_de_natal_v2` | 07/12 |
-| 24 | A Ovelhinha Perdida | Quiz Bíblico Infantil | `v24/video_v2.js` | `v24_a_ovelhinha_perdida_v2` | **a definir** |
+| 24 | A Ovelhinha Perdida | Quiz Bíblico Infantil | `v24/video_v2.js` | `v24_a_ovelhinha_perdida_v2` | **a definir** (de preferência depois do 25) |
+| 25 | As Luzes de Natal | Quiz de Natal | `v25/video.js` | `v25_as_luzes_de_natal` | 11/12 |
 
-O próximo vídeo novo é o **25**.
+O próximo vídeo novo é o **26**.
 
 ### Histórico para a regra de variação
 
@@ -32,6 +33,7 @@ O próximo vídeo novo é o **25**.
 | 23 | sombra | cartas | ação "QUEM É?", vermelha |
 | 22 (v2) | contar (5) | o que falta | "QUANTAS?", azul-turquesa, Tuti de braços para cima |
 | 24 (v2) | achar | sombra | "CADÊ ELA?", rosa, Tuti pensando |
+| 25 | cor (T15, tipo novo) | quem sumiu | "QUAL COR?", roxo, Tuti apontando |
 
 A ordem completa de cada um está no `banco-de-perguntas-usadas.md`.
 
@@ -49,6 +51,7 @@ Formato "3 em 1" (o que vale):
 | 22 | `v22_short1`, `v22_short2`, `v22_short3` |
 | 23 | `v23_short1`, `v23_short2`, `v23_short3` |
 | 24 | `v24_short1`, `v24_short2`, `v24_short3` |
+| 25 | `v25_short1` (conte rápido), `v25_short2` (diferente), `v25_short3` (o que não combina) |
 
 Os outros (`vN_short1` a `3` dos vídeos 2 a 20) são do formato antigo, corte de uma pergunta do vídeo longo. A agenda antiga deles está em `vNN-tema/shorts/como-publicar-shorts.md` e **está com datas velhas**.
 
@@ -67,17 +70,18 @@ Todas dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucv
 | 22 | `1SKvTRa7vILkZ3jaTGs7csocF4ygoa-rw` | `1Dc_A_fGc6HvMbZevsoCn9NgQKkpx2ze4` |
 | 23 | `18gySmTWKFUeOfXjIEA-Hl4ul0I5ZfPJZ` | `1FbyNQTit5L8x-idIx61ADDpWwSMQotNh` |
 | 24 | `1Crk8DH1LmzeNwdj-LLdedi2-nWnE7nSL` | `1niyrZkLwnOMaoYpdVz1O5vjkemE_JBoG` |
+| 25 | `1T92jh4pbeuXmNl8wp-3ixdIi9-0P1xDZ` | `1Dk6xdY4c2CXu-9KqO_l3LL1BVsdfCg6n` |
 
 Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no computador dele. Para renderizar um de novo, rodar o arquivo de montagem; a narração guardada garante o mesmo áudio.
 
 ## Pendências
 
-1. **Do dono, no Studio:** subir e programar o Polo Norte v3, o Daniel v2, a Véspera v2 e a Ovelhinha v2; trocar os agendados antigos (mostrar título, data e ID antes de excluir); subir os Shorts `v20_short5` e `v20_short6`.
+1. **Do dono, no Studio:** subir e programar o Polo Norte v3, o Daniel v2, a Véspera v2 e a Ovelhinha v2; trocar os agendados antigos (mostrar título, data e ID antes de excluir); subir os Shorts `v20_short5` e `v20_short6`; subir e programar as Luzes de Natal (11/12, 16h) e os três Shorts dela.
 2. **Data do Vídeo 24:** a definir. O `como-publicar_v2.md` dele está com a data em aberto.
 3. **Datas velhas nos guias:** os `como-publicar.md` originais dos vídeos 18 e 20 a 23 e as agendas de Shorts ainda trazem as datas de antes de 30/11. Os guias `_v2` e `_v3` estão certos.
 4. **Véspera v2:** na cena de achar o biscoito a lareira aparece acesa, e o final é acender a lareira. Oferecido ao dono apagar o fogo naquela cena; sem resposta.
 5. **Natal no Verão:** se o arquivo enviado ao YouTube em 30/11 foi o de antes da correção, a cena da sombra mostra um guarda-chuva em vez da resposta certa. Só o dono consegue conferir.
-6. **Arquivo que falta:** a regra de variação cita um `rotina-upload-quizzito.md` que não está no projeto. Vale o `ROTINA-DE-UPLOAD.md` até o dono mandar o outro.
+6. **Tipos novos:** o T15 (cor e forma) estreou no Vídeo 25. O T14 (onde tem mais) só entra depois de o T15 ser medido; a regra manda um tipo novo por vez.
 7. **"Testar e comparar" do Studio** está como "Não qualificada" no canal; por isso uma miniatura só por vídeo.
 
 ## Como começar uma sessão nova

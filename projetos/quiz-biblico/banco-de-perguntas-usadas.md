@@ -221,6 +221,18 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 24 Ovelhinha Perdida | 10 | T12 quem sumiu | Um amigo foi dar uma voltinha! Quem foi? A ovelha... o passarinho... ou o camelo? | **Ovelha**, Passarinho, Camelo | A ovelha! Sempre ela! |
 | 24 Ovelhinha Perdida | 11 | T05 o que falta | O pastor está sem uma coisa! O que será? O guarda-chuva... o cajado... ou a coroa? | Guarda-chuva, **Cajado**, Coroa | O cajado! Agora ele pode procurar! |
 | 24 Ovelhinha Perdida | 12 | T04 sombra | Olha uma sombra atrás do morro! Quem será? O passarinho... o pastor... ou a ovelha? | Passarinho, Pastor, **Ovelha** | A ovelha! Achamos a ovelhinha! |
+| 25 Luzes de Natal | 1 | T15 cor | Ih! Qual luz apagou? A vermelha... ou a azul? | Vermelha, **Azul** | A azul! Acende, luzinha! |
+| 25 Luzes de Natal | 2 | T02 contar | Quantas luzes acesas? Conta comigo! | (cena) | Sete luzes! Que árvore brilhante! |
+| 25 Luzes de Natal | 3 | T09 intruso | Qual destes não é enfeite de Natal? A bola... o peixe... ou o sino? | Bola, **Peixe**, Sino | O peixe! Ha ha! Ele quer é água! |
+| 25 Luzes de Natal | 4 | T15 forma | Qual enfeite é um triângulo? A bola... o pinheirinho... ou a estrela? | Bola, **Pinheirinho**, Estrela | O pinheirinho! Três pontinhas: é um triângulo! |
+| 25 Luzes de Natal | 5 | T07 diferente | Um destes enfeites é diferente! Qual é? | (cena) | O quadrado! Os outros são redondinhos! |
+| 25 Luzes de Natal | 6 | T10 cartas | As cartas rodopiaram! Onde ela foi parar? No um... no dois... ou no três? | Bola, **Luzinha**, Meia | No número um! Peguei a luzinha! |
+| 25 Luzes de Natal | 7 | T05 o que falta | O presente está sem uma coisa! O que será? A roda... o laço... ou a asa? | Roda, **Laço**, Asa | O laço! Agora sim, que presentão! |
+| 25 Luzes de Natal | 8 | T08 sequência | Olha a fila de enfeites! O que vem depois? O triângulo... a estrela... ou o círculo? | **Triângulo**, Estrela, Círculo | O triângulo! Círculo, triângulo, círculo, triângulo! |
+| 25 Luzes de Natal | 9 | T04 sombra | De quem é essa sombra? Do presente... da árvore de Natal... ou do sino? | Presente, **Árvore de Natal**, Sino | Da árvore de Natal! Olha as pontinhas dela! |
+| 25 Luzes de Natal | 10 | T03 3 opções | De que cor é a neve? Branca... rosa... ou preta? | **Branca**, Rosa, Preta | Branca! Branquinha como a Tuti! |
+| 25 Luzes de Natal | 11 | T06 maior/menor | Qual estrela é a menor? A da esquerda... ou a da direita? | (cena) | A da direita! Pequenina e brilhante! |
+| 25 Luzes de Natal | 12 | T12 quem sumiu | Piscou, sumiu! Qual enfeite saiu daqui? O pirulito... a meia... ou a estrela? | Pirulito, Meia, **Estrela** | A estrela! Foi lá pro topo da árvore! |
 
 ## Falas de ligação
 
@@ -246,6 +258,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 22 Véspera de Natal | *gancho:* Isso! É véspera de Natal. Vem brincar! · *metade:* Metade! Falta pouco pro Papai Noel chegar! · *ultimo:* Agora a surpresa: vamos deixar a sala quentinha! · *encerramento:* Uhuu! Você completou os doze desafios! Agora é hora de dormir, que o Papai Noel já vem. Boa noite! Volta amanhã pra brincar mais! |
 | 23 Reis Magos | *abertura:* Oi, amiguinho! Hoje a gente vai passear com os reis magos! · *encerramento:* Uhuu! Que passeio gostoso! Os reis magos encontraram o menino Jesus e deram os presentes com muito carinho. Vem brincar comigo de novo! · *gancho:* Hoje a gente vai passear com os reis magos. São doze brincadeiras, e a última é uma surpresa. Vem comigo? · *surpresa:* Olha, a estrela está passeando! Vamos passear também? · *metade:* Já passeamos um montão! Está gostoso brincar com você! · *ultimo:* Estamos chegando! Agora vem a brincadeira surpresa! |
 | 24 Ovelhinha Perdida | *gancho:* Eba! Tem mais onze no pasto. Vamos? · *contagem:* Um... dois... três... quatro! · *metade:* Passamos da metade! A ovelhinha está adorando! · *ultimo:* Última brincadeira! Tem alguém atrás do morro! · *encerramento:* Uhuu! O pastor achou a ovelhinha e voltou todo feliz, com ela no colo! Jesus cuida da gente assim, com muito carinho. Até o próximo quiz! |
+| 25 Luzes de Natal | *encerramento:* Uhuu! A árvore acendeu inteirinha! Você já sabe as cores e as formas. Feliz Natal! Te espero no próximo! · *gancho:* Boa! Tem mais onze. Bora? · *formas:* Quanta cor! Agora vamos brincar com as formas! · *metade:* Metade da árvore já brilha! Continua comigo! · *ultimo:* Agora o final! Não pisca, hein? |
 
 ## Fora do formato
 

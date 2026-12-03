@@ -24,7 +24,7 @@ const bola = lz.enfeiteCirculo();
 const cor = (c) => () => require('../kit').R(200, 200, 600, 600, 90, c);
 
 module.exports = [
-  { n: 1, tipo: 'cor', texto: 'Qual luz apagou?', opcoes: [{ id: 'vermelha', rotulo: 'Vermelha' }, { id: 'azul', rotulo: 'Azul', certa: true }] },
+  { n: 1, tipo: 'qualCor', texto: 'Qual luz apagou?', opcoes: [{ id: 'vermelha', rotulo: 'Vermelha' }, { id: 'azul', rotulo: 'Azul', certa: true }] },
   { n: 2, tipo: 'contar', texto: 'Conte as luzes!' },
   {
     n: 3,

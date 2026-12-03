@@ -265,6 +265,10 @@ Série nova "Jogos da Tuti": 12 desafios de memória de cinco tipos (cartas que 
 | 1 a 6 | Narrativa, imagens, narração, animação (6 min 04 s), legendas e pacote do YouTube | Aprovadas (pelo Claude, por decisão do dono do canal) |
 | 7 | Publicação | Pronto para subir. O passo a passo está em `v24-biblico-ovelha-perdida/youtube/como-publicar.md` |
 
+### Vídeo 25 — Quiz de Natal: as Luzes de Natal
+
+Cores e formas com as luzes e os enfeites da árvore. Primeiro vídeo com o tipo T15 (qual é a cor / qual é a forma): abre em "qual luz apagou?", com duas opções e cronômetro de 5 s. Conta até sete, tem o comparar que pede a menor e termina no "quem sumiu?". Miniatura única, roxa, "QUAL COR?". Arte nova em `src/art/luzes.js`. Três Shorts "3 em 1".
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4
