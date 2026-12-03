@@ -1,0 +1,391 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v25_p1_pergunta": {
+      "texto": "Ih! Qual luz apagou? A vermelha... ou a azul?",
+      "dur": 4.35,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.46
+        },
+        {
+          "ini": 0.66,
+          "fim": 1.66
+        },
+        {
+          "ini": 2.16,
+          "fim": 3
+        },
+        {
+          "ini": 3.6,
+          "fim": 4.35
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p1_resposta": {
+      "texto": "A azul! Acende, luzinha!",
+      "dur": 2.44,
+      "estilo": "animada"
+    },
+    "v25_p2_pergunta": {
+      "texto": "Quantas luzes acesas? Conta comigo!",
+      "dur": 3.14,
+      "estilo": "animada"
+    },
+    "v25_p2_contagem": {
+      "texto": "Um... dois... três... quatro... cinco... seis... sete!",
+      "dur": 8.12,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.39
+        },
+        {
+          "ini": 1.09,
+          "fim": 1.7
+        },
+        {
+          "ini": 2.4,
+          "fim": 2.98
+        },
+        {
+          "ini": 3.68,
+          "fim": 4.27
+        },
+        {
+          "ini": 4.97,
+          "fim": 5.66
+        },
+        {
+          "ini": 6.36,
+          "fim": 7.02
+        },
+        {
+          "ini": 7.72,
+          "fim": 8.12
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p2_resposta": {
+      "texto": "Sete luzes! Que árvore brilhante!",
+      "dur": 2.65,
+      "estilo": "animada"
+    },
+    "v25_p3_pergunta": {
+      "texto": "Qual enfeite é um triângulo? A bola... o pinheirinho... ou a estrela?",
+      "dur": 7.08,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.68
+        },
+        {
+          "ini": 2.58,
+          "fim": 3.36
+        },
+        {
+          "ini": 4.36,
+          "fim": 5.25
+        },
+        {
+          "ini": 6.25,
+          "fim": 7.08
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p3_resposta": {
+      "texto": "O pinheirinho! Três pontinhas: é um triângulo!",
+      "dur": 3.83,
+      "estilo": "animada"
+    },
+    "v25_p4_pergunta": {
+      "texto": "De quem é essa sombra? Do presente... da árvore de Natal... ou do sino?",
+      "dur": 7.28,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.32
+        },
+        {
+          "ini": 2.22,
+          "fim": 3.19
+        },
+        {
+          "ini": 4.19,
+          "fim": 5.47
+        },
+        {
+          "ini": 6.47,
+          "fim": 7.28
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p4_resposta": {
+      "texto": "Da árvore de Natal! Olha as pontinhas dela!",
+      "dur": 3.2,
+      "estilo": "animada"
+    },
+    "v25_p5_pergunta": {
+      "texto": "O presente está sem uma coisa! O que será? A roda... o laço... ou a asa?",
+      "dur": 8.12,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.93
+        },
+        {
+          "ini": 2.43,
+          "fim": 3.08
+        },
+        {
+          "ini": 3.98,
+          "fim": 4.69
+        },
+        {
+          "ini": 5.69,
+          "fim": 6.39
+        },
+        {
+          "ini": 7.39,
+          "fim": 8.12
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p5_resposta": {
+      "texto": "O laço! Agora sim, que presentão!",
+      "dur": 2.68,
+      "estilo": "animada"
+    },
+    "v25_p6_pergunta": {
+      "texto": "Qual estrela é a menor? A da esquerda... ou a da direita?",
+      "dur": 5.07,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.4
+        },
+        {
+          "ini": 2.3,
+          "fim": 3.27
+        },
+        {
+          "ini": 4.27,
+          "fim": 5.07
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p6_resposta": {
+      "texto": "A da direita! Pequenina e brilhante!",
+      "dur": 3,
+      "estilo": "animada"
+    },
+    "v25_p7_pergunta": {
+      "texto": "Um destes enfeites é diferente! Qual é?",
+      "dur": 3.17,
+      "estilo": "animada"
+    },
+    "v25_p7_resposta": {
+      "texto": "O quadrado! Os outros são redondinhos!",
+      "dur": 3.06,
+      "estilo": "animada"
+    },
+    "v25_p8_pergunta": {
+      "texto": "Olha a fila de enfeites! O que vem depois? O triângulo... a estrela... ou o círculo?",
+      "dur": 8.96,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.87
+        },
+        {
+          "ini": 2.37,
+          "fim": 3.49
+        },
+        {
+          "ini": 4.39,
+          "fim": 5.27
+        },
+        {
+          "ini": 6.27,
+          "fim": 7.08
+        },
+        {
+          "ini": 8.08,
+          "fim": 8.96
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p8_resposta": {
+      "texto": "O triângulo! Círculo, triângulo, círculo, triângulo!",
+      "dur": 4.16,
+      "estilo": "animada"
+    },
+    "v25_p9_pergunta": {
+      "texto": "Qual destes não é enfeite de Natal? A bola... o peixe... ou o sino?",
+      "dur": 7.8,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.31
+        },
+        {
+          "ini": 3.21,
+          "fim": 3.96
+        },
+        {
+          "ini": 4.96,
+          "fim": 5.84
+        },
+        {
+          "ini": 6.84,
+          "fim": 7.8
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p9_resposta": {
+      "texto": "O peixe! Ha ha! Ele quer é água!",
+      "dur": 3.43,
+      "estilo": "animada"
+    },
+    "v25_p10_mostrar": {
+      "texto": "Olhe bem onde a luzinha está.",
+      "dur": 1.63,
+      "estilo": "animada"
+    },
+    "v25_p10_pergunta": {
+      "texto": "As cartas rodopiaram! Onde ela foi parar? No um... no dois... ou no três?",
+      "dur": 8.11,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.56
+        },
+        {
+          "ini": 2.06,
+          "fim": 3.17
+        },
+        {
+          "ini": 3.97,
+          "fim": 4.6
+        },
+        {
+          "ini": 5.5,
+          "fim": 6.29
+        },
+        {
+          "ini": 7.19,
+          "fim": 8.11
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p10_resposta": {
+      "texto": "No número um! Peguei a luzinha!",
+      "dur": 2.46,
+      "estilo": "animada"
+    },
+    "v25_p11_pergunta": {
+      "texto": "De que cor é a neve? Branca... rosa... ou preta?",
+      "dur": 6.23,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.41
+        },
+        {
+          "ini": 2.31,
+          "fim": 2.94
+        },
+        {
+          "ini": 3.94,
+          "fim": 4.5
+        },
+        {
+          "ini": 5.5,
+          "fim": 6.23
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p11_resposta": {
+      "texto": "Branca! Branquinha como a Tuti!",
+      "dur": 2.47,
+      "estilo": "animada"
+    },
+    "v25_p12_mostrar": {
+      "texto": "Olhe bem os três enfeites!",
+      "dur": 1.98,
+      "estilo": "animada"
+    },
+    "v25_p12_pergunta": {
+      "texto": "Piscou, sumiu! Qual enfeite saiu daqui? O pirulito... a meia... ou a estrela?",
+      "dur": 9.1,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.47
+        },
+        {
+          "ini": 1.97,
+          "fim": 3.53
+        },
+        {
+          "ini": 4.43,
+          "fim": 5.45
+        },
+        {
+          "ini": 6.45,
+          "fim": 7.18
+        },
+        {
+          "ini": 8.18,
+          "fim": 9.1
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v25_p12_resposta": {
+      "texto": "A estrela! Foi lá pro topo da árvore!",
+      "dur": 2.651,
+      "estilo": "animada"
+    },
+    "v25_v2_gancho": {
+      "texto": "Boa! Tem mais onze. Bora?",
+      "dur": 2.951,
+      "estilo": "animada"
+    },
+    "v25_v2_formas": {
+      "texto": "Quanta cor! Agora vamos brincar com as formas!",
+      "dur": 3.69,
+      "estilo": "animada"
+    },
+    "v25_v2_metade": {
+      "texto": "Metade da árvore já brilha! Continua comigo!",
+      "dur": 3.88,
+      "estilo": "animada"
+    },
+    "v25_v2_ultimo": {
+      "texto": "Agora o final! Não pisca, hein?",
+      "dur": 3.06,
+      "estilo": "animada"
+    },
+    "v25_v2_encerramento": {
+      "texto": "Uhuu! A árvore acendeu inteirinha! Você já sabe as cores e as formas. Feliz Natal! Te espero no próximo!",
+      "dur": 9.221,
+      "estilo": "animada"
+    }
+  }
+}

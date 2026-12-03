@@ -58,6 +58,17 @@ const FALAS = [
   { id: 's5p_q1', texto: 'Quantos pinguins? Conte rápido!', tipo: 'fala' },
   { id: 's5p_q2', texto: 'E quantos ursos-polares?', tipo: 'fala' },
   { id: 's5p_q3', texto: 'A última! Quantos presentes?', tipo: 'fala' },
+  // Vídeo 25 · as Luzes de Natal
+  { id: 's5l_q1', texto: 'Quantas luzes acesas? Conte rápido!', tipo: 'fala' },
+  { id: 's5l_q2', texto: 'E quantas bolas?', tipo: 'fala' },
+  { id: 's1l_q1', texto: 'Qual enfeite é diferente? Rápido!', tipo: 'fala' },
+  { id: 's1l_r1', texto: 'O quadrado!', tipo: 'fala' },
+  { id: 's1l_r2', texto: 'O pinheirinho!', tipo: 'fala' },
+  { id: 's1l_r3', texto: 'A luz azul!', tipo: 'fala' },
+  { id: 's4l_q1', texto: 'O que não vai na árvore? Rápido!', tipo: 'fala' },
+  { id: 's4l_r1', texto: 'O peixe! Ele quer é água!', tipo: 'fala' },
+  { id: 's4l_r2', texto: 'O sapato! Ha ha!', tipo: 'fala' },
+  { id: 's4l_r3', texto: 'A roda! Essa é do carrinho!', tipo: 'fala' },
   // S3 · qual é o maior?
   { id: 's3m_q1', texto: 'Qual é o maior? Rápido!', tipo: 'fala' },
   { id: 's3m_r1', texto: 'O da direita!', tipo: 'fala' },

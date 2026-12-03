@@ -289,6 +289,56 @@
       "texto": "A última! Quantos presentes?",
       "dur": 2.66,
       "estilo": "animada"
+    },
+    "s5l_q1": {
+      "texto": "Quantas luzes acesas? Conte rápido!",
+      "dur": 3.15,
+      "estilo": "animada"
+    },
+    "s5l_q2": {
+      "texto": "E quantas bolas?",
+      "dur": 1.33,
+      "estilo": "animada"
+    },
+    "s1l_q1": {
+      "texto": "Qual enfeite é diferente? Rápido!",
+      "dur": 2.74,
+      "estilo": "animada"
+    },
+    "s1l_r1": {
+      "texto": "O quadrado!",
+      "dur": 0.9,
+      "estilo": "animada"
+    },
+    "s1l_r2": {
+      "texto": "O pinheirinho!",
+      "dur": 0.94,
+      "estilo": "animada"
+    },
+    "s1l_r3": {
+      "texto": "A luz azul!",
+      "dur": 0.94,
+      "estilo": "animada"
+    },
+    "s4l_q1": {
+      "texto": "O que não vai na árvore? Rápido!",
+      "dur": 2.43,
+      "estilo": "animada"
+    },
+    "s4l_r1": {
+      "texto": "O peixe! Ele quer é água!",
+      "dur": 2.23,
+      "estilo": "animada"
+    },
+    "s4l_r2": {
+      "texto": "O sapato! Ha ha!",
+      "dur": 1.945,
+      "estilo": "animada"
+    },
+    "s4l_r3": {
+      "texto": "A roda! Essa é do carrinho!",
+      "dur": 2.2,
+      "estilo": "animada"
     }
   }
 }

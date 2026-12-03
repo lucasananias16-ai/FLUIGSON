@@ -476,6 +476,90 @@ const SHORTS = [
       tags: ['quiz infantil', 'contar até 5', 'números para crianças', 'polo norte', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
     },
   },
+  {
+    // S5 · conte rápido! (as Luzes de Natal)
+    id: 'v25_short1',
+    pasta: 'v25-natal-luzes',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const lz = require('../art/luzes');
+      const nums = (lista, certo, fundo) => lista.map((x) => ({ texto: String(x), fundo, certa: x === certo }));
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s5l_q1', 's5l_q2', 's5p_q3'], r: ['s5_r2', 's5_r1', 's5_r3'], fim: 's3_fim' },
+        fundo: fundos.sala,
+        tutiOpts: { gorro: true },
+        perguntas: [
+          { painel: 'contar', arte: lz.lampadaDe(lz.CORES.amarela), n: 4, fundo: '#34498F', opcoes: nums([3, 4, 5], 4, '#FFF1B8') },
+          { painel: 'contar', arte: lz.enfeiteCirculo(), n: 3, fundo: '#CFF1E0', opcoes: nums([3, 2, 4], 3, '#CFE6FF') },
+          { painel: 'contar', arte: () => lz.caixaPresente(), n: 5, fundo: '#E4DAFB', opcoes: nums([4, 3, 5], 5, '#FFD9E4') },
+        ],
+      });
+    },
+    textos: {
+      titulo: 'Quantas luzes acesas? 💡 Acerta as 3? #shorts',
+      descricao: 'Luzes, bolas e presentes: conte rápido em 3 segundos! 💡\n\nQuiz completo: Quiz de Natal para Crianças 💡 As Luzes de Natal (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'contar até 5', 'números para crianças', 'luzes de natal', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
+  {
+    // S1 · qual é o diferente? (as Luzes de Natal)
+    id: 'v25_short2',
+    pasta: 'v25-natal-luzes',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const lz = require('../art/luzes');
+      const objetos = require('../art/objetos');
+      const q = (fundo, opcoes) => ({ painel: 'texto', texto: '?', fundo, opcoes });
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s1l_q1', 's3_e_agora', 's3_ultima'], r: ['s1l_r1', 's1l_r2', 's1l_r3'], fim: 's3_fim' },
+        fundo: fundos.sala,
+        tutiOpts: { gorro: true },
+        perguntas: [
+          q('#FFE0C7', [{ arte: lz.enfeiteCirculo(), fundo: '#CFE6FF' }, { arte: lz.enfeiteQuadrado(), fundo: '#CFE6FF', certa: true }, { arte: lz.enfeiteCirculo(), fundo: '#CFE6FF' }]),
+          q('#CFE6FF', [{ arte: lz.pinheirinho, fundo: '#E4DAFB', certa: true }, { arte: objetos.estrela, fundo: '#E4DAFB' }, { arte: objetos.estrela, fundo: '#E4DAFB' }]),
+          q('#E4DAFB', [{ arte: lz.lampadaDe(lz.CORES.vermelha), fundo: '#FFF1B8' }, { arte: lz.lampadaDe(lz.CORES.vermelha), fundo: '#FFF1B8' }, { arte: lz.lampadaDe(lz.CORES.azul), fundo: '#FFF1B8', certa: true }]),
+        ],
+      });
+    },
+    textos: {
+      titulo: 'Qual enfeite é diferente? 🎄 Acerta as 3? #shorts',
+      descricao: 'Formas e cores na árvore de Natal: ache o enfeite diferente em 3 segundos! 🎄\n\nQuiz completo: Quiz de Natal para Crianças 💡 As Luzes de Natal (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'qual é o diferente', 'cores e formas', 'luzes de natal', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
+  {
+    // S4 · o que não combina? (as Luzes de Natal)
+    id: 'v25_short3',
+    pasta: 'v25-natal-luzes',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const lz = require('../art/luzes');
+      const sala = require('../art/sala');
+      const vp = require('../art/vespera');
+      const mar = require('../art/mar');
+      const cr = require('../art/criacao');
+      const objetos = require('../art/objetos');
+      const arvore = (fundo, opcoes) => ({ painel: 'figura', arte: lz.arvoreCard, fundo, opcoes });
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s4l_q1', 's3_e_agora', 's3_ultima'], r: ['s4l_r1', 's4l_r2', 's4l_r3'], fim: 's3_fim' },
+        fundo: fundos.sala,
+        tutiOpts: { gorro: true },
+        perguntas: [
+          arvore('#E4DAFB', [{ arte: lz.enfeiteCirculo(), fundo: '#FFF1B8' }, { arte: () => mar.peixinho('#FFA53A'), fundo: '#CFE6FF', certa: true }, { arte: sala.sino, fundo: '#FFD9E4' }]),
+          arvore('#CFE6FF', [{ arte: cr.correr, fundo: '#FFF1B8', certa: true }, { arte: objetos.estrela, fundo: '#E4DAFB' }, { arte: lz.lampadaDe(lz.CORES.rosa), fundo: '#CFF1E0' }]),
+          arvore('#FFE0C7', [{ arte: vp.meia, fundo: '#CFF1E0' }, { arte: lz.pinheirinho, fundo: '#FFF1B8' }, { arte: lz.roda, fundo: '#CFE6FF', certa: true }]),
+        ],
+      });
+    },
+    textos: {
+      titulo: 'O que não vai na árvore? 😂 Acerta as 3? #shorts',
+      descricao: 'Peixe na árvore de Natal? Ache o que não combina em 3 segundos! 😂\n\nQuiz completo: Quiz de Natal para Crianças 💡 As Luzes de Natal (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'o que não combina', 'árvore de natal', 'luzes de natal', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
   // ---- Shorts nativos "3 em 1" (padrão de Shorts v2, 23/11/2026): um formato por dia, em rodízio ----
   {
     // S1 · qual é o diferente?
