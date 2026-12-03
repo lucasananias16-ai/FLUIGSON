@@ -233,6 +233,18 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 25 Luzes de Natal | 10 | T03 3 opções | De que cor é a neve? Branca... rosa... ou preta? | **Branca**, Rosa, Preta | Branca! Branquinha como a Tuti! |
 | 25 Luzes de Natal | 11 | T06 maior/menor | Qual estrela é a menor? A da esquerda... ou a da direita? | (cena) | A da direita! Pequenina e brilhante! |
 | 25 Luzes de Natal | 12 | T12 quem sumiu | Piscou, sumiu! Qual enfeite saiu daqui? O pirulito... a meia... ou a estrela? | Pirulito, Meia, **Estrela** | A estrela! Foi lá pro topo da árvore! |
+| 26 Bebê Moisés | 1 | T03 2 opções | Psiu! Quem está no cestinho? O bebê... ou o patinho? | **Bebê**, Patinho | O bebê! Oi, bebê Moisés! |
+| 26 Bebê Moisés | 2 | T06 maior/menor | Qual peixinho é o maior? O da esquerda... ou o da direita? | (cena) | O da direita! Que peixão! |
+| 26 Bebê Moisés | 3 | T11 quem chegou primeiro | Quem chegou primeiro? A borboleta... o sapo... ou a pata? | Borboleta, **Sapo**, Pata | O sapo! Chegou pulando! |
+| 26 Bebê Moisés | 4 | T18 verdade ou brincadeira | O cestinho saiu voando pelo céu! É verdade... ou é brincadeira? | Verdade, **Brincadeira** | Brincadeira! Ha ha! Ele ficou foi balançando na água! |
+| 26 Bebê Moisés | 5 | T07 diferente | Um destes bichinhos é diferente! Qual é? | (cena) | O sapinho! Os outros são patinhos! |
+| 26 Bebê Moisés | 6 | T02 contar | Quantos patinhos nadam atrás do cestinho? Conta comigo! | (cena) | Seis patinhos! Quá, quá, quá! |
+| 26 Bebê Moisés | 7 | T04 sombra | De quem é essa sombra na água? Da tartaruga... do pato... ou do peixe? | Tartaruga, **Pato**, Peixe | Do pato! Olha o biquinho dele! |
+| 26 Bebê Moisés | 8 | T09 intruso | Quem não nada no rio? O peixe... a girafa... ou o pato? | Peixe, **Girafa**, Pato | A girafa! Ha ha! O pescoção ia ficar de fora! |
+| 26 Bebê Moisés | 9 | T05 o que falta | O bebê está com frio! O que falta no cestinho? A coroa... o cobertor... ou o tambor? | Coroa, **Cobertor**, Tambor | O cobertor! Agora ele dorme quentinho! |
+| 26 Bebê Moisés | 10 | T10 cartas | As cartas deram a volta! Onde ele ficou? No um... no dois... ou no três? | **Bebê**, Flor, Pato | No número dois! Achei você, bebê! |
+| 26 Bebê Moisés | 11 | T03 3 opções | Quem achou o cestinho no rio? A princesa... o pastor... ou o rei? | **Princesa**, Pastor, Rei | A princesa! Ela cuidou do bebê com carinho! |
+| 26 Bebê Moisés | 12 | T01 achar | A irmã do bebê ficou escondida, vigiando! Cadê a Miriã? | (cena) | Achou! Ela cuidou do irmãozinho o tempo todo! |
 
 ## Falas de ligação
 
@@ -259,6 +271,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 23 Reis Magos | *abertura:* Oi, amiguinho! Hoje a gente vai passear com os reis magos! · *encerramento:* Uhuu! Que passeio gostoso! Os reis magos encontraram o menino Jesus e deram os presentes com muito carinho. Vem brincar comigo de novo! · *gancho:* Hoje a gente vai passear com os reis magos. São doze brincadeiras, e a última é uma surpresa. Vem comigo? · *surpresa:* Olha, a estrela está passeando! Vamos passear também? · *metade:* Já passeamos um montão! Está gostoso brincar com você! · *ultimo:* Estamos chegando! Agora vem a brincadeira surpresa! |
 | 24 Ovelhinha Perdida | *gancho:* Eba! Tem mais onze no pasto. Vamos? · *contagem:* Um... dois... três... quatro! · *metade:* Passamos da metade! A ovelhinha está adorando! · *ultimo:* Última brincadeira! Tem alguém atrás do morro! · *encerramento:* Uhuu! O pastor achou a ovelhinha e voltou todo feliz, com ela no colo! Jesus cuida da gente assim, com muito carinho. Até o próximo quiz! |
 | 25 Luzes de Natal | *encerramento:* Uhuu! A árvore acendeu inteirinha! Você já sabe as cores e as formas. Feliz Natal! Te espero no próximo! · *gancho:* Boa! Tem mais onze. Bora? · *formas:* Quanta cor! Agora vamos brincar com as formas! · *metade:* Metade da árvore já brilha! Continua comigo! · *ultimo:* Agora o final! Não pisca, hein? |
+| 26 Bebê Moisés | *encerramento:* Uhuu! A irmã vigiou e a princesa cuidou do bebê Moisés! Deus não tirou os olhos dele. E não tira os olhos de você! Tchau, tchau! · *gancho:* Vem cuidar dele comigo! · *rio:* O rio vai levando o cestinho. Segue ele! · *metade:* Meio caminho no rio! O bebê está sorrindo! · *ultimo:* Chegou o último! Quem ficou de olho no bebê? |
 
 ## Fora do formato
 

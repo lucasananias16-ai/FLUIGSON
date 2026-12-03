@@ -1,0 +1,290 @@
+1
+00:00:00,500 --> 00:00:02,270
+Psiu! Quem está no cestinho?
+
+2
+00:00:02,520 --> 00:00:03,630
+O bebê...
+
+3
+00:00:03,710 --> 00:00:04,910
+ou o patinho?
+
+4
+00:00:11,160 --> 00:00:13,610
+O bebê! Oi, bebê Moisés!
+
+5
+00:00:15,100 --> 00:00:16,860
+Vem cuidar dele comigo!
+
+6
+00:00:18,333 --> 00:00:19,683
+Qual peixinho é o maior?
+
+7
+00:00:20,333 --> 00:00:21,533
+O da esquerda...
+
+8
+00:00:22,163 --> 00:00:23,363
+ou o da direita?
+
+9
+00:00:30,313 --> 00:00:32,883
+O da direita! Que peixão!
+
+10
+00:00:35,273 --> 00:00:38,253
+Olha quem vem ver o
+bebê, um de cada vez!
+
+11
+00:00:45,150 --> 00:00:46,650
+Quem chegou primeiro?
+
+12
+00:00:47,300 --> 00:00:48,500
+A borboleta...
+
+13
+00:00:49,060 --> 00:00:50,260
+o sapo...
+
+14
+00:00:50,820 --> 00:00:52,020
+ou a pata?
+
+15
+00:01:03,830 --> 00:01:06,320
+O sapo! Chegou pulando!
+
+16
+00:01:08,933 --> 00:01:11,133
+O cestinho saiu voando pelo céu!
+
+17
+00:01:11,583 --> 00:01:12,783
+É verdade...
+
+18
+00:01:13,193 --> 00:01:14,443
+ou é brincadeira?
+
+19
+00:01:26,633 --> 00:01:29,103
+Brincadeira! Ha ha!
+
+20
+00:01:29,183 --> 00:01:31,483
+Ele ficou foi balançando na água!
+
+21
+00:01:33,523 --> 00:01:36,713
+O rio vai levando o cestinho. Segue ele!
+
+22
+00:01:38,507 --> 00:01:42,257
+Um destes bichinhos é diferente! Qual é?
+
+23
+00:01:54,497 --> 00:01:57,687
+O sapinho! Os outros são patinhos!
+
+24
+00:02:00,407 --> 00:02:03,037
+Quantos patinhos nadam
+atrás do cestinho?
+
+25
+00:02:03,147 --> 00:02:04,347
+Conta comigo!
+
+26
+00:02:04,697 --> 00:02:05,697
+Um...
+
+27
+00:02:05,777 --> 00:02:06,977
+dois...
+
+28
+00:02:07,107 --> 00:02:08,307
+três...
+
+29
+00:02:08,387 --> 00:02:09,587
+quatro...
+
+30
+00:02:09,747 --> 00:02:10,947
+cinco...
+
+31
+00:02:11,197 --> 00:02:12,397
+seis!
+
+32
+00:02:13,417 --> 00:02:15,887
+Seis patinhos! Quá, quá, quá!
+
+33
+00:02:18,323 --> 00:02:19,963
+Meio caminho no rio!
+
+34
+00:02:20,423 --> 00:02:21,973
+O bebê está sorrindo!
+
+35
+00:02:23,983 --> 00:02:26,123
+De quem é essa sombra na água?
+
+36
+00:02:26,773 --> 00:02:27,993
+Da tartaruga...
+
+37
+00:02:28,743 --> 00:02:29,943
+do pato...
+
+38
+00:02:30,533 --> 00:02:31,733
+ou do peixe?
+
+39
+00:02:43,773 --> 00:02:46,933
+Do pato! Olha o biquinho dele!
+
+40
+00:02:49,817 --> 00:02:51,267
+Quem não nada no rio?
+
+41
+00:02:51,917 --> 00:02:53,117
+O peixe...
+
+42
+00:02:53,697 --> 00:02:54,897
+a girafa...
+
+43
+00:02:55,537 --> 00:02:56,737
+ou o pato?
+
+44
+00:03:08,517 --> 00:03:10,297
+A girafa! Ha ha!
+
+45
+00:03:10,377 --> 00:03:12,687
+O pescoção ia ficar de fora!
+
+46
+00:03:15,617 --> 00:03:17,427
+O bebê está com frio!
+
+47
+00:03:17,677 --> 00:03:19,397
+O que falta no cestinho?
+
+48
+00:03:20,047 --> 00:03:21,247
+A coroa...
+
+49
+00:03:21,797 --> 00:03:22,997
+o cobertor...
+
+50
+00:03:23,567 --> 00:03:24,767
+ou o tambor?
+
+51
+00:03:36,807 --> 00:03:39,687
+O cobertor! Agora ele dorme quentinho!
+
+52
+00:03:42,657 --> 00:03:44,427
+Olhe bem onde o bebê está.
+
+53
+00:03:49,737 --> 00:03:51,297
+As cartas deram a volta!
+
+54
+00:03:51,547 --> 00:03:52,747
+Onde ele ficou?
+
+55
+00:03:53,237 --> 00:03:54,437
+No um...
+
+56
+00:03:54,757 --> 00:03:55,957
+no dois...
+
+57
+00:03:56,457 --> 00:03:57,657
+ou no três?
+
+58
+00:04:09,777 --> 00:04:13,037
+No número dois! Achei você, bebê!
+
+59
+00:04:15,950 --> 00:04:17,980
+Quem achou o cestinho no rio?
+
+60
+00:04:18,630 --> 00:04:19,910
+A princesa...
+
+61
+00:04:20,660 --> 00:04:21,860
+o pastor...
+
+62
+00:04:22,470 --> 00:04:23,670
+ou o rei?
+
+63
+00:04:35,600 --> 00:04:38,930
+A princesa! Ela cuidou
+do bebê com carinho!
+
+64
+00:04:41,000 --> 00:04:44,480
+Chegou o último! Quem
+ficou de olho no bebê?
+
+65
+00:04:46,273 --> 00:04:49,403
+A irmã do bebê ficou
+escondida, vigiando!
+
+66
+00:04:49,833 --> 00:04:51,033
+Cadê a Miriã?
+
+67
+00:05:03,143 --> 00:05:06,703
+Achou! Ela cuidou do
+irmãozinho o tempo todo!
+
+68
+00:05:09,467 --> 00:05:12,017
+Uhuu! A irmã vigiou e a
+princesa cuidou do bebê Moisés!
+
+69
+00:05:12,097 --> 00:05:14,917
+Deus não tirou os olhos dele.
+
+70
+00:05:15,077 --> 00:05:19,047
+E não tira os olhos de você!
+
+71
+00:05:19,277 --> 00:05:20,477
+Tchau, tchau!

@@ -29,7 +29,7 @@ const H = 1920;
 const { LINE, f } = P;
 const CONT = 3;
 const PAINEL = { x: 400, y: 500, w: 640, h: 500 };
-const OPC = { y: 1035, size: 300, x: [45, 390, 735] };
+const OPC = { y: 1035, size: 300, x: [45, 390, 735], x2: [200, 580] }; // `x2`: quando a pergunta tem só duas opções (verdade ou brincadeira)
 const TUTI = { left: -50, top: 520, width: 480, height: 528 };
 
 /**
@@ -114,7 +114,7 @@ function criarTresSombras({ narrDir, ids, perguntas, fundo, tutiOpts = {} }) {
   const grupos = perguntas
     .map((p, k) => {
       const cards = p.opcoes
-        .map((o, i) => `<div class="lugar" style="left:${OPC.x[i]}px"><div class="opc" id="o${k}_${i}" style="background:${o.fundo || '#fff'}">${opcHtml(o)}<div class="ok" id="k${k}_${i}">${P.CHECK_SVG}</div></div></div>`)
+        .map((o, i) => `<div class="lugar" style="left:${(p.opcoes.length === 2 ? OPC.x2 : OPC.x)[i]}px"><div class="opc" id="o${k}_${i}" style="background:${o.fundo || '#fff'}">${opcHtml(o)}<div class="ok" id="k${k}_${i}">${P.CHECK_SVG}</div></div></div>`)
         .join('');
       return (
         `<div class="q" id="q${k}">` +
@@ -202,7 +202,7 @@ function criarTresSombras({ narrDir, ids, perguntas, fundo, tutiOpts = {} }) {
       } else {
         ops.push({ id: `c${k}`, style: `transform:scale(${f(pop)})` });
       }
-      for (let i = 0; i < 3; i++) {
+      for (let i = 0; i < perguntas[k].opcoes.length; i++) {
         const ok = i === certa[k];
         const bal = 4 * Math.sin(t * 2 * Math.PI * 1.1 + i * 2); // as opções balançam durante a contagem
         const conta = t >= q.contagem && t < q.revela ? 1 : 0;
@@ -214,7 +214,7 @@ function criarTresSombras({ narrDir, ids, perguntas, fundo, tutiOpts = {} }) {
       }
     }
     for (let k = 0; k < 3; k++) {
-      for (let i = 0; i < 3; i++) {
+      for (let i = 0; i < perguntas[k].opcoes.length; i++) {
         const kok = i === certa[k] && t >= Q[k].revela && !(k === 0 && t >= T.volta - 0.35) ? Z.outBack(Z.prog(t, Q[k].revela + 0.1, 0.35), 2) : 0;
         ops.push({ id: `k${k}_${i}`, style: `transform:scale(${f(kok)})` });
       }

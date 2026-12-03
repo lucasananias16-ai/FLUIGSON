@@ -269,6 +269,10 @@ Série nova "Jogos da Tuti": 12 desafios de memória de cinco tipos (cartas que 
 
 Cores e formas com as luzes e os enfeites da árvore. Primeiro vídeo com o tipo T15 (qual é a cor / qual é a forma): abre em "qual luz apagou?", com duas opções e cronômetro de 5 s. Conta até sete, tem o comparar que pede a menor e termina no "quem sumiu?". Miniatura única, roxa, "QUAL COR?". Arte nova em `src/art/luzes.js`. Três Shorts "3 em 1".
 
+### Vídeo 26 — Quiz Bíblico: o Bebê Moisés no Cestinho
+
+A história de Êxodo 2, só com a parte boa: o bebê escondido no cestinho, a irmã vigiando e a princesa cuidando. Abre em "quem está no cestinho?" (duas opções em balões, cronômetro de 5 s) e termina achando a Miriã atrás dos juncos. Primeiro vídeo com o tipo T18, "é verdade ou é brincadeira?" (`criarVerdade`), e com a "viagem": em cada regancho o cestinho aparece mais adiante no rio (`rio.fundoViagem`). Arte nova em `src/art/rio.js`. O Short `v26_short1` usa o formato de duas opções, que o `tresEmUm.js` passou a aceitar.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

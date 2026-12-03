@@ -1,0 +1,353 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v26_p1_pergunta": {
+      "texto": "A irmã do bebê ficou escondida, vigiando! Cadê a Miriã?",
+      "dur": 4.47,
+      "estilo": "animada"
+    },
+    "v26_p1_resposta": {
+      "texto": "Achou! Ela cuidou do irmãozinho o tempo todo!",
+      "dur": 3.4,
+      "estilo": "animada"
+    },
+    "v26_p2_pergunta": {
+      "texto": "Quantos patinhos nadam atrás do cestinho? Conta comigo!",
+      "dur": 3.63,
+      "estilo": "animada"
+    },
+    "v26_p2_contagem": {
+      "texto": "Um... dois... três... quatro... cinco... seis!",
+      "dur": 7.21,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.38
+        },
+        {
+          "ini": 1.08,
+          "fim": 1.71
+        },
+        {
+          "ini": 2.41,
+          "fim": 2.99
+        },
+        {
+          "ini": 3.69,
+          "fim": 4.35
+        },
+        {
+          "ini": 5.05,
+          "fim": 5.8
+        },
+        {
+          "ini": 6.5,
+          "fim": 7.21
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p2_resposta": {
+      "texto": "Seis patinhos! Quá, quá, quá!",
+      "dur": 2.255,
+      "estilo": "animada"
+    },
+    "v26_p4_pergunta": {
+      "texto": "De quem é essa sombra na água? Da tartaruga... do pato... ou do peixe?",
+      "dur": 7.34,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.89
+        },
+        {
+          "ini": 2.79,
+          "fim": 3.76
+        },
+        {
+          "ini": 4.76,
+          "fim": 5.55
+        },
+        {
+          "ini": 6.55,
+          "fim": 7.34
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p4_resposta": {
+      "texto": "Do pato! Olha o biquinho dele!",
+      "dur": 2.989,
+      "estilo": "animada"
+    },
+    "v26_p5_pergunta": {
+      "texto": "O bebê está com frio! O que falta no cestinho? A coroa... o cobertor... ou o tambor?",
+      "dur": 8.75,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.56
+        },
+        {
+          "ini": 2.06,
+          "fim": 3.53
+        },
+        {
+          "ini": 4.43,
+          "fim": 5.18
+        },
+        {
+          "ini": 6.18,
+          "fim": 6.95
+        },
+        {
+          "ini": 7.95,
+          "fim": 8.75
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p5_resposta": {
+      "texto": "O cobertor! Agora ele dorme quentinho!",
+      "dur": 2.72,
+      "estilo": "animada"
+    },
+    "v26_p6_pergunta": {
+      "texto": "Qual peixinho é o maior? O da esquerda... ou o da direita?",
+      "dur": 4.54,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.1
+        },
+        {
+          "ini": 2,
+          "fim": 2.83
+        },
+        {
+          "ini": 3.83,
+          "fim": 4.54
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p6_resposta": {
+      "texto": "O da direita! Que peixão!",
+      "dur": 2.41,
+      "estilo": "animada"
+    },
+    "v26_p7_pergunta": {
+      "texto": "Um destes bichinhos é diferente! Qual é?",
+      "dur": 3.59,
+      "estilo": "animada"
+    },
+    "v26_p7_resposta": {
+      "texto": "O sapinho! Os outros são patinhos!",
+      "dur": 3.03,
+      "estilo": "animada"
+    },
+    "v26_p9_pergunta": {
+      "texto": "Quem não nada no rio? O peixe... a girafa... ou o pato?",
+      "dur": 6.26,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.2
+        },
+        {
+          "ini": 2.1,
+          "fim": 2.88
+        },
+        {
+          "ini": 3.88,
+          "fim": 4.72
+        },
+        {
+          "ini": 5.72,
+          "fim": 6.26
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p9_resposta": {
+      "texto": "A girafa! Ha ha! O pescoção ia ficar de fora!",
+      "dur": 4.01,
+      "estilo": "animada"
+    },
+    "v26_p10_mostrar": {
+      "texto": "Olhe bem onde o bebê está.",
+      "dur": 1.62,
+      "estilo": "animada"
+    },
+    "v26_p10_pergunta": {
+      "texto": "As cartas deram a volta! Onde ele ficou? No um... no dois... ou no três?",
+      "dur": 7.59,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.31
+        },
+        {
+          "ini": 1.81,
+          "fim": 2.7
+        },
+        {
+          "ini": 3.5,
+          "fim": 4.12
+        },
+        {
+          "ini": 5.02,
+          "fim": 5.82
+        },
+        {
+          "ini": 6.72,
+          "fim": 7.59
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p10_resposta": {
+      "texto": "No número dois! Achei você, bebê!",
+      "dur": 3.1,
+      "estilo": "animada"
+    },
+    "v26_p11_pergunta": {
+      "texto": "Quem achou o cestinho no rio? A princesa... o pastor... ou o rei?",
+      "dur": 7.21,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.78
+        },
+        {
+          "ini": 2.68,
+          "fim": 3.71
+        },
+        {
+          "ini": 4.71,
+          "fim": 5.52
+        },
+        {
+          "ini": 6.52,
+          "fim": 7.21
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p11_resposta": {
+      "texto": "A princesa! Ela cuidou do bebê com carinho!",
+      "dur": 3.17,
+      "estilo": "animada"
+    },
+    "v26_p14_mostrar": {
+      "texto": "Olha quem vem ver o bebê, um de cada vez!",
+      "dur": 2.84,
+      "estilo": "animada"
+    },
+    "v26_p14_pergunta": {
+      "texto": "Quem chegou primeiro? A borboleta... o sapo... ou a pata?",
+      "dur": 6.24,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.25
+        },
+        {
+          "ini": 2.15,
+          "fim": 2.91
+        },
+        {
+          "ini": 3.91,
+          "fim": 4.67
+        },
+        {
+          "ini": 5.67,
+          "fim": 6.24
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p14_resposta": {
+      "texto": "O sapo! Chegou pulando!",
+      "dur": 2.293,
+      "estilo": "animada"
+    },
+    "v26_p15_pergunta": {
+      "texto": "Psiu! Quem está no cestinho? O bebê... ou o patinho?",
+      "dur": 4.11,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.52
+        },
+        {
+          "ini": 2.02,
+          "fim": 2.61
+        },
+        {
+          "ini": 3.21,
+          "fim": 4.11
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p15_resposta": {
+      "texto": "O bebê! Oi, bebê Moisés!",
+      "dur": 2.33,
+      "estilo": "animada"
+    },
+    "v26_p16_pergunta": {
+      "texto": "O cestinho saiu voando pelo céu! É verdade... ou é brincadeira?",
+      "dur": 5.26,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.95
+        },
+        {
+          "ini": 2.65,
+          "fim": 3.46
+        },
+        {
+          "ini": 4.26,
+          "fim": 5.26
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v26_p16_resposta": {
+      "texto": "Brincadeira! Ha ha! Ele ficou foi balançando na água!",
+      "dur": 4.68,
+      "estilo": "animada"
+    },
+    "v26_v2_gancho": {
+      "texto": "Vem cuidar dele comigo!",
+      "dur": 1.61,
+      "estilo": "animada"
+    },
+    "v26_v2_rio": {
+      "texto": "O rio vai levando o cestinho. Segue ele!",
+      "dur": 3.03,
+      "estilo": "animada"
+    },
+    "v26_v2_metade": {
+      "texto": "Meio caminho no rio! O bebê está sorrindo!",
+      "dur": 3.49,
+      "estilo": "animada"
+    },
+    "v26_v2_ultimo": {
+      "texto": "Chegou o último! Quem ficou de olho no bebê?",
+      "dur": 3.33,
+      "estilo": "animada"
+    },
+    "v26_v2_encerramento": {
+      "texto": "Uhuu! A irmã vigiou e a princesa cuidou do bebê Moisés! Deus não tirou os olhos dele. E não tira os olhos de você! Tchau, tchau!",
+      "dur": 10.491,
+      "estilo": "animada"
+    }
+  }
+}

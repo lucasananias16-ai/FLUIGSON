@@ -560,6 +560,82 @@ const SHORTS = [
       tags: ['quiz infantil', 'o que não combina', 'árvore de natal', 'luzes de natal', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
     },
   },
+  {
+    // S6 · é verdade ou é brincadeira? (formato novo; o Bebê Moisés no Cestinho)
+    id: 'v26_short1',
+    pasta: 'v26-biblico-moises',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const rio = require('../art/rio');
+      const duas = (certa) => [{ arte: rio.verdade, fundo: '#CFF1E0', certa: certa === 'v' }, { arte: rio.brincadeira, fundo: '#FFF1B8', certa: certa === 'b' }];
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s6m_q1', 's6m_q2', 's6m_q3'], r: ['s6m_r1', 's6m_r2', 's6m_r1'], fim: 's3_fim' },
+        fundo: fundos.pasto,
+        perguntas: [
+          { painel: 'figura', arte: rio.cestoComBebe, fundo: '#CFE6FF', opcoes: duas('v') },
+          { painel: 'figura', arte: rio.patinho, fundo: '#FFE0C7', opcoes: duas('b') },
+          { painel: 'figura', arte: rio.princesa, fundo: '#FFD9E4', opcoes: duas('v') },
+        ],
+      });
+    },
+    textos: {
+      titulo: 'É verdade ou é brincadeira? 🧺 Acerta as 3? #shorts',
+      descricao: 'O pato usa sapato? Diga rápido: é verdade ou é brincadeira? 😂\n\nQuiz completo: Quiz Bíblico para Crianças 🧺 O Bebê Moisés no Cestinho (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'verdade ou brincadeira', 'bebê moisés', 'quiz bíblico infantil', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
+  {
+    // S5 · conte rápido! (o Bebê Moisés no Cestinho)
+    id: 'v26_short2',
+    pasta: 'v26-biblico-moises',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const rio = require('../art/rio');
+      const nums = (lista, certo, fundo) => lista.map((x) => ({ texto: String(x), fundo, certa: x === certo }));
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s5m_q1', 's5m_q2', 's5m_q3'], r: ['s5_r3', 's5_r1', 's5_r2'], fim: 's3_fim' },
+        fundo: fundos.pasto,
+        perguntas: [
+          { painel: 'contar', arte: rio.patinho, n: 5, fundo: '#CFE6FF', opcoes: nums([4, 5, 3], 5, '#FFF1B8') },
+          { painel: 'contar', arte: rio.sapo, n: 3, fundo: '#FFE0C7', opcoes: nums([3, 4, 2], 3, '#CFF1E0') },
+          { painel: 'contar', arte: rio.tartaruga, n: 4, fundo: '#E4DAFB', opcoes: nums([5, 3, 4], 4, '#FFD9E4') },
+        ],
+      });
+    },
+    textos: {
+      titulo: 'Conte os patinhos! 🦆 Acerta as 3? #shorts',
+      descricao: 'Patinhos, sapos e tartarugas no rio: conte rápido em 3 segundos! 🦆\n\nQuiz completo: Quiz Bíblico para Crianças 🧺 O Bebê Moisés no Cestinho (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'contar até 5', 'números para crianças', 'bebê moisés', 'quiz bíblico infantil', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
+  {
+    // S2 · de quem é a sombra? (o Bebê Moisés no Cestinho)
+    id: 'v26_short3',
+    pasta: 'v26-biblico-moises',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const rio = require('../art/rio');
+      const mar = require('../art/mar');
+      const peixe = () => mar.peixinho('#FF8A3A');
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s2_q1', 's3_e_agora', 's3_ultima'], r: ['s2m_r1', 's2m_r2', 's2m_r3'], fim: 's3_fim' },
+        fundo: fundos.pasto,
+        perguntas: [
+          { arte: rio.patinho, fundo: '#E4DAFB', opcoes: [{ arte: rio.sapo, fundo: '#FFF1B8' }, { arte: rio.patinho, fundo: '#CFE6FF', certa: true }, { arte: peixe, fundo: '#CFF1E0' }] },
+          { arte: rio.sapo, fundo: '#CFE6FF', opcoes: [{ arte: rio.sapo, fundo: '#FFD9E4', certa: true }, { arte: rio.tartaruga, fundo: '#FFF1B8' }, { arte: rio.borboleta, fundo: '#E4DAFB' }] },
+          { arte: rio.tartaruga, fundo: '#FFE0C7', opcoes: [{ arte: peixe, fundo: '#CFF1E0' }, { arte: rio.patinho, fundo: '#CFE6FF' }, { arte: rio.tartaruga, fundo: '#FFD9E4', certa: true }] },
+        ],
+      });
+    },
+    textos: {
+      titulo: 'De quem é a sombra? 🐸 Acerta as 3? #shorts',
+      descricao: 'Três sombras de bichinhos do rio: você acerta todas em 3 segundos? 🐸\n\nQuiz completo: Quiz Bíblico para Crianças 🧺 O Bebê Moisés no Cestinho (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'de quem é a sombra', 'animais do rio', 'bebê moisés', 'quiz bíblico infantil', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
   // ---- Shorts nativos "3 em 1" (padrão de Shorts v2, 23/11/2026): um formato por dia, em rodízio ----
   {
     // S1 · qual é o diferente?

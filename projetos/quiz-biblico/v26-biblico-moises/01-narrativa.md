@@ -17,7 +17,7 @@
 
 No quadro 0 o cestinho já balança na água, no meio dos juncos, e a tampa mexe sozinha. A Tuti dá um pulinho.
 
-- **Tuti:** "Psiu! Tem alguém no cestinho! Quem é? O bebê... ou o patinho?" (cronômetro de 5 s)
+- **Tuti:** "Psiu! Quem está no cestinho? O bebê... ou o patinho?" (cronômetro de 5 s)
 - **Resposta:** a tampa abre. "O bebê! Oi, bebê Moisés!"
 - **Gancho, uma frase:** "Vem cuidar dele comigo!"
 
@@ -27,8 +27,8 @@ O desafio 2 começa antes de 0:20.
 
 | Nº | Tipo | A Tuti pergunta | Opções (a certa em negrito) | A Tuti responde |
 |---|---|---|---|---|
-| 1 | T03, duas opções | Psiu! Tem alguém no cestinho! Quem é? O bebê... ou o patinho? | **bebê**, patinho | O bebê! Oi, bebê Moisés! |
-| 2 | T06 maior ou menor (5 s) | Qual peixinho é o maior? O da esquerda... ou o da direita? | (cena: um peixe grande e um pequeno) | O da esquerda! Que peixão! |
+| 1 | T03, duas opções | Psiu! Quem está no cestinho? O bebê... ou o patinho? | **bebê**, patinho | O bebê! Oi, bebê Moisés! |
+| 2 | T06 maior ou menor (5 s) | Qual peixinho é o maior? O da esquerda... ou o da direita? | (cena: um peixe grande e um pequeno) | O da direita! Que peixão! |
 | 3 | T11 quem chegou primeiro | Olha quem vem ver o bebê, um de cada vez! Quem chegou primeiro? A borboleta... o sapo... ou a pata? | borboleta, **sapo**, pata | O sapo! Chegou pulando! |
 | 4 | T18 verdade ou brincadeira (novo) | O cestinho saiu voando pelo céu! É verdade... ou é brincadeira? | verdade, **brincadeira** | Brincadeira! Ha ha! Ele ficou foi balançando na água! |
 | — | Regancho | "O rio vai levando o cestinho. Segue ele!" (palavra na tela: SEGUE O RIO!) | | |

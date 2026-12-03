@@ -339,6 +339,66 @@
       "texto": "A roda! Essa é do carrinho!",
       "dur": 2.2,
       "estilo": "animada"
+    },
+    "s6m_q1": {
+      "texto": "O bebê dormia num cestinho!",
+      "dur": 1.78,
+      "estilo": "animada"
+    },
+    "s6m_r1": {
+      "texto": "Verdade!",
+      "dur": 0.81,
+      "estilo": "animada"
+    },
+    "s6m_q2": {
+      "texto": "O pato usa sapato!",
+      "dur": 1.6,
+      "estilo": "animada"
+    },
+    "s6m_r2": {
+      "texto": "Brincadeira! Ha ha!",
+      "dur": 2.255,
+      "estilo": "animada"
+    },
+    "s6m_q3": {
+      "texto": "A última! A princesa achou o bebê.",
+      "dur": 2.68,
+      "estilo": "animada"
+    },
+    "s6m_r3": {
+      "texto": "Verdade! Ela cuidou dele!",
+      "dur": 2.777,
+      "estilo": "animada"
+    },
+    "s5m_q1": {
+      "texto": "Quantos patinhos? Conte rápido!",
+      "dur": 1.95,
+      "estilo": "animada"
+    },
+    "s5m_q2": {
+      "texto": "E quantos sapos?",
+      "dur": 1.3,
+      "estilo": "animada"
+    },
+    "s5m_q3": {
+      "texto": "A última! Quantas tartarugas?",
+      "dur": 2.36,
+      "estilo": "animada"
+    },
+    "s2m_r1": {
+      "texto": "Do pato!",
+      "dur": 0.83,
+      "estilo": "animada"
+    },
+    "s2m_r2": {
+      "texto": "Do sapo!",
+      "dur": 0.85,
+      "estilo": "animada"
+    },
+    "s2m_r3": {
+      "texto": "Da tartaruga!",
+      "dur": 1.11,
+      "estilo": "animada"
     }
   }
 }

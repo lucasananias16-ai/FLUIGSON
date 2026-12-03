@@ -66,6 +66,9 @@ Ficam em `src/vNN/cenas.js`. Os nomes das funções são os mesmos em todos os v
 | `criarDiferente` | Qual é o diferente? | Cena própria, quatro desenhos |
 | `criarMemoria` | Cartas que trocam de lugar | Cena própria |
 | `criarMostrar` + `criarLembrete` | "Quem sumiu?" e "quem chegou primeiro?" | Duas cenas seguidas, com o mesmo número: uma mostra, a outra pergunta (vídeos 21 v2, 23 e 24) |
+| `criarCor` (Vídeo 25) | Qual é a cor? (T15) | Cena própria, duas opções. Abre o vídeo |
+| `criarQuem` (Vídeo 26) | Pergunta de duas opções em balões | Cena própria. Abre o vídeo |
+| `criarVerdade` (Vídeo 26) | É verdade ou é brincadeira? (T18) | Cena própria: balão de pensamento e dois botões |
 
 `criarCenaCards` (`src/anim/cenaCards.js`) é a cena dos três cards: chegam virados e numerados, cada um vira quando a Tuti fala a opção, e na resposta os errados viram de costas e o certo gira e brilha. Opções úteis: `num` (número na faixa), `primeiraOpcao` (qual parte da fala é a primeira opção: **2** quando a pergunta tem duas frases), `tutiOpts` (`{ gorro: true }`), `layout`, `extra` (painel, sons e animações a mais), `entrada` e `saida` (cor do véu de transição).
 
@@ -126,7 +129,7 @@ Um vídeo de 5 a 6 minutos leva uns 10 minutos para renderizar. Rodar em segundo
 ## 10. Shorts (`src/shorts/`)
 
 - `gerar.js` tem a lista `SHORTS`. Cada item tem `id`, `pasta`, `criar()` e `textos` (título, descrição, tags).
-- `tresEmUm.js` → `criarTresSombras()`: o Short nativo "3 em 1". Cada pergunta tem um `painel`: `'sombra'` (padrão), `'figura'`, `'contar'` ou `'texto'`; cada opção pode ter `escala` (mesmo desenho em outro tamanho) ou `texto` (um número).
+- `tresEmUm.js` → `criarTresSombras()`: o Short nativo "3 em 1". Cada pergunta tem um `painel`: `'sombra'` (padrão), `'figura'`, `'contar'` ou `'texto'`; cada opção pode ter `escala` (mesmo desenho em outro tamanho) ou `texto` (um número). Uma pergunta pode ter duas opções em vez de três (o "verdade ou brincadeira" do `v26_short1`).
 - `narracao.js`: falas comuns a todos os Shorts ("E agora?", "A última é difícil!", "Três!"...), gravadas em `shorts/narracao/`.
 - `fundos.js`: cenários em pé (`neve`, `pasto`, `praia`, `sala`, `cozinha`).
 - `molde.js` e `memoria.js`: o formato antigo (corte de uma pergunta do vídeo longo). Não usar em Shorts novos.
