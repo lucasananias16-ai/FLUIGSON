@@ -1,0 +1,269 @@
+1
+00:00:01,000 --> 00:00:03,130
+Escuta! Que som é esse?
+
+2
+00:00:03,380 --> 00:00:04,520
+O sino...
+
+3
+00:00:04,600 --> 00:00:05,800
+ou o tambor?
+
+4
+00:00:11,880 --> 00:00:14,330
+É o sino! Tocou pra você!
+
+5
+00:00:15,800 --> 00:00:18,920
+Hoje tem bandinha de Natal. Vem tocar!
+
+6
+00:00:20,403 --> 00:00:23,663
+Quantos sinos na bandinha? Conta comigo!
+
+7
+00:00:24,153 --> 00:00:25,323
+Um...
+
+8
+00:00:25,403 --> 00:00:26,603
+dois...
+
+9
+00:00:26,813 --> 00:00:28,013
+três...
+
+10
+00:00:28,203 --> 00:00:29,403
+quatro!
+
+11
+00:00:30,133 --> 00:00:32,843
+Quatro sinos! Que som lindo!
+
+12
+00:00:36,150 --> 00:00:37,910
+Olha a fila da bandinha!
+
+13
+00:00:38,160 --> 00:00:39,540
+O que vem depois?
+
+14
+00:00:40,190 --> 00:00:41,390
+A flauta...
+
+15
+00:00:41,980 --> 00:00:43,180
+o sino...
+
+16
+00:00:43,690 --> 00:00:44,890
+ou o tambor?
+
+17
+00:00:56,920 --> 00:01:00,470
+O tambor! Flauta,
+tambor, flauta, tambor!
+
+18
+00:01:02,613 --> 00:01:04,103
+Que bandinha animada!
+
+19
+00:01:04,183 --> 00:01:05,823
+Tem mais som chegando!
+
+20
+00:01:07,673 --> 00:01:10,153
+Um destes instrumentos é diferente!
+
+21
+00:01:10,413 --> 00:01:11,613
+Qual é?
+
+22
+00:01:23,313 --> 00:01:26,173
+A harpa! Os outros são tambores!
+
+23
+00:01:28,873 --> 00:01:31,553
+A flauta se escondeu! Cadê ela?
+
+24
+00:01:43,793 --> 00:01:46,673
+Achou! Estava atrás do tambor!
+
+25
+00:01:49,583 --> 00:01:51,263
+De quem é essa sombra?
+
+26
+00:01:51,913 --> 00:01:53,113
+Do tambor...
+
+27
+00:01:53,743 --> 00:01:54,943
+da harpa...
+
+28
+00:01:55,473 --> 00:01:56,673
+ou da flauta?
+
+29
+00:02:08,623 --> 00:02:11,533
+Da harpa! Olha as cordinhas dela!
+
+30
+00:02:13,590 --> 00:02:16,480
+Metade da música já tocou! Não para!
+
+31
+00:02:18,007 --> 00:02:20,137
+Olhe bem os três instrumentos!
+
+32
+00:02:26,183 --> 00:02:27,583
+Um saiu do palco!
+
+33
+00:02:27,833 --> 00:02:29,033
+Qual foi?
+
+34
+00:02:29,393 --> 00:02:30,593
+O sino...
+
+35
+00:02:31,143 --> 00:02:32,343
+a flauta...
+
+36
+00:02:32,973 --> 00:02:34,173
+ou o tambor?
+
+37
+00:02:46,233 --> 00:02:49,013
+A flauta! Foi tomar um arzinho!
+
+38
+00:02:51,667 --> 00:02:53,227
+Qual tambor é o menor?
+
+39
+00:02:53,877 --> 00:02:55,077
+O da esquerda...
+
+40
+00:02:55,797 --> 00:02:56,997
+ou o da direita?
+
+41
+00:03:08,997 --> 00:03:11,817
+O da direita! Um tamborzinho!
+
+42
+00:03:14,717 --> 00:03:16,167
+O que não faz música?
+
+43
+00:03:16,817 --> 00:03:18,017
+A flauta...
+
+44
+00:03:18,597 --> 00:03:19,797
+o sapato...
+
+45
+00:03:20,467 --> 00:03:21,667
+ou o sino?
+
+46
+00:03:33,687 --> 00:03:37,077
+O sapato! Ha ha! Ele só faz toc, toc!
+
+47
+00:03:39,673 --> 00:03:43,173
+Olha quem vem entrando no
+palco, um de cada vez!
+
+48
+00:03:50,050 --> 00:03:51,540
+Quem chegou primeiro?
+
+49
+00:03:52,190 --> 00:03:53,390
+A harpa...
+
+50
+00:03:53,830 --> 00:03:55,030
+o tambor...
+
+51
+00:03:55,540 --> 00:03:56,740
+ou o sino?
+
+52
+00:04:08,800 --> 00:04:11,670
+A harpa! Chegou bem devagarinho!
+
+53
+00:04:14,623 --> 00:04:16,603
+Olhe bem onde a flauta está.
+
+54
+00:04:21,903 --> 00:04:23,603
+As cartas deram um giro!
+
+55
+00:04:23,853 --> 00:04:25,093
+Onde ela ficou?
+
+56
+00:04:25,643 --> 00:04:26,843
+No um...
+
+57
+00:04:27,103 --> 00:04:28,303
+no dois...
+
+58
+00:04:28,693 --> 00:04:29,893
+ou no três?
+
+59
+00:04:41,923 --> 00:04:44,773
+No número um! A flauta não escapa!
+
+60
+00:04:46,823 --> 00:04:49,533
+Abre bem o ouvido: é o último som!
+
+61
+00:04:52,900 --> 00:04:55,330
+Escuta de novo! Quem está tocando?
+
+62
+00:04:55,680 --> 00:04:56,880
+A flauta...
+
+63
+00:04:57,200 --> 00:04:58,400
+ou a harpa?
+
+64
+00:05:10,930 --> 00:05:13,720
+A harpa! Que som de anjinho!
+
+65
+00:05:16,540 --> 00:05:21,180
+Uhuu! Você tem um ouvido de ouro!
+
+66
+00:05:21,380 --> 00:05:23,870
+Agora a bandinha toca todinha.
+
+67
+00:05:24,130 --> 00:05:26,530
+Feliz Natal com muita música!

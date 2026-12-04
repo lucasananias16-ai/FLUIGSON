@@ -100,8 +100,8 @@ async function montar({ nome, pasta, roteiro, trechos = 'trechos', legendas = {}
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', imagem]);
 
   // 3. som: voz, efeitos e trilha
-  const { mono, voz } = mixar(lista.map((cena) => ({ cena, t0: cena.t0 })), NARR, total);
-  const st = comTrilha(mono, voz, musica.compor(total));
+  const { mono, voz, cala } = mixar(lista.map((cena) => ({ cena, t0: cena.t0 })), NARR, total);
+  const st = comTrilha(mono, voz, musica.compor(total), { cala });
   const wav = path.join(OUT, `${nome}.wav`);
   musica.writeStereo(wav, st.L, st.R);
   const g = ganhoParaAlvo(wav, -15.5);

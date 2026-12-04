@@ -41,6 +41,7 @@ Uma cena é um objeto devolvido por uma função `criar...()`:
   html,         // a página inicial (1920 × 1080), feita com stageHtml(css, body)
   frame(t),     // devolve a lista de mudanças do instante t: [{ id, style }, { id, html }]
   sons,         // efeitos: [{ t, tipo: 'plim' | 'acerto' | 'pouso' | 'sopro' | 'virada' | 'nota', ganho }]
+                // um som pode ter `baixaTrilha: true` (abaixa a trilha, como a voz) ou `calaTrilha: true` (a trilha some enquanto ele toca)
   falas,        // narração: [{ t, id }]  → toca narracao/<id>.wav no instante t
   T,            // linha do tempo com nome: { pergunta, contagem, revela, resposta, saida, ... }
 }
@@ -69,6 +70,8 @@ Ficam em `src/vNN/cenas.js`. Os nomes das funções são os mesmos em todos os v
 | `criarCor` (Vídeo 25) | Qual é a cor? (T15) | Cena própria, duas opções. Abre o vídeo |
 | `criarQuem` (Vídeo 26) | Pergunta de duas opções em balões | Cena própria. Abre o vídeo |
 | `criarVerdade` (Vídeo 26) | É verdade ou é brincadeira? (T18) | Cena própria: balão de pensamento e dois botões |
+| `criarEmbrulho` (Vídeo 27) | Adivinhar o presente pelo formato | Cena própria, duas opções. Abre o vídeo |
+| `criarSom` (Vídeo 28) | Que som é esse? (T13) | Cena própria: o instrumento toca atrás da cortina. Os sons usam `baixaTrilha` |
 
 `criarCenaCards` (`src/anim/cenaCards.js`) é a cena dos três cards: chegam virados e numerados, cada um vira quando a Tuti fala a opção, e na resposta os errados viram de costas e o certo gira e brilha. Opções úteis: `num` (número na faixa), `primeiraOpcao` (qual parte da fala é a primeira opção: **2** quando a pergunta tem duas frases), `tutiOpts` (`{ gorro: true }`), `layout`, `extra` (painel, sons e animações a mais), `entrada` e `saida` (cor do véu de transição).
 

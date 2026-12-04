@@ -277,6 +277,10 @@ A história de Êxodo 2, só com a parte boa: o bebê escondido no cestinho, a i
 
 A sala cheia de embrulhos. Abre adivinhando o presente pelo formato (`criarEmbrulho`: um embrulho em formato de bola pula no quadro 0, duas opções em balões, cronômetro de 5 s, o papel estoura na resposta). Sem tipo novo, de propósito. Termina nas cartas, com o presente da Tuti, que no encerramento se abre e mostra um ursinho. Arte nova em `src/art/presentes.js`. Lição da produção: numa cena que troca o estilo de um elemento a cada quadro, o estilo novo precisa repetir a posição, senão o elemento some.
 
+### Vídeo 28 — Quiz de Natal: a Bandinha de Natal
+
+Primeiro vídeo em que a criança responde pelo ouvido: o tipo T13, "que som é esse?" (`criarSom`), abre e fecha o vídeo, com o instrumento tocando atrás da cortina. Os instrumentos (sino, tambor, flauta, harpa) e a musiquinha do encerramento (`bandinha`) são sintetizados em `src/anim/sfx.js`. Dois recursos novos na mixagem (`src/anim/mix.js`): `baixaTrilha` (o som abaixa a trilha, como a voz) e `calaTrilha` (a trilha some enquanto o som toca). No encerramento cada instrumento tem o seu grupo (`i1` a `i4`) e se mexe no instante da batida. Arte nova em `src/art/banda.js`.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

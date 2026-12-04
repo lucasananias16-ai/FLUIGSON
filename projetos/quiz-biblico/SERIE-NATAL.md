@@ -18,6 +18,7 @@ Vídeos de quiz de Natal, todos com a Tuti de gorro de Papai Noel, na playlist *
 | 12 | Vídeo 23 | **Os Reis Magos e a Estrela**: a viagem pelo deserto, de camelo, até o menino Jesus | Deserto à noite | Pronto |
 | 13 | Vídeo 25 | **As Luzes de Natal**: cores e formas com as lâmpadas e os enfeites da árvore | Sala à noite, com a árvore grande | Pronto |
 | 14 | Vídeo 27 | **Os Presentes de Natal**: adivinhar o embrulho pelo formato, contar e comparar as caixas, o presente da Tuti | Sala com a árvore e os presentes | Pronto |
+| 15 | Vídeo 28 | **A Bandinha de Natal**: sino, tambor, flauta e harpa; adivinhar o instrumento pelo som | Palquinho na sala | Pronto |
 
 O vídeo bíblico "Desafios do Natal de Jesus" (Vídeo 3) fica na playlist Quiz Bíblico Infantil e não entra na contagem desta série.
 

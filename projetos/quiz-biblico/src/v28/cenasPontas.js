@@ -149,7 +149,8 @@ function criarEncerramento({ tGlobal0 = 0, entrada = CEU, saida = '#fff', v2 = f
   const trackV2 = v2 ? [{ t: 0, pose: COMEMORA }, { t: F[2].ini - 0.2, pose: APONTANDO, dur: 0.45 }, { t: F[3].ini - 0.3, pose: ACENO, dur: 0.4 }] : [];
   const pulosV2 = v2 ? [{ t: 0.2, n: 3, altura: 80, periodo: 0.42 }, { t: F[1].ini + 0.1, n: 2, altura: 64, periodo: 0.44 }] : [];
   // depois do convite, a Tuti dança: um par de pulinhos a cada 2,4 s até o fim
-  if (v2) for (let t = T.fimFala + 1.2; t < dur - 1.5; t += 2.4) pulosV2.push({ t, n: 2, altura: 40, periodo: 0.44 });
+  // a Tuti dança no compasso da bandinha: um pulinho a cada duas batidas
+  if (v2) for (let b = 0; b < 16; b += 2) pulosV2.push({ t: T.banda + b * BATIDA, n: 1, altura: 34, periodo: BATIDA });
   const track = v2 ? trackV2 : [
     { t: 0, pose: COMEMORA },
     { t: F[0].ini - 0.2, pose: APONTANDO, dur: 0.45 }, // mostra o Polo Norte
@@ -164,7 +165,7 @@ function criarEncerramento({ tGlobal0 = 0, entrada = CEU, saida = '#fff', v2 = f
 
   const sons = [{ t: 0.4, tipo: 'acerto', ganho: 0.5 }];
   if (v2) sons.push({ t: 0.15, tipo: 'fimDoTempo', ganho: 0.4 }, { t: F[1].ini, tipo: 'plim', ganho: 0.35 });
-  sons.push({ t: T.banda, tipo: 'bandinha', ganho: 0.55, baixaTrilha: true });
+  sons.push({ t: T.banda, tipo: 'bandinha', ganho: 0.36, calaTrilha: true });
   const falas = [{ t: T.fala, id: idFala }];
 
   kit.resetIds();
@@ -186,10 +187,17 @@ function criarEncerramento({ tGlobal0 = 0, entrada = CEU, saida = '#fff', v2 = f
     const ops = nuvens(t, tG);
     ops.push({ id: 'neve', html: noel.flocos(tG) });
     // as meias balançam na lareira e o leite com biscoito dá pulinhos na poltrona
-    // os instrumentos pulam no compasso enquanto a bandinha toca
-    const noCompasso = t >= T.banda && t <= T.banda + 16 * BATIDA ? Math.abs(Math.sin(((t - T.banda) / BATIDA) * Math.PI)) : 0;
-    ops.push({ id: 'o1', style: `transform:translate(0px,${f(-16 * noCompasso)}px)` });
-    ops.push({ id: 'o2', style: `transform:translate(0px,${f(-22 * (t >= T.banda && t <= T.banda + 16 * BATIDA ? Math.abs(Math.sin(((t - T.banda) / BATIDA + 0.5) * Math.PI)) : 0))}px)` });
+    // enquanto a bandinha toca, cada instrumento se mexe exatamente na batida: o pico do
+    // movimento é no instante da nota, e ele volta ao lugar antes da batida seguinte
+    const x = (t - T.banda) / BATIDA;
+    const tocando = x >= 0 && x <= 16.6;
+    const pulso = tocando ? Math.exp(-5 * (x - Math.floor(x))) : 0; // 1 na batida, caindo depressa
+    const forte = tocando && Math.floor(x) % 2 === 0 ? 1 : 0.55;
+    const caixa = (id, style) => ops.push({ id, style: `transform-box:fill-box;${style}` });
+    caixa('i2', `transform-origin:50% 100%;transform:scale(${f(1 + 0.07 * pulso * forte)},${f(1 - 0.1 * pulso * forte)})`); // o tambor amassa
+    caixa('i4', `transform-origin:50% 100%;transform:rotate(${f(-4 * pulso)}deg)`); // a harpa balança
+    caixa('i3', `transform-origin:50% 50%;transform:translate(0px,${f(-18 * pulso)}px) rotate(${f(5 * pulso)}deg)`); // a flauta sobe
+    caixa('i1', `transform-origin:50% 0%;transform:rotate(${f(tocando ? 14 * pulso * (Math.floor(x / 2) % 2 ? -1 : 1) * (Math.floor(x) % 2 === 0 ? 1 : 0.3) : 0)}deg)`); // o sino badala na 1 e na 3
     ops.push({ id: 'tuti', html: tutiFrame(t, { track, fala, pulos, ajuste, tGlobal: tG, width: 600, height: 660, gorro: true }) });
     const vida = t - 0.5;
     // v2: festa maior, com uma segunda chuva de confete em "você completou os doze desafios"

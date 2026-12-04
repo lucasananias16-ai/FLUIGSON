@@ -109,8 +109,11 @@ function cenaAchar() {
 function cenaEncerramento({ comTuti = true } = {}) {
   const { x0, x1, cx } = PALCO;
   let s = fundoNeve() + palcoFundo();
-  s += `<g id="o1">${withOutline(TRACO, () => sobre(objetos.harpa, 940, 930, 0.34) + sobre(sala.sino, 1130, 640, 0.2))}</g>`;
-  s += `<g id="o2">${withOutline(TRACO, () => sobre(objetos.tambor, 1180, 940, 0.26) + sobre(objetos.flauta, 1370, 900, 0.26))}</g>`;
+  // cada instrumento no seu grupo, para a cena mexer cada um na batida: harpa (`i4`), sino (`i1`), tambor (`i2`) e flauta (`i3`)
+  s += `<g id="i4">${withOutline(TRACO, () => sobre(objetos.harpa, 985, 930, 0.32))}</g>`;
+  s += `<g id="i1">${withOutline(TRACO, () => sobre(sala.sino, 1130, 620, 0.22))}</g>`;
+  s += `<g id="i2">${withOutline(TRACO, () => sobre(objetos.tambor, 1160, 940, 0.26))}</g>`;
+  s += `<g id="i3">${withOutline(TRACO, () => sobre(objetos.flauta, 1315, 880, 0.26))}</g>`;
   // a cortina aberta: só as pontas, presas dos lados
   s += withOutline(TRACO, () => meiaCortina(x0 - 40, x0 + 90) + meiaCortina(x1 - 90, x1 + 40));
   s += palcoCortina().replace(/<g id="cortE">[\s\S]*?<\/g><g id="cortD">[\s\S]*?<\/g>/, '');

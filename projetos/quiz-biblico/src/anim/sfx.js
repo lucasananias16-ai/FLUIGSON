@@ -155,7 +155,7 @@ function notaFlauta(freq, dur, gain = 1, semente = 5) {
     const t = i / RATE;
     const vib = 1 + 0.006 * Math.sin(TAU * 5.2 * t) * Math.min(1, t / 0.15);
     fase += (TAU * freq * vib) / RATE;
-    const env = Math.min(1, t / 0.05) * (t < dur ? 1 : Math.max(0, 1 - (t - dur) / 0.12));
+    const env = Math.min(1, t / 0.02) * (t < dur ? 1 : Math.max(0, 1 - (t - dur) / 0.12));
     lo += 0.06 * (rnd() * 2 - 1 - lo); // sopro bem abafado, só para a nota não soar como apito
     out[i] = gain * env * (0.5 * Math.sin(fase) + 0.07 * Math.sin(2 * fase) + 0.03 * Math.sin(3 * fase) + 0.04 * lo);
   }
@@ -188,27 +188,38 @@ const somHarpa = () => {
 
 /**
  * A musiquinha da bandinha no encerramento: 4 compassos a 96 batidas por
- * minuto (o andamento da trilha), só com notas da escala de cinco notas de dó,
- * que soam bem em cima de qualquer acorde da trilha. A flauta leva a melodia,
- * a harpa dedilha, o sino marca o começo de cada compasso e o tambor a batida.
+ * minuto. Os quatro instrumentos tocam do começo ao fim, todos em cima da
+ * batida (nenhuma nota fora do tempo):
+ *  - o tambor bate em todas as batidas, mais forte na 1 e na 3;
+ *  - a harpa toca o acorde do compasso em todas as batidas (dó, fá, sol, dó);
+ *  - a flauta leva a melodia, uma nota por batida;
+ *  - o sino dobra a melodia, uma oitava acima, na 1 e na 3 de cada compasso.
+ * A melodia só usa notas do acorde de cada compasso.
  */
 function bandinha() {
   const B = 60 / 96;
+  const F = { F4: 349.23, B4: 493.88, F5: 698.46, B5: 987.77, D6: 1174.66 };
+  const hz = (n) => NOTA[n] || F[n];
   const out = buf(16 * B + 2);
-  const melodia = [['E5', 1], ['G5', 1], ['A5', 1], ['G5', 1], ['E5', 1], ['D5', 1], ['C5', 2], ['E5', 1], ['G5', 1], ['A5', 1], ['C6', 1], ['A5', 1], ['G5', 1], ['C6', 2]];
-  let t = 0;
-  for (const [n, d] of melodia) {
-    add(out, notaFlauta(NOTA[n], d * B * 0.85, 0.75), t);
-    t += d * B;
-  }
-  const dedilhado = ['C4', 'G4', 'E4', 'G4', 'A4', 'E5', 'C5', 'E5', 'C4', 'G4', 'E4', 'G4', 'D4', 'A4', 'G4', 'C5'];
-  dedilhado.forEach((n, i) => add(out, corda(NOTA[n], 1.0, 0.45), i * B));
-  for (let c = 0; c < 4; c++) add(out, badalada(c % 2 ? NOTA.G6 : NOTA.C6, 1.0, 0.35), c * 4 * B);
+  const acordes = [['C4', 'E4', 'G4'], ['F4', 'A4', 'C5'], ['G4', 'B4', 'D5'], ['C4', 'E4', 'G4']];
+  // uma nota por batida; a última dura duas
+  const melodia = ['E5', 'G5', 'E5', 'C5', 'F5', 'A5', 'F5', 'C5', 'G5', 'B5', 'G5', 'D5', 'E5', 'G5', 'C6', null];
   for (let b = 0; b < 16; b++) {
-    add(out, batida(b % 4 === 0 ? 0.7 : 0.4, 3 + b), b * B);
-    if (b % 4 === 2) add(out, batida(0.35, 40 + b), (b + 0.5) * B);
+    const t = b * B;
+    const forte = b % 2 === 0;
+    add(out, batida(forte ? 0.8 : 0.5, 3 + b), t);
+    for (const n of acordes[Math.floor(b / 4)]) add(out, corda(hz(n), 0.9, forte ? 0.4 : 0.3), t);
+    const n = melodia[b];
+    if (n) {
+      add(out, notaFlauta(hz(n), (b === 14 ? 2 : 1) * B * 0.9, 0.7), t);
+      if (forte) add(out, badalada(hz(n) * 2, 0.9, 0.42), t);
+    }
   }
-  add(out, badalada(NOTA.C6, 1.6, 0.5), 16 * B);
+  // o acorde final, com todos juntos
+  const fim = 16 * B;
+  add(out, batida(0.8, 30), fim);
+  for (const n of ['C4', 'E4', 'G4', 'C5']) add(out, corda(hz(n), 1.6, 0.4), fim);
+  add(out, badalada(NOTA.C6, 1.6, 0.5), fim);
   return out;
 }
 

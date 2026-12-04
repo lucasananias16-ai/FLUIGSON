@@ -42,6 +42,7 @@ function mixar(itens, narrDir, total) {
   // `destaque`: sons marcados com `baixaTrilha` (os instrumentos da bandinha). Entram na
   // mixagem como qualquer efeito, e também na "chave" que faz a trilha baixar, como a voz.
   let destaque = null;
+  let cala = null;
   for (const { cena, t0 } of itens) {
     for (const ev of cena.sons || []) {
       const som = efeito(ev);
@@ -51,15 +52,22 @@ function mixar(itens, narrDir, total) {
         if (!destaque) destaque = new Float32Array(n);
         A.mixInto(destaque, som, sfx.RATE, t0 + ev.t, ganho);
       }
+      // `calaTrilha`: a trilha some enquanto este som toca (a musiquinha da bandinha, que tem a sua própria harmonia)
+      if (ev.calaTrilha) {
+        if (!cala) cala = new Float32Array(n);
+        const i0 = Math.max(0, Math.round((t0 + ev.t - 0.6) * sfx.RATE));
+        const i1 = Math.min(n, Math.round((t0 + ev.t) * sfx.RATE) + som.length);
+        for (let i = i0; i < i1; i++) cala[i] = 1;
+      }
     }
     for (const fl of cena.falas || []) A.mixInto(voz, narr48(path.join(narrDir, `${fl.id}.wav`)), sfx.RATE, t0 + fl.t, 1);
   }
   const mono = new Float32Array(n);
   for (let i = 0; i < n; i++) mono[i] = voz[i] + efeitos[i];
-  if (!destaque) return { mono, voz };
+  if (!destaque) return { mono, voz, cala };
   const chave = new Float32Array(n);
   for (let i = 0; i < n; i++) chave[i] = voz[i] + destaque[i];
-  return { mono, voz: chave };
+  return { mono, voz: chave, cala };
 }
 
 /**
@@ -71,7 +79,7 @@ function mixar(itens, narrDir, total) {
 // Voz e efeitos vão no centro; com este fator o volume em estéreo fica igual ao do mono.
 const CENTRO = Math.SQRT1_2;
 
-function comTrilha(mono, voz, trilha, { nivel = -16.7, duck = -4 } = {}) {
+function comTrilha(mono, voz, trilha, { nivel = -16.7, duck = -4, cala = null } = {}) {
   const n = mono.length;
   const L = new Float32Array(n);
   const R = new Float32Array(n);
@@ -81,6 +89,7 @@ function comTrilha(mono, voz, trilha, { nivel = -16.7, duck = -4 } = {}) {
   const sobe = Math.exp(-1 / (0.12 * sfx.RATE)); // a trilha desce rápido quando a voz entra
   const desce = Math.exp(-1 / (0.6 * sfx.RATE)); // e volta devagar quando a voz para
   let pres = 0;
+  let mudo = 0;
   let alvo = 0;
   for (let i = 0; i < n; i++) {
     if (i % win === 0) {
@@ -91,7 +100,8 @@ function comTrilha(mono, voz, trilha, { nivel = -16.7, duck = -4 } = {}) {
     }
     const k = alvo > pres ? sobe : desce;
     pres = alvo + (pres - alvo) * k;
-    const g = base * (1 + (baixo - 1) * pres);
+    if (cala) mudo += (cala[i] - mudo) * 0.00008; // a trilha some e volta em cerca de meio segundo
+    const g = base * (1 + (baixo - 1) * pres) * (1 - mudo);
     const centro = mono[i] * CENTRO;
     L[i] = centro + (trilha && i < trilha.L.length ? trilha.L[i] * g : 0);
     R[i] = centro + (trilha && i < trilha.R.length ? trilha.R[i] * g : 0);

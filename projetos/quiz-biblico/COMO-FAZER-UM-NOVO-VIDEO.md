@@ -121,6 +121,8 @@ E cada fala de ligação já usada num vídeo (estão no fim do `banco-de-pergun
 - **Cobrança do Google Cloud.** Um erro 403 na narração foi cobrança desativada; o dono reativou e bastou repetir.
 - **Desafio 2 depois de 0:20.** Quase sempre é o gancho ou a resposta do desafio 1 comprida demais. Encurtar o texto resolve mais que apertar intervalos.
 - **Elemento que some.** Cada mudança de `style` troca o estilo inteiro do elemento. Se o estilo novo não repetir `position`, `left`, `top` e o tamanho, o desenho some ou fica gigante (aconteceu com o embrulho na abertura do Vídeo 27).
+- **Movimento fora da batida.** Para algo se mexer junto com um som ritmado, o pico do movimento tem de cair no instante da nota (por exemplo `exp(-5 * fração da batida)`). `abs(sin)` dá zero na batida e o máximo no meio dela, e parece dessincronizado.
+- **Som que o Claude não ouve.** Sons novos (instrumentos, musiquinhas) são mandados soltos ao dono antes do render; ele é quem diz se ficou bom.
 - **História que não fecha.** Ao mudar a ordem, uma cena pode contradizer outra (a lareira acesa numa cena e "falta o fogo" no final). Reler o vídeo como história depois de reordenar.
 
 ## H. Para gastar menos

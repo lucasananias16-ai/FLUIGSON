@@ -1,6 +1,6 @@
 # Estado atual do projeto
 
-Atualizado em 03/12/2026, depois do Vídeo 27. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
+Atualizado em 03/12/2026, depois do Vídeo 28. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
 
 O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é o que o dono informou ou planejou; o que foi de fato enviado e programado só ele confirma.
 
@@ -23,8 +23,9 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 25 | As Luzes de Natal | Quiz de Natal | `v25/video.js` | `v25_as_luzes_de_natal` | 11/12 |
 | 26 | O Bebê Moisés no Cestinho | Quiz Bíblico Infantil | `v26/video.js` | `v26_o_bebe_moises_no_cestinho` | 16/12 (sugerida; a confirmar) |
 | 27 | Os Presentes de Natal | Quiz de Natal | `v27/video.js` | `v27_os_presentes_de_natal` | 18/12 (sugerida; a confirmar) |
+| 28 | A Bandinha de Natal | Quiz de Natal | `v28/video.js` | `v28_a_bandinha_de_natal` | 21/12 (sugerida; a confirmar) |
 
-O próximo vídeo novo é o **28**.
+O próximo vídeo novo é o **29**.
 
 ### Histórico para a regra de variação
 
@@ -38,6 +39,7 @@ O próximo vídeo novo é o **28**.
 | 25 | cor (T15, tipo novo) | quem sumiu | "QUAL COR?", roxo, Tuti apontando |
 | 26 | pergunta de duas opções | achar | "QUEM ESTÁ AÍ?", laranja, Tuti de espanto |
 | 27 | embrulho (sombra, duas opções) | cartas | "O QUE TEM?", verde, Tuti pensando |
+| 28 | que som é esse (T13, tipo novo) | que som é esse | "QUE SOM É ESSE?", azul-turquesa, Tuti de mão no ouvido |
 
 A ordem completa de cada um está no `banco-de-perguntas-usadas.md`.
 
@@ -58,6 +60,7 @@ Formato "3 em 1" (o que vale):
 | 25 | `v25_short1` (conte rápido), `v25_short2` (diferente), `v25_short3` (o que não combina) |
 | 26 | `v26_short1` (verdade ou brincadeira, formato novo, duas opções), `v26_short2` (conte rápido), `v26_short3` (sombra) |
 | 27 | `v27_short1` (o que tem no presente, embrulho), `v27_short2` (qual é o maior), `v27_short3` (conte rápido) |
+| 28 | `v28_short1` (que som é esse, formato novo com som), `v28_short2` (conte rápido, com notas), `v28_short3` (sombra) |
 
 Os outros (`vN_short1` a `3` dos vídeos 2 a 20) são do formato antigo, corte de uma pergunta do vídeo longo. A agenda antiga deles está em `vNN-tema/shorts/como-publicar-shorts.md` e **está com datas velhas**.
 
@@ -79,6 +82,7 @@ Todas dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucv
 | 25 | `1T92jh4pbeuXmNl8wp-3ixdIi9-0P1xDZ` | `1Dk6xdY4c2CXu-9KqO_l3LL1BVsdfCg6n` |
 | 26 | `1t-4Hv0BnGGaqPGRYg_eHgsEVW28P8Je4` | `1hJ8AgjFTORRnX9sVvdm2iKTCwf8bnZE-` |
 | 27 | `19LYdeI4kZQx8cfB49hGsDb5h7DMB2E2o` | `1WZs2r0ZaCcwOWXBxKW1C7QcvFu3aiRt1` |
+| 28 | `1XirwvVOddY2oNY1amw5SXQcDsf5J03at` | `1U-6BMjBAPCdqS169jVzzvl9jYMvdd_f-` |
 
 Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no computador dele. Para renderizar um de novo, rodar o arquivo de montagem; a narração guardada garante o mesmo áudio.
 
@@ -89,7 +93,8 @@ Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no 
 3. **Datas velhas nos guias:** os `como-publicar.md` originais dos vídeos 18 e 20 a 23 e as agendas de Shorts ainda trazem as datas de antes de 30/11. Os guias `_v2` e `_v3` estão certos.
 4. **Véspera v2:** na cena de achar o biscoito a lareira aparece acesa, e o final é acender a lareira. Oferecido ao dono apagar o fogo naquela cena; sem resposta.
 5. **Natal no Verão:** se o arquivo enviado ao YouTube em 30/11 foi o de antes da correção, a cena da sombra mostra um guarda-chuva em vez da resposta certa. Só o dono consegue conferir.
-6. **Tipos novos:** o T15 (cor e forma) estreou no Vídeo 25 e o T18 (verdade ou brincadeira) no Vídeo 26, um por vídeo. Nenhum dos dois foi medido ainda; antes de trazer outro tipo novo (T14 e os demais), olhar o resultado desses.
+6. **Tipos novos:** T15 (cor e forma) no Vídeo 25, T18 (verdade ou brincadeira) no 26 e T13 (que som é esse) no 28, um por vídeo. Nenhum foi medido ainda; antes de trazer outro tipo novo, olhar o resultado desses.
+8. **Sons do Vídeo 28:** os instrumentos e a musiquinha são sintetizados (`src/anim/sfx.js`). O Claude não ouve; o dono pediu que a bandinha tivesse todos os instrumentos e ficasse sincronizada, e a versão final foi refeita assim (todos em todas as batidas, trilha muda durante a musiquinha). Falta o dono confirmar pelo ouvido os sons no vídeo pronto.
 7. **"Testar e comparar" do Studio** está como "Não qualificada" no canal; por isso uma miniatura só por vídeo.
 
 ## Como começar uma sessão nova
