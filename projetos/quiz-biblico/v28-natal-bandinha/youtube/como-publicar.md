@@ -6,7 +6,7 @@ Canal: **Quizzito** (@QuizzitoKids). Leva uns 10 minutos.
 
 | Arquivo | Para quê |
 |---|---|
-| `v28_a_bandinha_de_natal.mp4` | Vídeo final (5 min 41 s, 1080p) |
+| `v28_a_bandinha_de_natal.mp4` | Vídeo final (5 min 40 s, 1080p) |
 | `youtube/v28_thumbnail.png` | Miniatura (1280 x 720). É **uma só**: não usar o "Testar e comparar" |
 | `youtube/v28_titulo_descricao_tags.txt` | Título, descrição com capítulos, tags e títulos de reserva |
 | `legendas/v28_a_bandinha_de_natal.srt` | Legendas em português (com marcação de tempo) |
