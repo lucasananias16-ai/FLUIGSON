@@ -636,6 +636,83 @@ const SHORTS = [
       tags: ['quiz infantil', 'de quem é a sombra', 'animais do rio', 'bebê moisés', 'quiz bíblico infantil', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
     },
   },
+  {
+    // S7 · o que tem no presente? (adivinhar o embrulho pelo formato; os Presentes de Natal)
+    id: 'v27_short1',
+    pasta: 'v27-natal-presentes',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const pr = require('../art/presentes');
+      const of = require('../art/oficina');
+      const embrulho = (arte, fundo, opcoes) => ({ painel: 'figura', arte, fundo, opcoes });
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s7p_q1', 's3_e_agora', 's3_ultima'], r: ['s7p_r1', 's7p_r2', 's7p_r3'], fim: 's3_fim' },
+        fundo: fundos.sala,
+        tutiOpts: { gorro: true },
+        perguntas: [
+          embrulho(pr.embrulhoBola, '#E4DAFB', [{ arte: of.trenzinho, fundo: '#FFF1B8' }, { arte: of.bola, fundo: '#CFE6FF', certa: true }, { arte: of.boneca, fundo: '#FFD9E4' }]),
+          embrulho(pr.embrulhoPiao, '#FFE0C7', [{ arte: of.piao, fundo: '#FFF1B8', certa: true }, { arte: of.carrinho, fundo: '#CFF1E0' }, { arte: of.bola, fundo: '#CFE6FF' }]),
+          embrulho(pr.embrulhoUrsinho, '#CFE6FF', [{ arte: of.boneca, fundo: '#FFD9E4' }, { arte: of.trenzinho, fundo: '#FFF1B8' }, { arte: of.ursinho, fundo: '#E4DAFB', certa: true }]),
+        ],
+      });
+    },
+    textos: {
+      titulo: 'O que tem no presente? 🎁 Acerta as 3? #shorts',
+      descricao: 'Adivinhe o presente pelo formato do embrulho! Você tem 3 segundos! 🎁\n\nQuiz completo: Quiz de Natal para Crianças 🎁 Os Presentes de Natal (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'presentes de natal', 'adivinhe o presente', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
+  {
+    // S3 · qual é o maior? (os Presentes de Natal)
+    id: 'v27_short2',
+    pasta: 'v27-natal-presentes',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const pr = require('../art/presentes');
+      const tres = (arte, escalas, certa, fundo, fundoOpc) => ({ painel: 'texto', texto: '?', fundo, opcoes: escalas.map((e, i) => ({ arte, escala: e, fundo: fundoOpc, certa: i === certa })) });
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s3m_q1', 's3_e_agora', 's3_ultima'], r: ['s3m_r2', 's3m_r3', 's3m_r1'], fim: 's3_fim' },
+        fundo: fundos.sala,
+        tutiOpts: { gorro: true },
+        perguntas: [tres(pr.caixa('vermelho'), [1, 0.6, 0.78], 0, '#E4DAFB', '#CFE6FF'), tres(pr.caixa('azul'), [0.62, 1, 0.8], 1, '#FFE0C7', '#FFF1B8'), tres(pr.caixa('verde'), [0.8, 0.62, 1], 2, '#CFE6FF', '#FFD9E4')],
+      });
+    },
+    textos: {
+      titulo: 'Qual presente é o maior? 🎁 Acerta as 3? #shorts',
+      descricao: 'Três caixas de presente: qual é a maior? Você tem 3 segundos! 🎁\n\nQuiz completo: Quiz de Natal para Crianças 🎁 Os Presentes de Natal (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'qual é o maior', 'grande e pequeno', 'presentes de natal', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
+  {
+    // S5 · conte rápido! (os Presentes de Natal)
+    id: 'v27_short3',
+    pasta: 'v27-natal-presentes',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const pr = require('../art/presentes');
+      const sala = require('../art/sala');
+      const objetos = require('../art/objetos');
+      const nums = (lista, certo, fundo) => lista.map((x) => ({ texto: String(x), fundo, certa: x === certo }));
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s5t_q1', 's5t_q2', 's5d_q3'], r: ['s5_r2', 's5_r3', 's5_r1'], fim: 's3_fim' },
+        fundo: fundos.sala,
+        tutiOpts: { gorro: true },
+        perguntas: [
+          { painel: 'contar', arte: pr.caixa('vermelho'), n: 4, fundo: '#CFE6FF', opcoes: nums([5, 4, 3], 4, '#FFF1B8') },
+          { painel: 'contar', arte: sala.sino, n: 5, fundo: '#E4DAFB', opcoes: nums([5, 3, 4], 5, '#CFF1E0') },
+          { painel: 'contar', arte: objetos.estrela, n: 3, fundo: '#34498F', opcoes: nums([4, 2, 3], 3, '#FFD9E4') },
+        ],
+      });
+    },
+    textos: {
+      titulo: 'Conte os presentes! 🎁 Acerta as 3? #shorts',
+      descricao: 'Presentes, sinos e estrelas: conte rápido em 3 segundos! 🎁\n\nQuiz completo: Quiz de Natal para Crianças 🎁 Os Presentes de Natal (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'contar até 5', 'números para crianças', 'presentes de natal', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
   // ---- Shorts nativos "3 em 1" (padrão de Shorts v2, 23/11/2026): um formato por dia, em rodízio ----
   {
     // S1 · qual é o diferente?

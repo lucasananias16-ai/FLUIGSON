@@ -1,0 +1,384 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v27_p1_pergunta": {
+      "texto": "Opa! O que tem nesse presente? A bola... ou o trenzinho?",
+      "dur": 4.64,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.97
+        },
+        {
+          "ini": 2.47,
+          "fim": 3.09
+        },
+        {
+          "ini": 3.69,
+          "fim": 4.64
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p1_resposta": {
+      "texto": "A bola! Bem redondinha!",
+      "dur": 2.26,
+      "estilo": "animada"
+    },
+    "v27_p2_pergunta": {
+      "texto": "Quantos presentes embaixo da árvore? Conta comigo!",
+      "dur": 3.91,
+      "estilo": "animada"
+    },
+    "v27_p2_contagem": {
+      "texto": "Um... dois... três... quatro... cinco!",
+      "dur": 6.07,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.4
+        },
+        {
+          "ini": 1.15,
+          "fim": 1.87
+        },
+        {
+          "ini": 2.62,
+          "fim": 3.27
+        },
+        {
+          "ini": 4.02,
+          "fim": 4.68
+        },
+        {
+          "ini": 5.43,
+          "fim": 6.07
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p2_resposta": {
+      "texto": "Cinco presentes! Oba!",
+      "dur": 2.02,
+      "estilo": "animada"
+    },
+    "v27_p3_pergunta": {
+      "texto": "Com o que a gente embrulha o presente? O papel colorido... a meia... ou o gorro?",
+      "dur": 7.78,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.08
+        },
+        {
+          "ini": 2.98,
+          "fim": 4.22
+        },
+        {
+          "ini": 5.22,
+          "fim": 5.91
+        },
+        {
+          "ini": 6.91,
+          "fim": 7.78
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p3_resposta": {
+      "texto": "O papel colorido! Fica uma surpresa!",
+      "dur": 2.82,
+      "estilo": "animada"
+    },
+    "v27_p5_pergunta": {
+      "texto": "Xi! O carrinho não anda! O que falta nele? O chapéu... a roda... ou a estrela?",
+      "dur": 8.89,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.4
+        },
+        {
+          "ini": 0.9,
+          "fim": 2.11
+        },
+        {
+          "ini": 3.01,
+          "fim": 4.08
+        },
+        {
+          "ini": 5.08,
+          "fim": 5.9
+        },
+        {
+          "ini": 6.9,
+          "fim": 8.89
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p5_resposta": {
+      "texto": "A roda! Agora ele pode correr!",
+      "dur": 2.61,
+      "estilo": "animada"
+    },
+    "v27_p6_pergunta": {
+      "texto": "Qual presente é o maior? O da esquerda... ou o da direita?",
+      "dur": 5.26,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.56
+        },
+        {
+          "ini": 2.46,
+          "fim": 3.42
+        },
+        {
+          "ini": 4.42,
+          "fim": 5.26
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p6_resposta": {
+      "texto": "O da esquerda! Que caixona!",
+      "dur": 2.92,
+      "estilo": "animada"
+    },
+    "v27_p7_pergunta": {
+      "texto": "Um destes presentes é diferente! Qual é?",
+      "dur": 3.34,
+      "estilo": "animada"
+    },
+    "v27_p7_resposta": {
+      "texto": "O sem laço! Esqueceram o lacinho dele!",
+      "dur": 3.2,
+      "estilo": "animada"
+    },
+    "v27_p8_pergunta": {
+      "texto": "Olha a fila! O que vem depois? O laço... a estrela... ou o presente?",
+      "dur": 7.85,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.87
+        },
+        {
+          "ini": 1.37,
+          "fim": 2.51
+        },
+        {
+          "ini": 3.41,
+          "fim": 4.11
+        },
+        {
+          "ini": 5.11,
+          "fim": 5.89
+        },
+        {
+          "ini": 6.89,
+          "fim": 7.85
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p8_resposta": {
+      "texto": "O laço! Presente, laço, presente, laço!",
+      "dur": 3.45,
+      "estilo": "animada"
+    },
+    "v27_p9_pergunta": {
+      "texto": "O que a gente não dá de presente? A bola... a pedra... ou o pião?",
+      "dur": 7.12,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.91
+        },
+        {
+          "ini": 2.81,
+          "fim": 3.58
+        },
+        {
+          "ini": 4.58,
+          "fim": 5.36
+        },
+        {
+          "ini": 6.36,
+          "fim": 7.12
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p9_resposta": {
+      "texto": "A pedra! Ha ha! Ninguém pede pedra de Natal!",
+      "dur": 4.02,
+      "estilo": "animada"
+    },
+    "v27_p10_mostrar": {
+      "texto": "Olhe bem onde está o presente da Tuti.",
+      "dur": 2.18,
+      "estilo": "animada"
+    },
+    "v27_p10_pergunta": {
+      "texto": "As cartas embaralharam! Onde ele ficou? No um... no dois... ou no três?",
+      "dur": 7.82,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.57
+        },
+        {
+          "ini": 2.07,
+          "fim": 3.03
+        },
+        {
+          "ini": 3.83,
+          "fim": 4.41
+        },
+        {
+          "ini": 5.31,
+          "fim": 6.07
+        },
+        {
+          "ini": 6.97,
+          "fim": 7.82
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p10_resposta": {
+      "texto": "No número três! Meu presente!",
+      "dur": 2.69,
+      "estilo": "animada"
+    },
+    "v27_p11_pergunta": {
+      "texto": "Quem entrega os presentes na noite de Natal? O Papai Noel... o padeiro... ou o pescador?",
+      "dur": 8.27,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.79
+        },
+        {
+          "ini": 3.69,
+          "fim": 4.57
+        },
+        {
+          "ini": 5.57,
+          "fim": 6.36
+        },
+        {
+          "ini": 7.36,
+          "fim": 8.27
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p11_resposta": {
+      "texto": "O Papai Noel! Ho, ho, ho!",
+      "dur": 2.16,
+      "estilo": "animada"
+    },
+    "v27_p12_mostrar": {
+      "texto": "Olhe bem os três brinquedos!",
+      "dur": 1.96,
+      "estilo": "animada"
+    },
+    "v27_p12_pergunta": {
+      "texto": "Um deles foi embora! Qual foi? O pião... o tambor... ou o barquinho?",
+      "dur": 7.56,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.28
+        },
+        {
+          "ini": 1.78,
+          "fim": 2.42
+        },
+        {
+          "ini": 3.32,
+          "fim": 3.95
+        },
+        {
+          "ini": 4.95,
+          "fim": 5.69
+        },
+        {
+          "ini": 6.69,
+          "fim": 7.56
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p12_resposta": {
+      "texto": "O pião! Saiu rodando por aí!",
+      "dur": 2.6,
+      "estilo": "animada"
+    },
+    "v27_p13_mostrar": {
+      "texto": "Olha os brinquedos chegando, um de cada vez!",
+      "dur": 2.9,
+      "estilo": "animada"
+    },
+    "v27_p13_pergunta": {
+      "texto": "Quem chegou primeiro? A boneca... o trenzinho... ou a bola?",
+      "dur": 6.4,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.17
+        },
+        {
+          "ini": 2.07,
+          "fim": 2.83
+        },
+        {
+          "ini": 3.83,
+          "fim": 4.66
+        },
+        {
+          "ini": 5.66,
+          "fim": 6.4
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v27_p13_resposta": {
+      "texto": "O trenzinho! Chegou apitando!",
+      "dur": 2.63,
+      "estilo": "animada"
+    },
+    "v27_v2_gancho": {
+      "texto": "Tem mais presente pra abrir. Vem!",
+      "dur": 2.699,
+      "estilo": "animada"
+    },
+    "v27_v2_caixas": {
+      "texto": "Quanta caixa! Vamos ver as maiores?",
+      "dur": 2.931,
+      "estilo": "animada"
+    },
+    "v27_v2_metade": {
+      "texto": "Já abrimos metade! Tem mais surpresa!",
+      "dur": 3.11,
+      "estilo": "animada"
+    },
+    "v27_v2_ultimo": {
+      "texto": "Falta um presente... e ele é meu!",
+      "dur": 2.31,
+      "estilo": "animada"
+    },
+    "v27_v2_encerramento": {
+      "texto": "Uhuu! Abrimos todos os presentes! O melhor presente é brincar junto com você. Feliz Natal! Um beijo da Tuti!",
+      "dur": 9.083,
+      "estilo": "animada"
+    }
+  }
+}

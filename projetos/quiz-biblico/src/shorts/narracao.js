@@ -82,6 +82,13 @@ const FALAS = [
   { id: 's2m_r1', texto: 'Do pato!', tipo: 'fala' },
   { id: 's2m_r2', texto: 'Do sapo!', tipo: 'fala' },
   { id: 's2m_r3', texto: 'Da tartaruga!', tipo: 'fala' },
+  // Vídeo 27 · os Presentes de Natal
+  { id: 's7p_q1', texto: 'O que tem no presente? Rápido!', tipo: 'fala' },
+  { id: 's7p_r1', texto: 'A bola!', tipo: 'fala' },
+  { id: 's7p_r2', texto: 'O pião!', tipo: 'fala' },
+  { id: 's7p_r3', texto: 'O ursinho!', tipo: 'fala' },
+  { id: 's5t_q1', texto: 'Quantos presentes? Conte rápido!', tipo: 'fala' },
+  { id: 's5t_q2', texto: 'E quantos sinos?', tipo: 'fala' },
   // S3 · qual é o maior?
   { id: 's3m_q1', texto: 'Qual é o maior? Rápido!', tipo: 'fala' },
   { id: 's3m_r1', texto: 'O da direita!', tipo: 'fala' },

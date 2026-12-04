@@ -31,16 +31,16 @@ O desafio 2 começa antes de 0:20.
 | 6 | T09 o que não combina | O que a gente não dá de presente? A bola... a pedra... ou o pião? | bola, **pedra**, pião | A pedra! Ha ha! Ninguém pede pedra de Natal! |
 | — | Metade | "Já abrimos metade! Tem mais surpresa!" (METADE!) | | |
 | 7 | T08 o que vem depois | Olha a fila! O que vem depois? O laço... a estrela... ou o presente? | **laço**, estrela, presente | O laço! Presente, laço, presente, laço! |
-| 8 | T12 quem sumiu? | Olhe bem os três brinquedos! Um deles foi embora! Qual foi? O pião... o ursinho... ou o barquinho? | **pião**, ursinho, barquinho | O pião! Saiu rodando por aí! |
+| 8 | T12 quem sumiu? | Olhe bem os três brinquedos! Um deles foi embora! Qual foi? O pião... o tambor... ou o barquinho? | **pião**, tambor, barquinho | O pião! Saiu rodando por aí! |
 | 9 | T11 quem chegou primeiro | Olha os brinquedos chegando, um de cada vez! Quem chegou primeiro? A boneca... o trenzinho... ou a bola? | boneca, **trenzinho**, bola | O trenzinho! Chegou apitando! |
-| 10 | T05 o que está faltando | O carrinho está sem uma coisa! O que será? O chapéu... a roda... ou a estrela? | chapéu, **roda**, estrela | A roda! Agora ele pode correr! |
+| 10 | T05 o que está faltando | Xi! O carrinho não anda! O que falta nele? O chapéu... a roda... ou a estrela? | chapéu, **roda**, estrela | A roda! Agora ele pode correr! |
 | 11 | T03 três opções | Quem entrega os presentes na noite de Natal? O Papai Noel... o padeiro... ou o pescador? | **Papai Noel**, padeiro, pescador | O Papai Noel! Ho, ho, ho! |
 | — | Último | "Falta um presente... e ele é meu!" (É MEU!) | | |
 | 12 | T10 cartas | Olhe bem onde está o presente da Tuti. As cartas embaralharam! Onde ele ficou? No um... no dois... ou no três? | **presente azul**, sino, meia | No número três! Meu presente! |
 
 ## Encerramento
 
-A Tuti abre o presente azul e dentro tem um lenço novo, de bolinhas.
+A Tuti abre o presente azul e dentro tem um ursinho. (A proposta era um lenço de bolinhas, mas o lenço dela já é de bolinhas e não daria para notar.)
 
 "Uhuu! Abrimos todos os presentes! O melhor presente é brincar junto com você. Feliz Natal! Um beijo da Tuti!" Depois a Tuti dança uns 10 s, de lenço novo, com os brinquedos em volta.
 

@@ -399,6 +399,36 @@
       "texto": "Da tartaruga!",
       "dur": 1.11,
       "estilo": "animada"
+    },
+    "s7p_q1": {
+      "texto": "O que tem no presente? Rápido!",
+      "dur": 2.58,
+      "estilo": "animada"
+    },
+    "s7p_r1": {
+      "texto": "A bola!",
+      "dur": 0.7,
+      "estilo": "animada"
+    },
+    "s7p_r2": {
+      "texto": "O pião!",
+      "dur": 0.67,
+      "estilo": "animada"
+    },
+    "s7p_r3": {
+      "texto": "O ursinho!",
+      "dur": 0.97,
+      "estilo": "animada"
+    },
+    "s5t_q1": {
+      "texto": "Quantos presentes? Conte rápido!",
+      "dur": 2.737,
+      "estilo": "animada"
+    },
+    "s5t_q2": {
+      "texto": "E quantos sinos?",
+      "dur": 1.25,
+      "estilo": "animada"
     }
   }
 }
