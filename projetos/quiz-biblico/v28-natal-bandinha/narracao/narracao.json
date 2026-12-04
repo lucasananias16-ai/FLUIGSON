@@ -1,0 +1,354 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v28_p1_pergunta": {
+      "texto": "A flauta se escondeu! Cadê ela?",
+      "dur": 2.52,
+      "estilo": "animada"
+    },
+    "v28_p1_resposta": {
+      "texto": "Achou! Estava atrás do tambor!",
+      "dur": 2.71,
+      "estilo": "animada"
+    },
+    "v28_p2_pergunta": {
+      "texto": "Quantos sinos na bandinha? Conta comigo!",
+      "dur": 3.12,
+      "estilo": "animada"
+    },
+    "v28_p2_contagem": {
+      "texto": "Um... dois... três... quatro!",
+      "dur": 4.4,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.5
+        },
+        {
+          "ini": 1.25,
+          "fim": 1.91
+        },
+        {
+          "ini": 2.66,
+          "fim": 3.3
+        },
+        {
+          "ini": 4.05,
+          "fim": 4.4
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p2_resposta": {
+      "texto": "Quatro sinos! Que som lindo!",
+      "dur": 2.58,
+      "estilo": "animada"
+    },
+    "v28_p4_pergunta": {
+      "texto": "De quem é essa sombra? Do tambor... da harpa... ou da flauta?",
+      "dur": 6.6,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.43
+        },
+        {
+          "ini": 2.33,
+          "fim": 3.16
+        },
+        {
+          "ini": 4.16,
+          "fim": 4.89
+        },
+        {
+          "ini": 5.89,
+          "fim": 6.6
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p4_resposta": {
+      "texto": "Da harpa! Olha as cordinhas dela!",
+      "dur": 2.75,
+      "estilo": "animada"
+    },
+    "v28_p6_pergunta": {
+      "texto": "Qual tambor é o menor? O da esquerda... ou o da direita?",
+      "dur": 4.89,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.31
+        },
+        {
+          "ini": 2.21,
+          "fim": 3.13
+        },
+        {
+          "ini": 4.13,
+          "fim": 4.89
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p6_resposta": {
+      "texto": "O da direita! Um tamborzinho!",
+      "dur": 2.66,
+      "estilo": "animada"
+    },
+    "v28_p7_pergunta": {
+      "texto": "Um destes instrumentos é diferente! Qual é?",
+      "dur": 3.24,
+      "estilo": "animada"
+    },
+    "v28_p7_resposta": {
+      "texto": "A harpa! Os outros são tambores!",
+      "dur": 2.71,
+      "estilo": "animada"
+    },
+    "v28_p8_pergunta": {
+      "texto": "Olha a fila da bandinha! O que vem depois? A flauta... o sino... ou o tambor?",
+      "dur": 8.33,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.51
+        },
+        {
+          "ini": 2.01,
+          "fim": 3.14
+        },
+        {
+          "ini": 4.04,
+          "fim": 4.83
+        },
+        {
+          "ini": 5.83,
+          "fim": 6.54
+        },
+        {
+          "ini": 7.54,
+          "fim": 8.33
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p8_resposta": {
+      "texto": "O tambor! Flauta, tambor, flauta, tambor!",
+      "dur": 3.39,
+      "estilo": "animada"
+    },
+    "v28_p9_pergunta": {
+      "texto": "O que não faz música? A flauta... o sapato... ou o sino?",
+      "dur": 6.55,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.2
+        },
+        {
+          "ini": 2.1,
+          "fim": 2.88
+        },
+        {
+          "ini": 3.88,
+          "fim": 4.75
+        },
+        {
+          "ini": 5.75,
+          "fim": 6.55
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p9_resposta": {
+      "texto": "O sapato! Ha ha! Ele só faz toc, toc!",
+      "dur": 3.415,
+      "estilo": "animada"
+    },
+    "v28_p10_mostrar": {
+      "texto": "Olhe bem onde a flauta está.",
+      "dur": 1.82,
+      "estilo": "animada"
+    },
+    "v28_p10_pergunta": {
+      "texto": "As cartas deram um giro! Onde ela ficou? No um... no dois... ou no três?",
+      "dur": 7.57,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.45
+        },
+        {
+          "ini": 1.95,
+          "fim": 2.94
+        },
+        {
+          "ini": 3.74,
+          "fim": 4.3
+        },
+        {
+          "ini": 5.2,
+          "fim": 5.89
+        },
+        {
+          "ini": 6.79,
+          "fim": 7.57
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p10_resposta": {
+      "texto": "No número um! A flauta não escapa!",
+      "dur": 2.71,
+      "estilo": "animada"
+    },
+    "v28_p12_mostrar": {
+      "texto": "Olhe bem os três instrumentos!",
+      "dur": 2,
+      "estilo": "animada"
+    },
+    "v28_p12_pergunta": {
+      "texto": "Um saiu do palco! Qual foi? O sino... a flauta... ou o tambor?",
+      "dur": 7.61,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.15
+        },
+        {
+          "ini": 1.65,
+          "fim": 2.31
+        },
+        {
+          "ini": 3.21,
+          "fim": 3.96
+        },
+        {
+          "ini": 4.96,
+          "fim": 5.79
+        },
+        {
+          "ini": 6.79,
+          "fim": 7.61
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p12_resposta": {
+      "texto": "A flauta! Foi tomar um arzinho!",
+      "dur": 2.61,
+      "estilo": "animada"
+    },
+    "v28_p13_mostrar": {
+      "texto": "Olha quem vem entrando no palco, um de cada vez!",
+      "dur": 3.36,
+      "estilo": "animada"
+    },
+    "v28_p13_pergunta": {
+      "texto": "Quem chegou primeiro? A harpa... o tambor... ou o sino?",
+      "dur": 6.3,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.24
+        },
+        {
+          "ini": 2.14,
+          "fim": 2.78
+        },
+        {
+          "ini": 3.78,
+          "fim": 4.49
+        },
+        {
+          "ini": 5.49,
+          "fim": 6.3
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p13_resposta": {
+      "texto": "A harpa! Chegou bem devagarinho!",
+      "dur": 2.72,
+      "estilo": "animada"
+    },
+    "v28_p14_pergunta": {
+      "texto": "Escuta! Que som é esse? O sino... ou o tambor?",
+      "dur": 4.34,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.88
+        },
+        {
+          "ini": 2.38,
+          "fim": 3
+        },
+        {
+          "ini": 3.6,
+          "fim": 4.34
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p14_resposta": {
+      "texto": "É o sino! Tocou pra você!",
+      "dur": 2.283,
+      "estilo": "animada"
+    },
+    "v28_p15_pergunta": {
+      "texto": "Escuta de novo! Quem está tocando? A flauta... ou a harpa?",
+      "dur": 4.89,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.18
+        },
+        {
+          "ini": 2.78,
+          "fim": 3.6
+        },
+        {
+          "ini": 4.3,
+          "fim": 4.89
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v28_p15_resposta": {
+      "texto": "A harpa! Que som de anjinho!",
+      "dur": 2.63,
+      "estilo": "animada"
+    },
+    "v28_v2_gancho": {
+      "texto": "Hoje tem bandinha de Natal. Vem tocar!",
+      "dur": 3.01,
+      "estilo": "animada"
+    },
+    "v28_v2_mais": {
+      "texto": "Que bandinha animada! Tem mais som chegando!",
+      "dur": 3.17,
+      "estilo": "animada"
+    },
+    "v28_v2_metade": {
+      "texto": "Metade da música já tocou! Não para!",
+      "dur": 2.74,
+      "estilo": "animada"
+    },
+    "v28_v2_ultimo": {
+      "texto": "Abre bem o ouvido: é o último som!",
+      "dur": 2.55,
+      "estilo": "animada"
+    },
+    "v28_v2_encerramento": {
+      "texto": "Uhuu! Você tem um ouvido de ouro! Agora a bandinha toca todinha. Feliz Natal com muita música!",
+      "dur": 9.83,
+      "estilo": "animada"
+    }
+  }
+}

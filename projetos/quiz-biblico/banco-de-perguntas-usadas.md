@@ -257,6 +257,18 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 27 Presentes de Natal | 10 | T05 o que falta | Xi! O carrinho não anda! O que falta nele? O chapéu... a roda... ou a estrela? | Chapéu, **Roda**, Estrela | A roda! Agora ele pode correr! |
 | 27 Presentes de Natal | 11 | T03 3 opções | Quem entrega os presentes na noite de Natal? O Papai Noel... o padeiro... ou o pescador? | **Papai Noel**, Padeiro, Pescador | O Papai Noel! Ho, ho, ho! |
 | 27 Presentes de Natal | 12 | T10 cartas | As cartas embaralharam! Onde ele ficou? No um... no dois... ou no três? | **Presente azul**, Sino, Meia | No número três! Meu presente! |
+| 28 Bandinha de Natal | 1 | T13 que som é esse | Escuta! Que som é esse? O sino... ou o tambor? | **Sino**, Tambor | É o sino! Tocou pra você! |
+| 28 Bandinha de Natal | 2 | T02 contar | Quantos sinos na bandinha? Conta comigo! | (cena) | Quatro sinos! Que som lindo! |
+| 28 Bandinha de Natal | 3 | T08 sequência | Olha a fila da bandinha! O que vem depois? A flauta... o sino... ou o tambor? | Flauta, Sino, **Tambor** | O tambor! Flauta, tambor, flauta, tambor! |
+| 28 Bandinha de Natal | 4 | T07 diferente | Um destes instrumentos é diferente! Qual é? | (cena) | A harpa! Os outros são tambores! |
+| 28 Bandinha de Natal | 5 | T01 achar | A flauta se escondeu! Cadê ela? | (cena) | Achou! Estava atrás do tambor! |
+| 28 Bandinha de Natal | 6 | T04 sombra | De quem é essa sombra? Do tambor... da harpa... ou da flauta? | Tambor, **Harpa**, Flauta | Da harpa! Olha as cordinhas dela! |
+| 28 Bandinha de Natal | 7 | T12 quem sumiu | Um saiu do palco! Qual foi? O sino... a flauta... ou o tambor? | Sino, **Flauta**, Tambor | A flauta! Foi tomar um arzinho! |
+| 28 Bandinha de Natal | 8 | T06 maior/menor | Qual tambor é o menor? O da esquerda... ou o da direita? | (cena) | O da direita! Um tamborzinho! |
+| 28 Bandinha de Natal | 9 | T09 intruso | O que não faz música? A flauta... o sapato... ou o sino? | Flauta, **Sapato**, Sino | O sapato! Ha ha! Ele só faz toc, toc! |
+| 28 Bandinha de Natal | 10 | T11 quem chegou primeiro | Quem chegou primeiro? A harpa... o tambor... ou o sino? | **Harpa**, Tambor, Sino | A harpa! Chegou bem devagarinho! |
+| 28 Bandinha de Natal | 11 | T10 cartas | As cartas deram um giro! Onde ela ficou? No um... no dois... ou no três? | Sino, **Flauta**, Estrela | No número um! A flauta não escapa! |
+| 28 Bandinha de Natal | 12 | T13 que som é esse | Escuta de novo! Quem está tocando? A flauta... ou a harpa? | Flauta, **Harpa** | A harpa! Que som de anjinho! |
 
 ## Falas de ligação
 
@@ -285,6 +297,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 25 Luzes de Natal | *encerramento:* Uhuu! A árvore acendeu inteirinha! Você já sabe as cores e as formas. Feliz Natal! Te espero no próximo! · *gancho:* Boa! Tem mais onze. Bora? · *formas:* Quanta cor! Agora vamos brincar com as formas! · *metade:* Metade da árvore já brilha! Continua comigo! · *ultimo:* Agora o final! Não pisca, hein? |
 | 26 Bebê Moisés | *encerramento:* Uhuu! A irmã vigiou e a princesa cuidou do bebê Moisés! Deus não tirou os olhos dele. E não tira os olhos de você! Tchau, tchau! · *gancho:* Vem cuidar dele comigo! · *rio:* O rio vai levando o cestinho. Segue ele! · *metade:* Meio caminho no rio! O bebê está sorrindo! · *ultimo:* Chegou o último! Quem ficou de olho no bebê? |
 | 27 Presentes de Natal | *encerramento:* Uhuu! Abrimos todos os presentes! O melhor presente é brincar junto com você. Feliz Natal! Um beijo da Tuti! · *gancho:* Tem mais presente pra abrir. Vem! · *caixas:* Quanta caixa! Vamos ver as maiores? · *metade:* Já abrimos metade! Tem mais surpresa! · *ultimo:* Falta um presente... e ele é meu! |
+| 28 Bandinha de Natal | *encerramento:* Uhuu! Você tem um ouvido de ouro! Agora a bandinha toca todinha. Feliz Natal com muita música! · *gancho:* Hoje tem bandinha de Natal. Vem tocar! · *mais:* Que bandinha animada! Tem mais som chegando! · *metade:* Metade da música já tocou! Não para! · *ultimo:* Abre bem o ouvido: é o último som! |
 
 ## Fora do formato
 

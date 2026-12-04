@@ -67,7 +67,11 @@ function criarTresSombras({ narrDir, ids, perguntas, fundo, tutiOpts = {} }) {
   Q.forEach((q, k) => {
     if (k > 0) sons.push({ t: q.ini - 0.05, tipo: 'virada', ganho: 0.45, semente: k + 3 });
     sons.push(...P.sonsContagem(q, CONT));
-    sons.push({ t: q.revela + 0.05, tipo: 'acerto', ganho: 0.55 });
+    const p = perguntas[k];
+    // `som`: o instrumento que toca durante o relógio (o "que som é esse?"); `somItem`: uma nota quando cada item do contar aparece
+    if (p.som) sons.push({ t: q.contagem + 0.15, tipo: p.som, ganho: 0.6, baixaTrilha: true });
+    if (p.somItem) for (let j = 0; j < p.n; j++) sons.push({ t: q.fala + 0.25 + j * 0.32, tipo: 'nota', freq: p.somItem[j % p.somItem.length], ganho: 0.3 });
+    sons.push({ t: q.revela + 0.05, tipo: 'acerto', ganho: p.som ? 0.4 : 0.55 });
   });
   sons.push({ t: T.volta - 0.05, tipo: 'virada', ganho: 0.4, semente: 8 });
   const falas = [];

@@ -713,6 +713,86 @@ const SHORTS = [
       tags: ['quiz infantil', 'contar até 5', 'números para crianças', 'presentes de natal', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
     },
   },
+  {
+    // S8 · que som é esse? (formato novo: o instrumento toca durante o relógio; a Bandinha de Natal)
+    id: 'v28_short1',
+    pasta: 'v28-natal-bandinha',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const banda = require('../art/banda');
+      const sala = require('../art/sala');
+      const objetos = require('../art/objetos');
+      const tres = (certa) => [{ arte: sala.sino, fundo: '#E4DAFB' }, { arte: objetos.tambor, fundo: '#CFE6FF' }, { arte: objetos.flauta, fundo: '#CFF1E0' }].map((o, i) => Object.assign(o, { certa: i === certa }));
+      const som = (tipo, certa, fundo) => ({ painel: 'figura', arte: banda.cortinaCard, fundo, som: tipo, opcoes: tres(certa) });
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s8b_q1', 's3_e_agora', 's3_ultima'], r: ['s8b_r1', 's8b_r2', 's1b_r2'], fim: 's3_fim' },
+        fundo: fundos.sala,
+        tutiOpts: { gorro: true },
+        perguntas: [som('somTambor', 1, '#FFF1B8'), som('somFlauta', 2, '#FFE0C7'), som('somSino', 0, '#CFE6FF')],
+      });
+    },
+    textos: {
+      titulo: 'Que som é esse? 🔔 Acerta as 3? #shorts',
+      descricao: 'Escuta bem: sino, tambor ou flauta? Você tem 3 segundos! 🔔 (Ligue o som!)\n\nQuiz completo: Quiz de Natal para Crianças 🔔 A Bandinha de Natal (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'que som é esse', 'instrumentos musicais para crianças', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
+  {
+    // S5 · conte rápido!, com uma nota em cada item (a Bandinha de Natal)
+    id: 'v28_short2',
+    pasta: 'v28-natal-bandinha',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const sala = require('../art/sala');
+      const objetos = require('../art/objetos');
+      const nums = (lista, certo, fundo) => lista.map((x) => ({ texto: String(x), fundo, certa: x === certo }));
+      const ESCALA = [523.25, 587.33, 659.25, 783.99, 880.0];
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s5b_q1', 's5b_q2', 's5r_q3'], r: ['s5_r2', 's5_r1', 's5_r3'], fim: 's3_fim' },
+        fundo: fundos.sala,
+        tutiOpts: { gorro: true },
+        perguntas: [
+          { painel: 'contar', arte: sala.sino, n: 4, somItem: ESCALA, fundo: '#CFE6FF', opcoes: nums([3, 5, 4], 4, '#FFF1B8') },
+          { painel: 'contar', arte: objetos.tambor, n: 3, somItem: ESCALA, fundo: '#E4DAFB', opcoes: nums([3, 4, 2], 3, '#CFF1E0') },
+          { painel: 'contar', arte: objetos.estrela, n: 5, somItem: ESCALA, fundo: '#34498F', opcoes: nums([4, 5, 3], 5, '#FFD9E4') },
+        ],
+      });
+    },
+    textos: {
+      titulo: 'Conte os sinos! 🔔 Acerta as 3? #shorts',
+      descricao: 'Sinos, tambores e estrelas: conte rápido em 3 segundos! 🔔\n\nQuiz completo: Quiz de Natal para Crianças 🔔 A Bandinha de Natal (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'contar até 5', 'números para crianças', 'instrumentos musicais para crianças', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
+  {
+    // S2 · de quem é a sombra? (a Bandinha de Natal)
+    id: 'v28_short3',
+    pasta: 'v28-natal-bandinha',
+    narrDir: NARR_SHORTS,
+    criar: () => {
+      const sala = require('../art/sala');
+      const objetos = require('../art/objetos');
+      const { tambor, harpa, flauta } = objetos;
+      return criarTresSombras({
+        narrDir: NARR_SHORTS,
+        ids: { q: ['s2_q1', 's3_e_agora', 's3_ultima'], r: ['s2b_r1', 's2b_r2', 's2b_r3'], fim: 's3_fim' },
+        fundo: fundos.sala,
+        tutiOpts: { gorro: true },
+        perguntas: [
+          { arte: tambor, fundo: '#E4DAFB', opcoes: [{ arte: tambor, fundo: '#CFE6FF', certa: true }, { arte: sala.sino, fundo: '#FFF1B8' }, { arte: harpa, fundo: '#CFF1E0' }] },
+          { arte: harpa, fundo: '#CFE6FF', opcoes: [{ arte: flauta, fundo: '#CFF1E0' }, { arte: harpa, fundo: '#FFF1B8', certa: true }, { arte: tambor, fundo: '#FFD9E4' }] },
+          { arte: flauta, fundo: '#FFE0C7', opcoes: [{ arte: sala.sino, fundo: '#E4DAFB' }, { arte: tambor, fundo: '#CFE6FF' }, { arte: flauta, fundo: '#CFF1E0', certa: true }] },
+        ],
+      });
+    },
+    textos: {
+      titulo: 'De quem é a sombra? 🥁 Acerta as 3? #shorts',
+      descricao: 'Tambor, harpa ou flauta? Três sombras da bandinha para você acertar em 3 segundos! 🥁\n\nQuiz completo: Quiz de Natal para Crianças 🔔 A Bandinha de Natal (link do vídeo longo)\n\n#shorts #quizinfantil #paracriancas',
+      tags: ['quiz infantil', 'de quem é a sombra', 'instrumentos musicais para crianças', 'quiz de natal', 'quiz para crianças', 'ovelhinha Tuti', 'shorts infantil'],
+    },
+  },
   // ---- Shorts nativos "3 em 1" (padrão de Shorts v2, 23/11/2026): um formato por dia, em rodízio ----
   {
     // S1 · qual é o diferente?

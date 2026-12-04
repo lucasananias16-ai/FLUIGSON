@@ -95,6 +95,7 @@ const comNeve = (opts = {}) => {
  * resposta o papel estoura e a bola aparece.
  */
 function criarEmbrulho({ tGlobal0 = 0, entrada = null, saida = null, num = null } = {}) {
+  kit.resetIds(); // antes de qualquer desenho, para os nomes internos não dependerem da cena anterior
   const d = desafio(1);
   const m = manifesto();
   const fq = m.v27_p1_pergunta; // partes: a pergunta, "a bola", "ou o trenzinho"
@@ -135,7 +136,6 @@ function criarEmbrulho({ tGlobal0 = 0, entrada = null, saida = null, num = null 
   track.push({ t: T.revela + 0.85, pose: P.COMEMORA, dur: 0.28 }, { t: T.resposta + 0.8, pose: P.APONTANDO, dur: 0.5 }, { t: T.saida, pose: P.OLHANDO, dur: 0.5 });
   const pulos = [{ t: 0.02, n: 1, altura: 50, periodo: 0.42 }, { t: T.revela + 0.95, n: 2, altura: 74, periodo: 0.44 }];
 
-  kit.resetIds();
   const css = P.cssBase({ timer: { x: 1780, y: 330 } });
   const lado = 1000 * PRES.s;
   // cada mudança de estilo repete a posição, porque o estilo inteiro do elemento é trocado a cada quadro

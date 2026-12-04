@@ -89,6 +89,15 @@ const FALAS = [
   { id: 's7p_r3', texto: 'O ursinho!', tipo: 'fala' },
   { id: 's5t_q1', texto: 'Quantos presentes? Conte rápido!', tipo: 'fala' },
   { id: 's5t_q2', texto: 'E quantos sinos?', tipo: 'fala' },
+  // Vídeo 28 · a Bandinha de Natal
+  { id: 's8b_q1', texto: 'Que som é esse? Rápido!', tipo: 'fala' },
+  { id: 's8b_r1', texto: 'O tambor!', tipo: 'fala' },
+  { id: 's8b_r2', texto: 'A flauta!', tipo: 'fala' },
+  { id: 's5b_q1', texto: 'Quantos sinos? Conte rápido!', tipo: 'fala' },
+  { id: 's5b_q2', texto: 'E quantos tambores?', tipo: 'fala' },
+  { id: 's2b_r1', texto: 'Do tambor!', tipo: 'fala' },
+  { id: 's2b_r2', texto: 'Da harpa!', tipo: 'fala' },
+  { id: 's2b_r3', texto: 'Da flauta!', tipo: 'fala' },
   // S3 · qual é o maior?
   { id: 's3m_q1', texto: 'Qual é o maior? Rápido!', tipo: 'fala' },
   { id: 's3m_r1', texto: 'O da direita!', tipo: 'fala' },

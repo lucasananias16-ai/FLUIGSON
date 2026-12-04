@@ -429,6 +429,46 @@
       "texto": "E quantos sinos?",
       "dur": 1.25,
       "estilo": "animada"
+    },
+    "s8b_q1": {
+      "texto": "Que som é esse? Rápido!",
+      "dur": 2.15,
+      "estilo": "animada"
+    },
+    "s8b_r1": {
+      "texto": "O tambor!",
+      "dur": 0.75,
+      "estilo": "animada"
+    },
+    "s8b_r2": {
+      "texto": "A flauta!",
+      "dur": 0.92,
+      "estilo": "animada"
+    },
+    "s5b_q1": {
+      "texto": "Quantos sinos? Conte rápido!",
+      "dur": 2.28,
+      "estilo": "animada"
+    },
+    "s5b_q2": {
+      "texto": "E quantos tambores?",
+      "dur": 1.52,
+      "estilo": "animada"
+    },
+    "s2b_r1": {
+      "texto": "Do tambor!",
+      "dur": 0.96,
+      "estilo": "animada"
+    },
+    "s2b_r2": {
+      "texto": "Da harpa!",
+      "dur": 0.84,
+      "estilo": "animada"
+    },
+    "s2b_r3": {
+      "texto": "Da flauta!",
+      "dur": 0.9,
+      "estilo": "animada"
     }
   }
 }

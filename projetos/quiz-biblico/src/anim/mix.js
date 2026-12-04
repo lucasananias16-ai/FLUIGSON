@@ -39,13 +39,27 @@ function mixar(itens, narrDir, total) {
   const n = Math.ceil(total * sfx.RATE);
   const voz = new Float32Array(n);
   const efeitos = new Float32Array(n);
+  // `destaque`: sons marcados com `baixaTrilha` (os instrumentos da bandinha). Entram na
+  // mixagem como qualquer efeito, e também na "chave" que faz a trilha baixar, como a voz.
+  let destaque = null;
   for (const { cena, t0 } of itens) {
-    for (const ev of cena.sons || []) A.mixInto(efeitos, efeito(ev), sfx.RATE, t0 + ev.t, ev.ganho === undefined ? 1 : ev.ganho);
+    for (const ev of cena.sons || []) {
+      const som = efeito(ev);
+      const ganho = ev.ganho === undefined ? 1 : ev.ganho;
+      A.mixInto(efeitos, som, sfx.RATE, t0 + ev.t, ganho);
+      if (ev.baixaTrilha) {
+        if (!destaque) destaque = new Float32Array(n);
+        A.mixInto(destaque, som, sfx.RATE, t0 + ev.t, ganho);
+      }
+    }
     for (const fl of cena.falas || []) A.mixInto(voz, narr48(path.join(narrDir, `${fl.id}.wav`)), sfx.RATE, t0 + fl.t, 1);
   }
   const mono = new Float32Array(n);
   for (let i = 0; i < n; i++) mono[i] = voz[i] + efeitos[i];
-  return { mono, voz };
+  if (!destaque) return { mono, voz };
+  const chave = new Float32Array(n);
+  for (let i = 0; i < n; i++) chave[i] = voz[i] + destaque[i];
+  return { mono, voz: chave };
 }
 
 /**

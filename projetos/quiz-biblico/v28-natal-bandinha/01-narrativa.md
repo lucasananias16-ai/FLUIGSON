@@ -18,7 +18,7 @@
 No quadro 0 a cortina do palquinho balança, notinhas de música saem de trás dela e a Tuti põe a mão no ouvido. Um sino toca: "blim, blém".
 
 - **Tuti:** "Escuta! Que som é esse? O sino... ou o tambor?" (cronômetro de 5 s; o som toca mais duas vezes durante a contagem)
-- **Resposta:** a cortina abre. "O sino! Blim, blém!"
+- **Resposta:** a cortina abre. "É o sino! Tocou pra você!"
 - **Gancho, uma frase:** "Hoje tem bandinha de Natal. Vem tocar!"
 
 O desafio 2 começa antes de 0:20.
@@ -27,7 +27,7 @@ O desafio 2 começa antes de 0:20.
 
 | Nº | Tipo | A Tuti pergunta | Opções (a certa em negrito) | A Tuti responde |
 |---|---|---|---|---|
-| 1 | T13 que som é esse? (novo; duas opções, 5 s) | Escuta! Que som é esse? O sino... ou o tambor? | **sino**, tambor | O sino! Blim, blém! |
+| 1 | T13 que som é esse? (novo; duas opções, 5 s) | Escuta! Que som é esse? O sino... ou o tambor? | **sino**, tambor | É o sino! Tocou pra você! |
 | 2 | T02 contar até 4 | Quantos sinos na bandinha? Conta comigo! | (um a quatro; cada sino toca uma nota) | Quatro sinos! Que som lindo! |
 | 3 | T08 o que vem depois | Olha a fila da bandinha! O que vem depois? A flauta... o sino... ou o tambor? | flauta, sino, **tambor** | O tambor! Flauta, tambor, flauta, tambor! |
 | — | Regancho | "Que bandinha animada! Tem mais som chegando!" (palavra na tela: MAIS SOM!) | | |

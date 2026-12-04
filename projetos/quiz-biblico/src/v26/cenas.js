@@ -1009,6 +1009,7 @@ function criarLembrete(n, opts = {}) {
  * resposta a tampa salta e o bebê aparece.
  */
 function criarQuem({ tGlobal0 = 0, entrada = null, saida = null, num = null } = {}) {
+  kit.resetIds(); // antes de qualquer desenho, para os nomes internos não dependerem da cena anterior
   const d = desafio(15);
   const m = manifesto();
   const fq = m.v26_p15_pergunta; // partes: a pergunta, "o bebê", "ou o patinho"
@@ -1048,7 +1049,6 @@ function criarQuem({ tGlobal0 = 0, entrada = null, saida = null, num = null } = 
   track.push({ t: T.revela + 0.85, pose: P.COMEMORA, dur: 0.28 }, { t: T.resposta + 0.8, pose: P.APONTANDO, dur: 0.5 }, { t: T.saida, pose: P.OLHANDO, dur: 0.5 });
   const pulos = [{ t: 0.02, n: 1, altura: 50, periodo: 0.42 }, { t: T.revela + 0.95, n: 2, altura: 74, periodo: 0.44 }];
 
-  kit.resetIds();
   const css = P.cssBase({ timer: { x: 1780, y: 330 } });
   const balao = (o, i) =>
     `<g id="op${i}" style="transform:scale(0)"><circle cx="${o.x}" cy="${o.y}" r="150" fill="#fff" stroke="${LINE}" stroke-width="8"/>` +
@@ -1098,6 +1098,7 @@ function criarQuem({ tGlobal0 = 0, entrada = null, saida = null, num = null } = 
  * carinha rindo ("brincadeira"). Na resposta o balão estoura.
  */
 function criarVerdade({ tGlobal0 = 0, entrada = null, saida = null, num = null } = {}) {
+  kit.resetIds(); // antes de qualquer desenho, para os nomes internos não dependerem da cena anterior
   const d = desafio(16);
   const m = manifesto();
   const fq = m.v26_p16_pergunta; // partes: a frase, "é verdade?", "ou é brincadeira?"
@@ -1137,7 +1138,6 @@ function criarVerdade({ tGlobal0 = 0, entrada = null, saida = null, num = null }
   track.push({ t: T.revela + 0.85, pose: P.COMEMORA, dur: 0.28 }, { t: T.resposta + 1.0, pose: P.FELIZ, dur: 0.5 }, { t: T.saida, pose: P.OLHANDO, dur: 0.5 });
   const pulos = [{ t: T.revela + 0.95, n: 2, altura: 74, periodo: 0.44 }];
 
-  kit.resetIds();
   const css = P.cssBase({ timer: { x: 1780, y: 330 } }) + CSS_ANEL;
   const cestinho = kit.withOutline(6.5 / 0.26, noel.cestoFechado);
   const asa = (lado) => `<path d="M0 0 C${lado * 60} -90 ${lado * 150} -80 ${lado * 170} -10 C${lado * 130} -20 ${lado * 110} 10 ${lado * 100} 30 C${lado * 70} 20 ${lado * 40} 40 0 30Z" fill="#fff" stroke="${LINE}" stroke-width="7"/>`;
