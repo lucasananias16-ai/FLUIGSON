@@ -120,6 +120,7 @@ E cada fala de ligação já usada num vídeo (estão no fim do `banco-de-pergun
 - **Efeito sonoro em cima da voz.** O sino de acerto toca antes da resposta, nunca junto.
 - **Cobrança do Google Cloud.** Um erro 403 na narração foi cobrança desativada; o dono reativou e bastou repetir.
 - **Desafio 2 depois de 0:20.** Quase sempre é o gancho ou a resposta do desafio 1 comprida demais. Encurtar o texto resolve mais que apertar intervalos.
+- **Elemento que some.** Cada mudança de `style` troca o estilo inteiro do elemento. Se o estilo novo não repetir `position`, `left`, `top` e o tamanho, o desenho some ou fica gigante (aconteceu com o embrulho na abertura do Vídeo 27).
 - **História que não fecha.** Ao mudar a ordem, uma cena pode contradizer outra (a lareira acesa numa cena e "falta o fogo" no final). Reler o vídeo como história depois de reordenar.
 
 ## H. Para gastar menos

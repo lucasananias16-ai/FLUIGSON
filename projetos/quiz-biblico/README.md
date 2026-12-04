@@ -273,6 +273,10 @@ Cores e formas com as luzes e os enfeites da árvore. Primeiro vídeo com o tipo
 
 A história de Êxodo 2, só com a parte boa: o bebê escondido no cestinho, a irmã vigiando e a princesa cuidando. Abre em "quem está no cestinho?" (duas opções em balões, cronômetro de 5 s) e termina achando a Miriã atrás dos juncos. Primeiro vídeo com o tipo T18, "é verdade ou é brincadeira?" (`criarVerdade`), e com a "viagem": em cada regancho o cestinho aparece mais adiante no rio (`rio.fundoViagem`). Arte nova em `src/art/rio.js`. O Short `v26_short1` usa o formato de duas opções, que o `tresEmUm.js` passou a aceitar.
 
+### Vídeo 27 — Quiz de Natal: os Presentes de Natal
+
+A sala cheia de embrulhos. Abre adivinhando o presente pelo formato (`criarEmbrulho`: um embrulho em formato de bola pula no quadro 0, duas opções em balões, cronômetro de 5 s, o papel estoura na resposta). Sem tipo novo, de propósito. Termina nas cartas, com o presente da Tuti, que no encerramento se abre e mostra um ursinho. Arte nova em `src/art/presentes.js`. Lição da produção: numa cena que troca o estilo de um elemento a cada quadro, o estilo novo precisa repetir a posição, senão o elemento some.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

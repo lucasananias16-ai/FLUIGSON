@@ -1,0 +1,294 @@
+1
+00:00:00,500 --> 00:00:02,720
+Opa! O que tem nesse presente?
+
+2
+00:00:02,970 --> 00:00:04,110
+A bola...
+
+3
+00:00:04,190 --> 00:00:05,390
+ou o trenzinho?
+
+4
+00:00:11,680 --> 00:00:14,100
+A bola! Bem redondinha!
+
+5
+00:00:15,557 --> 00:00:18,457
+Tem mais presente pra abrir. Vem!
+
+6
+00:00:19,907 --> 00:00:23,407
+Um destes presentes é diferente! Qual é?
+
+7
+00:00:30,647 --> 00:00:34,007
+O sem laço! Esqueceram o lacinho dele!
+
+8
+00:00:36,307 --> 00:00:38,637
+Quantos presentes embaixo da árvore?
+
+9
+00:00:39,327 --> 00:00:40,527
+Conta comigo!
+
+10
+00:00:40,877 --> 00:00:41,947
+Um...
+
+11
+00:00:42,027 --> 00:00:43,227
+dois...
+
+12
+00:00:43,497 --> 00:00:44,697
+três...
+
+13
+00:00:44,897 --> 00:00:46,097
+quatro...
+
+14
+00:00:46,307 --> 00:00:47,507
+cinco!
+
+15
+00:00:48,487 --> 00:00:50,667
+Cinco presentes! Oba!
+
+16
+00:00:53,983 --> 00:00:56,313
+Com o que a gente embrulha o presente?
+
+17
+00:00:56,963 --> 00:00:58,453
+O papel colorido...
+
+18
+00:00:59,203 --> 00:01:00,403
+a meia...
+
+19
+00:01:00,893 --> 00:01:02,093
+ou o gorro?
+
+20
+00:01:14,203 --> 00:01:17,183
+O papel colorido! Fica uma surpresa!
+
+21
+00:01:19,223 --> 00:01:22,353
+Quanta caixa! Vamos ver as maiores?
+
+22
+00:01:24,067 --> 00:01:25,877
+Qual presente é o maior?
+
+23
+00:01:26,527 --> 00:01:27,737
+O da esquerda...
+
+24
+00:01:28,487 --> 00:01:29,687
+ou o da direita?
+
+25
+00:01:41,767 --> 00:01:44,847
+O da esquerda! Que caixona!
+
+26
+00:01:47,750 --> 00:01:49,910
+O que a gente não dá de presente?
+
+27
+00:01:50,560 --> 00:01:51,760
+A bola...
+
+28
+00:01:52,330 --> 00:01:53,530
+a pedra...
+
+29
+00:01:54,110 --> 00:01:55,310
+ou o pião?
+
+30
+00:02:07,330 --> 00:02:09,330
+A pedra! Ha ha!
+
+31
+00:02:09,440 --> 00:02:11,490
+Ninguém pede pedra de Natal!
+
+32
+00:02:13,557 --> 00:02:16,827
+Já abrimos metade! Tem mais surpresa!
+
+33
+00:02:18,850 --> 00:02:20,050
+Olha a fila!
+
+34
+00:02:20,220 --> 00:02:21,610
+O que vem depois?
+
+35
+00:02:22,260 --> 00:02:23,460
+O laço...
+
+36
+00:02:23,960 --> 00:02:25,160
+a estrela...
+
+37
+00:02:25,740 --> 00:02:26,950
+ou o presente?
+
+38
+00:02:39,140 --> 00:02:42,750
+O laço! Presente, laço, presente, laço!
+
+39
+00:02:45,140 --> 00:02:47,210
+Olhe bem os três brinquedos!
+
+40
+00:02:53,283 --> 00:02:54,813
+Um deles foi embora!
+
+41
+00:02:55,063 --> 00:02:56,263
+Qual foi?
+
+42
+00:02:56,603 --> 00:02:57,803
+O pião...
+
+43
+00:02:58,233 --> 00:02:59,433
+o tambor...
+
+44
+00:02:59,973 --> 00:03:01,173
+ou o barquinho?
+
+45
+00:03:13,283 --> 00:03:16,033
+O pião! Saiu rodando por aí!
+
+46
+00:03:18,450 --> 00:03:21,480
+Olha os brinquedos
+chegando, um de cada vez!
+
+47
+00:03:28,350 --> 00:03:29,770
+Quem chegou primeiro?
+
+48
+00:03:30,420 --> 00:03:31,620
+A boneca...
+
+49
+00:03:32,180 --> 00:03:33,380
+o trenzinho...
+
+50
+00:03:34,010 --> 00:03:35,210
+ou a bola?
+
+51
+00:03:47,200 --> 00:03:49,970
+O trenzinho! Chegou apitando!
+
+52
+00:03:52,883 --> 00:03:53,703
+Xi! O carrinho não anda!
+
+53
+00:03:53,783 --> 00:03:55,243
+O que falta nele?
+
+54
+00:03:55,893 --> 00:03:57,213
+O chapéu...
+
+55
+00:03:57,963 --> 00:03:59,163
+a roda...
+
+56
+00:03:59,783 --> 00:04:02,023
+ou a estrela?
+
+57
+00:04:14,223 --> 00:04:16,963
+A roda! Agora ele pode correr!
+
+58
+00:04:19,883 --> 00:04:22,923
+Quem entrega os presentes
+na noite de Natal?
+
+59
+00:04:23,573 --> 00:04:24,773
+O Papai Noel...
+
+60
+00:04:25,453 --> 00:04:26,653
+o padeiro...
+
+61
+00:04:27,243 --> 00:04:28,443
+ou o pescador?
+
+62
+00:04:40,593 --> 00:04:42,923
+O Papai Noel! Ho, ho, ho!
+
+63
+00:04:44,957 --> 00:04:47,427
+Falta um presente... e ele é meu!
+
+64
+00:04:49,490 --> 00:04:51,830
+Olhe bem onde está o presente da Tuti.
+
+65
+00:04:56,830 --> 00:04:58,650
+As cartas embaralharam!
+
+66
+00:04:58,900 --> 00:05:00,110
+Onde ele ficou?
+
+67
+00:05:00,660 --> 00:05:01,860
+No um...
+
+68
+00:05:02,140 --> 00:05:03,340
+no dois...
+
+69
+00:05:03,800 --> 00:05:05,000
+ou no três?
+
+70
+00:05:17,090 --> 00:05:19,930
+No número três! Meu presente!
+
+71
+00:05:22,740 --> 00:05:25,880
+Uhuu! Abrimos todos os presentes!
+
+72
+00:05:26,240 --> 00:05:28,740
+O melhor presente é
+brincar junto com você.
+
+73
+00:05:29,400 --> 00:05:32,030
+Feliz Natal! Um beijo da Tuti!

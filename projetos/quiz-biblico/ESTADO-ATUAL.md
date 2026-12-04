@@ -1,6 +1,6 @@
 # Estado atual do projeto
 
-Atualizado em 03/12/2026, depois do Vídeo 26. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
+Atualizado em 03/12/2026, depois do Vídeo 27. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
 
 O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é o que o dono informou ou planejou; o que foi de fato enviado e programado só ele confirma.
 
@@ -22,8 +22,9 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 24 | A Ovelhinha Perdida | Quiz Bíblico Infantil | `v24/video_v2.js` | `v24_a_ovelhinha_perdida_v2` | **a definir** (de preferência depois do 25) |
 | 25 | As Luzes de Natal | Quiz de Natal | `v25/video.js` | `v25_as_luzes_de_natal` | 11/12 |
 | 26 | O Bebê Moisés no Cestinho | Quiz Bíblico Infantil | `v26/video.js` | `v26_o_bebe_moises_no_cestinho` | 16/12 (sugerida; a confirmar) |
+| 27 | Os Presentes de Natal | Quiz de Natal | `v27/video.js` | `v27_os_presentes_de_natal` | 18/12 (sugerida; a confirmar) |
 
-O próximo vídeo novo é o **27**.
+O próximo vídeo novo é o **28**.
 
 ### Histórico para a regra de variação
 
@@ -36,6 +37,7 @@ O próximo vídeo novo é o **27**.
 | 24 (v2) | achar | sombra | "CADÊ ELA?", rosa, Tuti pensando |
 | 25 | cor (T15, tipo novo) | quem sumiu | "QUAL COR?", roxo, Tuti apontando |
 | 26 | pergunta de duas opções | achar | "QUEM ESTÁ AÍ?", laranja, Tuti de espanto |
+| 27 | embrulho (sombra, duas opções) | cartas | "O QUE TEM?", verde, Tuti pensando |
 
 A ordem completa de cada um está no `banco-de-perguntas-usadas.md`.
 
@@ -55,6 +57,7 @@ Formato "3 em 1" (o que vale):
 | 24 | `v24_short1`, `v24_short2`, `v24_short3` |
 | 25 | `v25_short1` (conte rápido), `v25_short2` (diferente), `v25_short3` (o que não combina) |
 | 26 | `v26_short1` (verdade ou brincadeira, formato novo, duas opções), `v26_short2` (conte rápido), `v26_short3` (sombra) |
+| 27 | `v27_short1` (o que tem no presente, embrulho), `v27_short2` (qual é o maior), `v27_short3` (conte rápido) |
 
 Os outros (`vN_short1` a `3` dos vídeos 2 a 20) são do formato antigo, corte de uma pergunta do vídeo longo. A agenda antiga deles está em `vNN-tema/shorts/como-publicar-shorts.md` e **está com datas velhas**.
 
@@ -75,12 +78,13 @@ Todas dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucv
 | 24 | `1Crk8DH1LmzeNwdj-LLdedi2-nWnE7nSL` | `1niyrZkLwnOMaoYpdVz1O5vjkemE_JBoG` |
 | 25 | `1T92jh4pbeuXmNl8wp-3ixdIi9-0P1xDZ` | `1Dk6xdY4c2CXu-9KqO_l3LL1BVsdfCg6n` |
 | 26 | `1t-4Hv0BnGGaqPGRYg_eHgsEVW28P8Je4` | `1hJ8AgjFTORRnX9sVvdm2iKTCwf8bnZE-` |
+| 27 | `19LYdeI4kZQx8cfB49hGsDb5h7DMB2E2o` | `1WZs2r0ZaCcwOWXBxKW1C7QcvFu3aiRt1` |
 
 Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no computador dele. Para renderizar um de novo, rodar o arquivo de montagem; a narração guardada garante o mesmo áudio.
 
 ## Pendências
 
-1. **Do dono, no Studio:** subir e programar o Polo Norte v3, o Daniel v2, a Véspera v2 e a Ovelhinha v2; trocar os agendados antigos (mostrar título, data e ID antes de excluir); subir os Shorts `v20_short5` e `v20_short6`; subir e programar as Luzes de Natal (11/12, 16h) e os três Shorts dela; confirmar a data do Bebê Moisés (sugerida 16/12, 16h), subir e programar com os três Shorts.
+1. **Do dono, no Studio:** subir e programar o Polo Norte v3, o Daniel v2, a Véspera v2 e a Ovelhinha v2; trocar os agendados antigos (mostrar título, data e ID antes de excluir); subir os Shorts `v20_short5` e `v20_short6`; subir e programar as Luzes de Natal (11/12, 16h) e os três Shorts dela; confirmar a data do Bebê Moisés (sugerida 16/12, 16h), subir e programar com os três Shorts; o mesmo para os Presentes de Natal (sugerida 18/12, 16h).
 2. **Data do Vídeo 24:** a definir. O `como-publicar_v2.md` dele está com a data em aberto.
 3. **Datas velhas nos guias:** os `como-publicar.md` originais dos vídeos 18 e 20 a 23 e as agendas de Shorts ainda trazem as datas de antes de 30/11. Os guias `_v2` e `_v3` estão certos.
 4. **Véspera v2:** na cena de achar o biscoito a lareira aparece acesa, e o final é acender a lareira. Oferecido ao dono apagar o fogo naquela cena; sem resposta.
