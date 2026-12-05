@@ -1,0 +1,69 @@
+{
+  "duracao": 1224.6,
+  "duracaoReal": 1224.621,
+  "trechos": [
+    {
+      "trecho": "abertura",
+      "titulo": null,
+      "inicio": 0,
+      "duracao": 7.4,
+      "ganho": 0
+    },
+    {
+      "trecho": "quiz1",
+      "titulo": "A Arca de Noé",
+      "inicio": 7.4,
+      "duracao": 225.8,
+      "ganho": 0.3
+    },
+    {
+      "trecho": "vinheta2",
+      "titulo": null,
+      "inicio": 233.2,
+      "duracao": 4.6,
+      "ganho": 1
+    },
+    {
+      "trecho": "quiz2",
+      "titulo": "Jonas e o Grande Peixe",
+      "inicio": 237.8,
+      "duracao": 307.633,
+      "ganho": 0.2
+    },
+    {
+      "trecho": "vinheta3",
+      "titulo": null,
+      "inicio": 545.433,
+      "duracao": 4.6,
+      "ganho": -0.6
+    },
+    {
+      "trecho": "quiz3",
+      "titulo": "Daniel e os Leões",
+      "inicio": 550.033,
+      "duracao": 321.6,
+      "ganho": 0
+    },
+    {
+      "trecho": "vinheta4",
+      "titulo": null,
+      "inicio": 871.633,
+      "duracao": 4.6,
+      "ganho": -0.1
+    },
+    {
+      "trecho": "quiz4",
+      "titulo": "A Criação do Mundo",
+      "inicio": 876.233,
+      "duracao": 340.367,
+      "ganho": -0.1
+    },
+    {
+      "trecho": "encerramento",
+      "titulo": null,
+      "inicio": 1216.6,
+      "duracao": 8,
+      "ganho": 0.7
+    }
+  ]
+}

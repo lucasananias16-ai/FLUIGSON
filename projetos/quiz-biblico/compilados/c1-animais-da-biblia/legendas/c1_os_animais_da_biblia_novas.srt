@@ -1,0 +1,28 @@
+1
+00:00:00,540 --> 00:00:02,080
+Hoje tem bicho da Bíblia!
+
+2
+00:00:02,510 --> 00:00:04,570
+Leão, baleia, girafa...
+
+3
+00:00:04,650 --> 00:00:06,810
+vamos jogar quatro quizzes?
+
+4
+00:00:07,950 --> 00:00:09,490
+Agora vamos pro mar!
+
+5
+00:00:12,540 --> 00:00:14,180
+Cuidado com os leões!
+
+6
+00:00:17,140 --> 00:00:20,060
+Último quiz: como Deus criou tudo!
+
+7
+00:00:21,740 --> 00:00:25,200
+Você acertou tudo?
+Escolha o próximo quiz!

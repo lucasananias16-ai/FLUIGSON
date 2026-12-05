@@ -1,0 +1,34 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "c1_abertura": {
+      "texto": "Hoje tem bicho da Bíblia! Leão, baleia, girafa... vamos jogar quatro quizzes?",
+      "dur": 6.14,
+      "estilo": "animada"
+    },
+    "c1_vinheta2": {
+      "texto": "Agora vamos pro mar!",
+      "dur": 1.42,
+      "estilo": "animada"
+    },
+    "c1_vinheta3": {
+      "texto": "Cuidado com os leões!",
+      "dur": 1.49,
+      "estilo": "animada"
+    },
+    "c1_vinheta4": {
+      "texto": "Último quiz: como Deus criou tudo!",
+      "dur": 2.75,
+      "estilo": "animada"
+    },
+    "c1_encerramento": {
+      "texto": "Você acertou tudo? Escolha o próximo quiz!",
+      "dur": 3.32,
+      "estilo": "animada"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "duracao": 29.2,
+  "cenas": [
+    {
+      "cena": "abertura",
+      "inicio": 0,
+      "duracao": 7.4
+    },
+    {
+      "cena": "vinheta2",
+      "inicio": 7.4,
+      "duracao": 4.6
+    },
+    {
+      "cena": "vinheta3",
+      "inicio": 12,
+      "duracao": 4.6
+    },
+    {
+      "cena": "vinheta4",
+      "inicio": 16.6,
+      "duracao": 4.6
+    },
+    {
+      "cena": "encerramento",
+      "inicio": 21.2,
+      "duracao": 8
+    }
+  ]
+}
