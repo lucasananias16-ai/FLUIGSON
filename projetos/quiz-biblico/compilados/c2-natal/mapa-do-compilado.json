@@ -1,0 +1,69 @@
+{
+  "duracao": 966.6,
+  "duracaoReal": 966.621,
+  "trechos": [
+    {
+      "trecho": "abertura",
+      "titulo": null,
+      "inicio": 0,
+      "duracao": 8.533,
+      "ganho": 0.1
+    },
+    {
+      "trecho": "quiz1",
+      "titulo": "O Papai Noel",
+      "inicio": 8.533,
+      "duracao": 205.6,
+      "ganho": 0.3
+    },
+    {
+      "trecho": "vinheta2",
+      "titulo": null,
+      "inicio": 214.133,
+      "duracao": 4.6,
+      "ganho": 0.1
+    },
+    {
+      "trecho": "quiz2",
+      "titulo": "As Renas e o Trenó",
+      "inicio": 218.733,
+      "duracao": 204.733,
+      "ganho": 0.3
+    },
+    {
+      "trecho": "vinheta3",
+      "titulo": null,
+      "inicio": 423.467,
+      "duracao": 4.6,
+      "ganho": -0.4
+    },
+    {
+      "trecho": "quiz3",
+      "titulo": "A Árvore de Natal",
+      "inicio": 428.067,
+      "duracao": 205.7,
+      "ganho": 0.3
+    },
+    {
+      "trecho": "vinheta4",
+      "titulo": null,
+      "inicio": 633.767,
+      "duracao": 4.6,
+      "ganho": -0.4
+    },
+    {
+      "trecho": "quiz4",
+      "titulo": "O Boneco de Neve",
+      "inicio": 638.367,
+      "duracao": 320.233,
+      "ganho": 0.2
+    },
+    {
+      "trecho": "encerramento",
+      "titulo": null,
+      "inicio": 958.6,
+      "duracao": 8,
+      "ganho": 0.2
+    }
+  ]
+}

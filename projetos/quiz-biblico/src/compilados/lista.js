@@ -22,6 +22,18 @@ const QUIZ = {
   criacao: { nome: 'A Criação do Mundo', mp4: 'v16_a_criacao_do_mundo_v2', pasta: 'v16-biblico-criacao', srt: 'v16_a_criacao_do_mundo_v2', mapa: 'mapa-do-video_v2.json', inicio: 'd1', cor: '#7B5CE0', cor2: '#8E73EA', icone: { arte: ceuNatal.solCard, fundo: '#CFE6FF' }, titulo: 'A Criação do Mundo' },
 };
 
+const objetos = require('../art/objetos');
+const animais = require('../art/animais');
+const sala = require('../art/sala');
+const { shadow } = require('../kit');
+const natal = (nome, mp4, pasta, cor, cor2, icone) => ({ nome, titulo: nome, mp4, pasta, srt: mp4, mapa: 'mapa-do-video.json', inicio: 'd1', cor, cor2, icone });
+Object.assign(QUIZ, {
+  noel: natal('O Papai Noel', 'v4_quiz_do_papai_noel', 'v4-papai-noel', '#E5484D', '#F06A6E', { arte: objetos.gorroNoel, fundo: '#CFE6FF' }),
+  renas: natal('As Renas e o Trenó', 'v10_renas_e_o_treno', 'v10-natal-renas', '#34498F', '#4A61AE', { arte: () => animais.rena(), fundo: '#FFF1B8' }),
+  arvore: natal('A Árvore de Natal', 'v9_arvore_de_natal', 'v9-natal-arvore', '#34A853', '#4CBB69', { arte: () => shadow(500, 900, 300) + sala.arvore(500, 880, 700, { bolas: 5, estrela: true }), fundo: '#FFD9E4' }),
+  boneco: natal('O Boneco de Neve', 'v12_boneco_de_neve', 'v12-natal-boneco-neve', '#1FB5B0', '#3CC7C2', { arte: () => animais.bonecoNeve(), fundo: '#E4DAFB' }),
+});
+
 const COMPILADOS = {
   c1: {
     nome: 'c1_os_animais_da_biblia',
@@ -43,6 +55,28 @@ const COMPILADOS = {
       abertura: 'Hoje tem bicho da Bíblia! Leão, baleia, girafa... vamos jogar quatro quizzes?',
       vinhetas: ['Agora vamos pro mar!', 'Cuidado com os leões!', 'Último quiz: como Deus criou tudo!'],
       encerramento: 'Você acertou tudo? Escolha o próximo quiz!',
+    },
+  },
+  c2: {
+    nome: 'c2_quiz_de_natal',
+    pasta: 'compilados/c2-natal',
+    drive: '30. Compilado - Natal',
+    quizzes: [QUIZ.noel, QUIZ.renas, QUIZ.arvore, QUIZ.boneco],
+    cor: '#E5484D',
+    cor2: '#F06A6E',
+    gorro: true,
+    thumb: { cor: '#E5484D', cor2: '#F06A6E' }, // vermelho
+    pacote: {
+      titulo: 'Quiz de Natal para Crianças 🎄 4 Quizzes em 1 | Você acerta todas?',
+      reservas: ['Quiz de Natal Infantil 🎅 Papai Noel, Renas, Árvore e Boneco de Neve', 'Especial de Natal para Crianças ⛄ 16 Minutos de Quiz com a Tuti'],
+      descricao: 'Papai Noel, renas, árvore e boneco de neve: são 4 quizzes de Natal num vídeo só! A ovelhinha Tuti, de gorro, leva a criança da casa do Papai Noel até a brincadeira na neve, com mais de 30 desafios para jogar em família.',
+      hashtags: '#QuizDeNatal #NatalParaCrianças #PapaiNoel',
+      tags: ['quiz de natal', 'quiz de natal para crianças', 'natal infantil', 'papai noel', 'renas', 'árvore de natal', 'boneco de neve', 'quiz para crianças', 'ovelhinha Tuti', 'quizzito'],
+    },
+    falas: {
+      abertura: 'Papai Noel, renas, árvore e boneco de neve: quatro quizzes de Natal! Preparado?',
+      vinhetas: ['Agora as renas vão voar!', 'Vamos montar a árvore!', 'Brrr... último quiz, na neve!'],
+      encerramento: 'Você acertou tudo? Escolha o próximo quiz de Natal!',
     },
   },
 };

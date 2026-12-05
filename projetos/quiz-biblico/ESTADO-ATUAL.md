@@ -86,6 +86,16 @@ Todas dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucv
 
 Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no computador dele. Para renderizar um de novo, rodar o arquivo de montagem; a narração guardada garante o mesmo áudio.
 
+## Compilados (instruções em `regras/compilados-quizzito.md`)
+
+| Compilado | Arquivo final | Pasta no Drive (id) | Publica | Situação |
+|---|---|---|---|---|
+| 1 Os Animais da Bíblia | `c1_os_animais_da_biblia` (20:24) | `29. Compilado - Animais da Bíblia` (`1yCti3G9aNqQaYVIBbON5w8JvdUVu18LO`) | dom 06/12, 9h | pronto |
+| 2 Quiz de Natal | `c2_quiz_de_natal` (16:06) | `30. Compilado - Natal` | ter 08/12, 16h | pronto |
+| 3 Histórias da Bíblia | a fazer | `31. Compilado - Histórias da Bíblia` | dom 13/12, 9h | depende de a Ovelhinha (09/12) e o Bebê Moisés estarem públicos; senão, entra o Jonas |
+
+As pastas 29, 30 e 31 do Drive são dos compilados. O Vídeo 29 do projeto (Natal Maluco, só com a narrativa escrita) vai para a pasta `32` quando for produzido. Pelo arquivo do dono, a Ovelhinha Perdida publica em 09/12.
+
 ## Pendências
 
 1. **Do dono, no Studio:** subir e programar o Polo Norte v3, o Daniel v2, a Véspera v2 e a Ovelhinha v2; trocar os agendados antigos (mostrar título, data e ID antes de excluir); subir os Shorts `v20_short5` e `v20_short6`; subir e programar as Luzes de Natal (11/12, 16h) e os três Shorts dela; confirmar a data do Bebê Moisés (sugerida 16/12, 16h), subir e programar com os três Shorts; o mesmo para os Presentes de Natal (sugerida 18/12, 16h).
