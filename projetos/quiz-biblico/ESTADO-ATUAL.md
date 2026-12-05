@@ -91,8 +91,8 @@ Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no 
 | Compilado | Arquivo final | Pasta no Drive (id) | Publica | Situação |
 |---|---|---|---|---|
 | 1 Os Animais da Bíblia | `c1_os_animais_da_biblia` (20:24) | `29. Compilado - Animais da Bíblia` (`1yCti3G9aNqQaYVIBbON5w8JvdUVu18LO`) | dom 06/12, 9h | pronto |
-| 2 Quiz de Natal | `c2_quiz_de_natal` (16:06) | `30. Compilado - Natal` | ter 08/12, 16h | pronto |
-| 3 Histórias da Bíblia | a fazer | `31. Compilado - Histórias da Bíblia` | dom 13/12, 9h | depende de a Ovelhinha (09/12) e o Bebê Moisés estarem públicos; senão, entra o Jonas |
+| 2 Quiz de Natal | `c2_quiz_de_natal` (16:06) | `30. Compilado - Natal` (`1cEz-1BUqht33KEaH_EGsLYGm-HeDSsA4`) | ter 08/12, 16h | pronto |
+| 3 Histórias da Bíblia | `c3_historias_da_biblia` (18:45, com o Bebê Moisés) e `c3_historias_da_biblia_reserva` (18:44, com o Jonas) | `31. Compilado - Histórias da Bíblia` | dom 13/12, 9h | prontas as duas versões; o dono usa a principal se o Bebê Moisés estiver público até 13/12, senão a reserva |
 
 As pastas 29, 30 e 31 do Drive são dos compilados. O Vídeo 29 do projeto (Natal Maluco, só com a narrativa escrita) vai para a pasta `32` quando for produzido. Pelo arquivo do dono, a Ovelhinha Perdida publica em 09/12.
 

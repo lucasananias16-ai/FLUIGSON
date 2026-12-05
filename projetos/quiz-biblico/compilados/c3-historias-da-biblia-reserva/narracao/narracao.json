@@ -1,0 +1,34 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "c3r_vinheta3": {
+      "texto": "Olha o peixão no mar!",
+      "dur": 1.38,
+      "estilo": "animada"
+    },
+    "c3r_abertura": {
+      "texto": "Um menino corajoso, uma ovelhinha perdida e um bebê muito especial... quatro histórias da Bíblia!",
+      "dur": 6.43,
+      "estilo": "animada"
+    },
+    "c3r_vinheta2": {
+      "texto": "Agora vamos achar a ovelhinha!",
+      "dur": 1.92,
+      "estilo": "animada"
+    },
+    "c3r_vinheta4": {
+      "texto": "Último quiz: o nascimento de Jesus!",
+      "dur": 2.79,
+      "estilo": "animada"
+    },
+    "c3r_encerramento": {
+      "texto": "Você acertou tudo? Escolha a próxima história!",
+      "dur": 3.35,
+      "estilo": "animada"
+    }
+  }
+}

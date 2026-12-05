@@ -34,6 +34,28 @@ Object.assign(QUIZ, {
   boneco: natal('O Boneco de Neve', 'v12_boneco_de_neve', 'v12-natal-boneco-neve', '#1FB5B0', '#3CC7C2', { arte: () => animais.bonecoNeve(), fundo: '#E4DAFB' }),
 });
 
+const op = require('../art/ovelhaPerdida');
+const rio = require('../art/rio');
+Object.assign(QUIZ, {
+  davi: { nome: 'Davi e Golias', titulo: 'Davi e Golias', mp4: 'v2_desafios_de_davi_e_golias', pasta: 'v2-davi-e-golias', srt: 'v2_desafios_de_davi_e_golias', mapa: 'mapa-do-video.json', inicio: 'd1', cor: '#FF8A3D', cor2: '#FFA05E', icone: { arte: objetos.funda, fundo: '#FFF1B8' } },
+  ovelha: { nome: 'A Ovelhinha Perdida', titulo: 'A Ovelhinha Perdida', mp4: 'v24_a_ovelhinha_perdida_v2', pasta: 'v24-biblico-ovelha-perdida', srt: 'v24_a_ovelhinha_perdida_v2', mapa: 'mapa-do-video_v2.json', inicio: 'd1', cor: '#34A853', cor2: '#4CBB69', icone: { arte: op.ovelha, fundo: '#CFF1E0' } },
+  moises: { nome: 'O Bebê Moisés no Cestinho', titulo: 'O Bebê Moisés no Cestinho', mp4: 'v26_o_bebe_moises_no_cestinho', pasta: 'v26-biblico-moises', srt: 'v26_o_bebe_moises_no_cestinho', mapa: 'mapa-do-video.json', inicio: 'd1', cor: '#1FB5B0', cor2: '#3CC7C2', icone: { arte: rio.cestoComBebe, fundo: '#CFE6FF' } },
+  jesus: { nome: 'O Nascimento de Jesus', titulo: 'O Nascimento de Jesus', mp4: 'v3_desafios_do_natal_de_jesus', pasta: 'v3-nascimento-de-jesus', srt: 'v3_desafios_do_natal_de_jesus', mapa: 'mapa-do-video.json', inicio: 'd1', cor: '#34498F', cor2: '#4A61AE', icone: { arte: objetos.estrela, fundo: '#E4DAFB' } },
+});
+const C3 = {
+  cor: '#4DA3FF',
+  cor2: '#74B9FF',
+  gorro: false,
+  thumb: { cor: '#8ED4FF', cor2: '#A9E0FF' }, // azul-céu
+};
+const pacoteC3 = (terceiro, tag) => ({
+  titulo: 'Quiz Bíblico para Crianças ⭐ Histórias da Bíblia | 4 quizzes em 1',
+  reservas: [`Quiz Bíblico Infantil 👑 Davi, Ovelhinha, ${terceiro} e Jesus | Você acerta?`, 'Histórias Bíblicas para Crianças ⭐ 4 Quizzes com a Tuti'],
+  descricao: `Um menino corajoso, uma ovelhinha perdida e um bebê muito especial: a ovelhinha Tuti juntou 4 histórias da Bíblia num vídeo só. Tem Davi e Golias, a ovelhinha perdida, ${terceiro === 'Moisés' ? 'o bebê Moisés no cestinho' : 'Jonas e o grande peixe'} e o nascimento de Jesus, com mais de 40 desafios para brincar em casa, na escola dominical ou no culto infantil.`,
+  hashtags: '#QuizBíblico #HistóriasDaBíblia #BíbliaParaCrianças',
+  tags: ['quiz bíblico infantil', 'histórias da bíblia', 'davi e golias', 'ovelha perdida', tag, 'nascimento de jesus', 'histórias bíblicas para crianças', 'quiz para crianças', 'ovelhinha Tuti', 'quizzito'],
+});
+
 const COMPILADOS = {
   c1: {
     nome: 'c1_os_animais_da_biblia',
@@ -79,6 +101,32 @@ const COMPILADOS = {
       encerramento: 'Você acertou tudo? Escolha o próximo quiz de Natal!',
     },
   },
+  // Histórias da Bíblia, como o dono pediu: com o Bebê Moisés (só vale se ele estiver público até 13/12)
+  c3: Object.assign({}, C3, {
+    nome: 'c3_historias_da_biblia',
+    pasta: 'compilados/c3-historias-da-biblia',
+    drive: '31. Compilado - Histórias da Bíblia',
+    quizzes: [QUIZ.davi, QUIZ.ovelha, QUIZ.moises, QUIZ.jesus],
+    pacote: pacoteC3('Moisés', 'bebê moisés'),
+    falas: {
+      abertura: 'Um menino corajoso, uma ovelhinha perdida e um bebê muito especial... quatro histórias da Bíblia!',
+      vinhetas: ['Agora vamos achar a ovelhinha!', 'Olha o cestinho no rio!', 'Último quiz: o nascimento de Jesus!'],
+      encerramento: 'Você acertou tudo? Escolha a próxima história!',
+    },
+  }),
+  // A mesma coisa com a reserva (Jonas) no lugar do Moisés. As falas iguais reaproveitam os áudios do c3.
+  c3r: Object.assign({}, C3, {
+    nome: 'c3_historias_da_biblia_reserva',
+    pasta: 'compilados/c3-historias-da-biblia-reserva',
+    drive: '31. Compilado - Histórias da Bíblia',
+    quizzes: [QUIZ.davi, QUIZ.ovelha, QUIZ.jonas, QUIZ.jesus],
+    pacote: pacoteC3('Jonas', 'jonas e a baleia'),
+    falas: {
+      abertura: 'Um menino corajoso, uma ovelhinha perdida e um bebê muito especial... quatro histórias da Bíblia!',
+      vinhetas: ['Agora vamos achar a ovelhinha!', 'Olha o peixão no mar!', 'Último quiz: o nascimento de Jesus!'],
+      encerramento: 'Você acertou tudo? Escolha a próxima história!',
+    },
+  }),
 };
 
 module.exports = { COMPILADOS, QUIZ };
