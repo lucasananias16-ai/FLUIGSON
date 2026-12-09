@@ -289,6 +289,18 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 33 Cinco Pães e Dois Peixinhos | 6 | T10 cartas | As cartas trocaram de casa! Onde ele ficou? No um... no dois... ou no três? | Pão, Cesto, **Peixinho** | No número um! Peixinho esperto! |
 | 33 Cinco Pães e Dois Peixinhos | 7 | T03 3 opções | Quem dividiu o lanche com todo mundo? O rei... o menino... ou o pescador? | Rei, **Menino**, Pescador | O menino! Ele deu tudo o que tinha! |
 | 33 Cinco Pães e Dois Peixinhos | 8 | T09 intruso | O que não tinha no lanche do menino? O pão... a pizza... ou o peixe? | Pão, **Pizza**, Peixe | A pizza! Ha ha! Mas sobrou pão em doze cestos! |
+| 34 Jesus Acalma a Tempestade | 1 | T06 maior/menor | Olha a onda! Qual é a maior? A da esquerda... ou a da direita? | (cena) | A da direita! Que ondona! |
+| 34 Jesus Acalma a Tempestade | 2 | T02 contar | Quantos raios no céu? Conta comigo! | (cena) | Três raios! Cabrum! |
+| 34 Jesus Acalma a Tempestade | 3 | T03 3 opções | Quem está dormindo no barco? O urso... Jesus... ou o gato? | Urso, **Jesus**, Gato | Jesus! Dormindo bem tranquilo! |
+| 34 Jesus Acalma a Tempestade | 4 | T04 sombra | De quem é essa sombra na água? Da baleia... do polvo... ou da gaivota? | Baleia, **Polvo**, Gaivota | Do polvo! Olha quanto bracinho! |
+| 34 Jesus Acalma a Tempestade | 5 | T09 intruso | O que não vai no barco? A vela... o remo... ou a bicicleta? | Vela, Remo, **Bicicleta** | A bicicleta! Ha ha! Ela não sabe nadar! |
+| 34 Jesus Acalma a Tempestade | 6 | T19 faça igual à Tuti | Balança igual ao barco! | (cena) | Ufa! Que balanço! Ninguém caiu! |
+| 34 Jesus Acalma a Tempestade | 7 | T12 quem sumiu | O vento levou um! Qual foi? O chapéu... a rede... ou o balde? | **Chapéu**, Rede, Balde | O chapéu! Saiu voando! |
+| 34 Jesus Acalma a Tempestade | 8 | T08 sequência | Que fila engraçada! O que vem agora? A nuvem... o raio... ou a gota? | **Nuvem**, Raio, Gota | A nuvem! Raio, nuvem, raio, nuvem! |
+| 34 Jesus Acalma a Tempestade | 9 | T01 achar | O remo caiu na água! Cadê ele? | (cena) | Achou! Pertinho da pedra! |
+| 34 Jesus Acalma a Tempestade | 10 | T11 quem chegou primeiro | Quem chegou primeiro? O sol... a gaivota... ou o peixinho? | Sol, **Gaivota**, Peixinho | A gaivota! Chegou voando baixinho! |
+| 34 Jesus Acalma a Tempestade | 11 | T03 3 opções | Como o mar ficou quando Jesus falou? Bravo... calminho... ou congelado? | Bravo, **Calminho**, Congelado | Calminho! Igual a um espelho! |
+| 34 Jesus Acalma a Tempestade | 12 | T05 o que falta | A chuva passou! O que falta no céu? O guarda-chuva... a pipa... ou o arco-íris? | Guarda-chuva, Pipa, **Arco-íris** | O arco-íris! Que céu mais lindo! |
 
 ## Falas de ligação
 
@@ -320,6 +332,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 28 Bandinha de Natal | *encerramento:* Uhuu! Você tem um ouvido de ouro! Agora a bandinha toca todinha. Feliz Natal com muita música! · *gancho:* Hoje tem bandinha de Natal. Vem tocar! · *mais:* Que bandinha animada! Tem mais som chegando! · *metade:* Metade da música já tocou! Não para! · *ultimo:* Abre bem o ouvido: é o último som! |
 | 32 Zaqueu na Árvore | *encerramento:* Uhuu! Jesus viu o Zaqueu lá no alto. E vê você também! Agora vem procurar a ovelhinha perdida! · *gancho:* Ele quer ver Jesus. Vem! · *agora:* Tem gente demais na frente! E agora? · *metade:* Jesus parou bem embaixo da árvore! · *ultimo:* Só falta um! Esse é pra rir! |
 | 33 Cinco Pães e Dois Peixinhos | *encerramento:* Uhuu! O menino dividiu, e Jesus fez dar pra todo mundo! Dividir é uma delícia! Agora vem achar o Zaqueu lá na árvore! · *gancho:* O menino vai dividir. Vem ver! · *ultimo:* Agora o último! Todo mundo comeu? |
+| 34 Jesus Acalma a Tempestade | *encerramento:* Uhuu! O vento parou e o mar dormiu! Com Jesus no barco, não precisa ter medo. Agora vem dividir o lanche com o menino dos cinco pães! · *gancho:* O barco balança! Segura firme! · *vento:* O vento está soprando forte! Fuuu! · *metade:* Os amigos chamaram: Jesus, acorda! · *calma:* Jesus falou: calma! E o mar ficou quietinho. · *ultimo:* Falta só um! Olha lá no céu! |
 
 ## Fora do formato
 

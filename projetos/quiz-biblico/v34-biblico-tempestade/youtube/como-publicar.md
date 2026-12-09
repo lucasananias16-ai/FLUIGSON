@@ -12,7 +12,7 @@ Canal: **Quizzito** (@QuizzitoKids). Leva uns 10 minutos.
 
 | Arquivo | Para quê |
 |---|---|
-| `v34_jesus_acalma_a_tempestade.mp4` | Vídeo final (DURACAO, 1080p) |
+| `v34_jesus_acalma_a_tempestade.mp4` | Vídeo final (5 min 21 s, 1080p) |
 | `youtube/v34_thumbnail.png` | Miniatura (1280 x 720). É **uma só**: não usar o "Testar e comparar" |
 | `youtube/v34_titulo_descricao_tags.txt` | Título, descrição com capítulos, tags e títulos de reserva |
 | `legendas/v34_jesus_acalma_a_tempestade.srt` | Legendas em português (com marcação de tempo) |
