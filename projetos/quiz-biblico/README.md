@@ -293,6 +293,10 @@ Primeiro vídeo de **8 desafios** (teste de duração da estratégia de 09/12). 
 
 Segundo vídeo do teste do cronômetro de 7 s. Dois recursos novos, só neste vídeo. **O mar se mexe em todas as cenas:** `flocos(tG, calmo, opções)` de `src/art/tempestade.js` desenha a cada quadro as duas faixas de ondas, o barquinho e a chuva, e entra nas cenas de cards pelo `comNeve`. **O cenário vira no meio:** `roteiro.calmo` lista os desafios que acontecem com o mar calmo, e as cenas escolhem entre `fundoNeve` (tempestade) e `fundoCalmo`. Abre na comparação de ondas (`criarComparar`, já na tela no quadro 0), o desafio com o corpo é balançar (`criarCorpo`: o barco e a Tuti tombam para o lado da seta) e termina no "o que falta no céu", com o arco-íris. Cinco reganchos, um deles a virada ("calma!"). A miniatura é a única escura do canal. A capinha de chuva da Tuti, prevista no roteiro, não foi feita: pediria mexer no desenho compartilhado da Tuti. Sem Shorts.
 
+### Vídeo 35 — Aprendendo com a Tuti: os Bichos da Fazenda
+
+Educativo, segundo vídeo de 8 desafios. Abre em "de quem é o rabinho?": é a cena `criarQuem` com a porta do celeiro no lugar da cestinha (a porta sobe e o porquinho aparece; o rabinho, `rabo`, abana para fora da fresta). O desafio com o corpo é bater as asas (`criarCorpo`: as asas da galinha são dois grupos à parte, `asaE` e `asaD`, que giram a cada "có", e os braços da Tuti acompanham). A comparação tem o grande à esquerda (cavalo e pintinho). Termina no "verdade ou brincadeira", com a vaca de asinhas no balão. Os barulhos dos bichos são falados pela Tuti, sem efeito de som. Arte nova em `src/art/fazenda.js`. Lição da produção: o rabinho enrolado para cima parecia um número 9; ficou certo deitado, com a voltinha no meio. Sem Shorts.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4
