@@ -10,7 +10,7 @@ Leia este arquivo inteiro antes de qualquer coisa. Ele é curto de propósito e 
 |---|---|
 | O passo a passo para fazer um vídeo, um Short ou refazer um vídeo | `COMO-FAZER-UM-NOVO-VIDEO.md` |
 | Como o código monta um vídeo (cenas, narração, montagem, Shorts) | `ESTRUTURA-DO-CODIGO.md` |
-| As regras do canal em vigor (roteiro, variação, Shorts, miniatura) | `regras/README.md` e os arquivos de `regras/` |
+| As regras do canal em vigor (roteiro, variação, Shorts, miniatura) | `regras/README.md` e os arquivos de `regras/`. A mais nova, que vale sobre as outras, é a `estrategia-de-criacao-quizzito-2026-12-09.md` |
 | O que já foi feito, datas, pastas do Drive e o que está pendente | `ESTADO-ATUAL.md` |
 | Todas as perguntas, opções, respostas e falas já usadas | `banco-de-perguntas-usadas.md` (gerado por `node src/banco.js`) |
 | Dias e horários de publicação | `ROTINA-DE-UPLOAD.md` |
@@ -53,6 +53,7 @@ Leia este arquivo inteiro antes de qualquer coisa. Ele é curto de propósito e 
 - **Short:** "3 em 1", em pé (1080 × 1920), 15 a 25 s, cronômetro de 3 s, termina em loop. **Um por dia, às 17h.** Três Shorts por vídeo longo, com o nome `vNN_short1`, `vNN_short2`, `vNN_short3`.
 - **Título:** `[Tema] para Crianças [emoji] [Gancho] | Você acerta?`, sem número de série.
 - **Miniatura:** uma só por vídeo, mostrando o desafio que abre o vídeo.
+- **Número do vídeo:** é o número da pasta do Drive (`NN. Tema`), a pedido do dono. Os compilados também ocupam números.
 - **Playlists:** Quiz Bíblico Infantil, Quiz de Natal, Aprendendo com a Tuti.
 
 ## Ambiente

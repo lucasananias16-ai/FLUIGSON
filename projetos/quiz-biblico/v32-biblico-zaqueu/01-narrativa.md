@@ -1,4 +1,4 @@
-# Vídeo 30 · Quiz Bíblico: Zaqueu na Árvore · Narrativa (Etapa 1)
+# Vídeo 32 · Quiz Bíblico: Zaqueu na Árvore · Narrativa (Etapa 1)
 
 - **Série:** Quiz Bíblico Infantil. **Publicação sugerida:** segunda, 14/12/2026, 16h (a confirmar). **12 desafios, cerca de 5 minutos.**
 - **Pasta no Drive:** `32. Bíblico - Zaqueu na Árvore`.
@@ -6,7 +6,7 @@
 - **Por que esta história:** está na lista das que os pais procuram (estratégia de 09/12) e é um "cadê?" de nascença: o herói da história está **escondido numa árvore**. O case do canal, a Criação do Mundo, abre com um passarinho escondido atrás da árvore e tem a miniatura "CADÊ?". Aqui a abertura, a miniatura e a própria história são a mesma brincadeira.
 - **O que a criança aprende:** Jesus vê cada um, até o pequenininho; quem está feliz divide.
 - **Cenário novo:** uma ruazinha de cidade antiga, com casinhas cor de areia e uma árvore grande e frondosa no meio. Tuti sem gorro.
-- **Numeração:** a pasta `v29` ficou com o roteiro do Natal Maluco, que está parado (a estratégia pede no máximo um Natal por semana e nenhum novo depois de 20/12). Por isso este é o 30.
+- **Numeração:** a pasta `v29` do projeto tem o roteiro do Natal Maluco, que está parado (a estratégia pede no máximo um Natal por semana e nenhum novo depois de 20/12). Os números 30 e 31 ficaram para os compilados, como nas pastas do Drive. Por isso este é o 32.
 
 ## O que este vídeo copia da Criação do Mundo, e o que muda
 

@@ -281,6 +281,10 @@ A sala cheia de embrulhos. Abre adivinhando o presente pelo formato (`criarEmbru
 
 Primeiro vídeo em que a criança responde pelo ouvido: o tipo T13, "que som é esse?" (`criarSom`), abre e fecha o vídeo, com o instrumento tocando atrás da cortina. Os instrumentos (sino, tambor, flauta, harpa) e a musiquinha do encerramento (`bandinha`) são sintetizados em `src/anim/sfx.js`. Dois recursos novos na mixagem (`src/anim/mix.js`): `baixaTrilha` (o som abaixa a trilha, como a voz) e `calaTrilha` (a trilha some enquanto o som toca). No encerramento cada instrumento tem o seu grupo (`i1` a `i4`) e se mexe no instante da batida. Arte nova em `src/art/banda.js`.
 
+### Vídeo 32 — Quiz Bíblico: Zaqueu na Árvore
+
+Primeiro vídeo feito pela estratégia de 09/12/2026 (`regras/estrategia-de-criacao-quizzito-2026-12-09.md`). Abre no "cadê o Zaqueu?", com ele já escondido na figueira no quadro 0 (`criarAchar`), e a miniatura é do estilo "CADÊ?", com lupa. Os desafios 3, 5 e 6 usam cronômetro de 7 s (`roteiro.contagemRapida`, passado como `contagem` para a cena). Tipo novo T19, com o corpo (`criarCorpo`): a Tuti conta "um, dois, três", o Zaqueu sobe um pedaço do tronco a cada número e não há certo nem errado. Termina no "verdade ou brincadeira", com o Zaqueu emburrado no balão e feliz na resposta. A última fala chama a Ovelhinha Perdida. Arte nova em `src/art/zaqueu.js` (rua, figueira, Zaqueu, Jesus, bichos e objetos). Sem Shorts. O número 32 é o da pasta do Drive, a pedido do dono.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

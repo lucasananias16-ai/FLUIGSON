@@ -1,0 +1,380 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v32_p1_pergunta": {
+      "texto": "Cadê o Zaqueu? Aponta pra ele!",
+      "dur": 2.477,
+      "estilo": "animada"
+    },
+    "v32_p1_resposta": {
+      "texto": "Achou! Lá em cima da árvore!",
+      "dur": 2.5,
+      "estilo": "animada"
+    },
+    "v32_p2_pergunta": {
+      "texto": "Quantos figos na árvore? Conta comigo!",
+      "dur": 3.22,
+      "estilo": "animada"
+    },
+    "v32_p2_contagem": {
+      "texto": "Um... dois... três... quatro... cinco... seis... sete!",
+      "dur": 8.12,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.39
+        },
+        {
+          "ini": 1.09,
+          "fim": 1.7
+        },
+        {
+          "ini": 2.4,
+          "fim": 2.98
+        },
+        {
+          "ini": 3.68,
+          "fim": 4.27
+        },
+        {
+          "ini": 4.97,
+          "fim": 5.66
+        },
+        {
+          "ini": 6.36,
+          "fim": 7.02
+        },
+        {
+          "ini": 7.72,
+          "fim": 8.12
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p2_resposta": {
+      "texto": "Sete figos! Que árvore cheia!",
+      "dur": 2.48,
+      "estilo": "animada"
+    },
+    "v32_p3_pergunta": {
+      "texto": "Quem vem passando pela cidade? O rei... Jesus... ou o pastor?",
+      "dur": 6.77,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.76
+        },
+        {
+          "ini": 2.66,
+          "fim": 3.26
+        },
+        {
+          "ini": 4.26,
+          "fim": 4.97
+        },
+        {
+          "ini": 5.97,
+          "fim": 6.77
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p3_resposta": {
+      "texto": "Jesus! Todo mundo quer ver!",
+      "dur": 2.39,
+      "estilo": "animada"
+    },
+    "v32_p4_pergunta": {
+      "texto": "De quem é essa sombra no muro? Do cachorro... do gato... ou da galinha?",
+      "dur": 7.29,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.85
+        },
+        {
+          "ini": 2.75,
+          "fim": 3.65
+        },
+        {
+          "ini": 4.65,
+          "fim": 5.41
+        },
+        {
+          "ini": 6.41,
+          "fim": 7.29
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p4_resposta": {
+      "texto": "Do gato! Olha o rabinho comprido!",
+      "dur": 2.825,
+      "estilo": "animada"
+    },
+    "v32_p6_pergunta": {
+      "texto": "Quem é o baixinho? O da esquerda... ou o da direita?",
+      "dur": 4.7,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.06
+        },
+        {
+          "ini": 1.96,
+          "fim": 2.89
+        },
+        {
+          "ini": 3.89,
+          "fim": 4.7
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p6_resposta": {
+      "texto": "O da esquerda! É o Zaqueu!",
+      "dur": 2.77,
+      "estilo": "animada"
+    },
+    "v32_p8_pergunta": {
+      "texto": "Olha a fila! O que vem agora? A moeda... o pão... ou o figo?",
+      "dur": 7.62,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.96
+        },
+        {
+          "ini": 1.46,
+          "fim": 2.45
+        },
+        {
+          "ini": 3.35,
+          "fim": 4.12
+        },
+        {
+          "ini": 5.12,
+          "fim": 5.78
+        },
+        {
+          "ini": 6.78,
+          "fim": 7.62
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p8_resposta": {
+      "texto": "A moeda! Pão, moeda, pão, moeda!",
+      "dur": 3.34,
+      "estilo": "animada"
+    },
+    "v32_p9_pergunta": {
+      "texto": "O que não nasce na árvore? A folha... o figo... ou o chinelo?",
+      "dur": 6.62,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.65
+        },
+        {
+          "ini": 2.55,
+          "fim": 3.33
+        },
+        {
+          "ini": 4.33,
+          "fim": 4.78
+        },
+        {
+          "ini": 5.78,
+          "fim": 6.62
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p9_resposta": {
+      "texto": "O chinelo! Ha ha! Esse nasce é no pé!",
+      "dur": 3.57,
+      "estilo": "animada"
+    },
+    "v32_p11_pergunta": {
+      "texto": "O que o Zaqueu fez com as moedas? Escondeu... dividiu com os amigos... ou jogou no rio?",
+      "dur": 8.2,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.12
+        },
+        {
+          "ini": 3.02,
+          "fim": 3.79
+        },
+        {
+          "ini": 4.79,
+          "fim": 6.27
+        },
+        {
+          "ini": 7.27,
+          "fim": 8.2
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p11_resposta": {
+      "texto": "Dividiu! Quem está feliz reparte!",
+      "dur": 3.125,
+      "estilo": "animada"
+    },
+    "v32_p12_mostrar": {
+      "texto": "Olhe bem a mesa do Zaqueu!",
+      "dur": 1.89,
+      "estilo": "animada"
+    },
+    "v32_p12_pergunta": {
+      "texto": "Piscou! O que saiu da mesa? O pão... a jarra... ou a uva?",
+      "dur": 7.23,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.59
+        },
+        {
+          "ini": 1.09,
+          "fim": 2.22
+        },
+        {
+          "ini": 3.12,
+          "fim": 3.74
+        },
+        {
+          "ini": 4.74,
+          "fim": 5.48
+        },
+        {
+          "ini": 6.48,
+          "fim": 7.23
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p12_resposta": {
+      "texto": "A uva! Alguém já comeu!",
+      "dur": 2.32,
+      "estilo": "animada"
+    },
+    "v32_p13_pergunta": {
+      "texto": "Sobe na árvore com o Zaqueu! Estica os bracinhos lá no alto!",
+      "dur": 4.41,
+      "estilo": "animada"
+    },
+    "v32_p13_contagem": {
+      "texto": "Um... dois... três!",
+      "dur": 3.88,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.41
+        },
+        {
+          "ini": 1.51,
+          "fim": 2.23
+        },
+        {
+          "ini": 3.33,
+          "fim": 3.88
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p13_resposta": {
+      "texto": "Subiu! Que alto! Dá pra ver tudo daqui!",
+      "dur": 3.42,
+      "estilo": "animada"
+    },
+    "v32_p14_mostrar": {
+      "texto": "Olha quem vem ver Jesus, um de cada vez!",
+      "dur": 3.04,
+      "estilo": "animada"
+    },
+    "v32_p14_pergunta": {
+      "texto": "Quem chegou primeiro? A menina... o cachorrinho... ou a vovó?",
+      "dur": 6.86,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.33
+        },
+        {
+          "ini": 2.23,
+          "fim": 3.06
+        },
+        {
+          "ini": 4.06,
+          "fim": 5.03
+        },
+        {
+          "ini": 6.03,
+          "fim": 6.86
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p14_resposta": {
+      "texto": "O cachorrinho! Chegou abanando o rabinho!",
+      "dur": 3.15,
+      "estilo": "animada"
+    },
+    "v32_p16_pergunta": {
+      "texto": "Jesus foi na casa do Zaqueu, e ele ficou emburrado! É verdade... ou é brincadeira?",
+      "dur": 6.85,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 3.62
+        },
+        {
+          "ini": 4.32,
+          "fim": 5.07
+        },
+        {
+          "ini": 5.87,
+          "fim": 6.85
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v32_p16_resposta": {
+      "texto": "Brincadeira! Ele ficou foi feliz da vida!",
+      "dur": 3.49,
+      "estilo": "animada"
+    },
+    "v32_v2_gancho": {
+      "texto": "Ele quer ver Jesus. Vem!",
+      "dur": 2.61,
+      "estilo": "animada"
+    },
+    "v32_v2_agora": {
+      "texto": "Tem gente demais na frente! E agora?",
+      "dur": 2.78,
+      "estilo": "animada"
+    },
+    "v32_v2_metade": {
+      "texto": "Jesus parou bem embaixo da árvore!",
+      "dur": 2.21,
+      "estilo": "animada"
+    },
+    "v32_v2_ultimo": {
+      "texto": "Só falta um! Esse é pra rir!",
+      "dur": 2.06,
+      "estilo": "animada"
+    },
+    "v32_v2_encerramento": {
+      "texto": "Uhuu! Jesus viu o Zaqueu lá no alto. E vê você também! Agora vem procurar a ovelhinha perdida!",
+      "dur": 8.45,
+      "estilo": "animada"
+    }
+  }
+}

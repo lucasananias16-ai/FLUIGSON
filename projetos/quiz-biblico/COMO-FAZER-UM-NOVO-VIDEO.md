@@ -36,7 +36,7 @@ Sem pedir aprovação entre as etapas:
 8. **Miniatura** (`thumbnail.js`): uma só, mostrando o desafio de abertura; estilo, cor de fundo e pose da Tuti diferentes das 2 anteriores; selo QUIZZITO no alto à esquerda; canto de baixo à direita livre. Olhar a imagem pronta.
 9. **Textos** (`pacote-youtube.js`): título no padrão, primeiro parágrafo só deste vídeo, capítulos na ordem real.
 10. **Guia** `vNN-tema/youtube/como-publicar.md`: arquivos, data e hora de agendamento, playlist.
-11. **Três Shorts** (seção B).
+11. **Três Shorts** (seção B). **Suspenso até 23/12/2026** pela estratégia de 09/12: até lá o vídeo sai sem Shorts, a não ser que o dono peça.
 12. **Fechamento:** `node src/banco.js`; `node ferramentas/semmud.js --gravar vNN/video.js`; atualizar `ESTADO-ATUAL.md` e a lista de vídeos do `README.md`; commit e push.
 13. **Drive e entrega** (seção D).
 

@@ -1,6 +1,6 @@
 # Estado atual do projeto
 
-Atualizado em 03/12/2026, depois do Vídeo 28. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
+Atualizado em 09/12/2026, depois do Vídeo 32 (Zaqueu na Árvore) e da estratégia de 09/12. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
 
 O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é o que o dono informou ou planejou; o que foi de fato enviado e programado só ele confirma.
 
@@ -24,8 +24,11 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 26 | O Bebê Moisés no Cestinho | Quiz Bíblico Infantil | `v26/video.js` | `v26_o_bebe_moises_no_cestinho` | 16/12 (sugerida; a confirmar) |
 | 27 | Os Presentes de Natal | Quiz de Natal | `v27/video.js` | `v27_os_presentes_de_natal` | 18/12 (sugerida; a confirmar) |
 | 28 | A Bandinha de Natal | Quiz de Natal | `v28/video.js` | `v28_a_bandinha_de_natal` | 21/12 (sugerida; a confirmar) |
+| 32 | Zaqueu na Árvore | Quiz Bíblico Infantil | `v32/video.js` | `v32_zaqueu_na_arvore` | 14/12 (sugerida; a confirmar) |
 
-O próximo vídeo novo é o **29**.
+**Numeração:** o dono pediu que o número do vídeo seja o da pasta do Drive. Os números 29, 30 e 31 do Drive são dos compilados; por isso o Zaqueu é o 32. A pasta `v29-natal-maluco` do projeto tem só um roteiro parado (Natal Maluco), sem vídeo. O próximo vídeo novo é o **33**.
+
+**Estratégia de 09/12** (`regras/estrategia-de-criacao-quizzito-2026-12-09.md`, vale sobre as outras regras): três de cada quatro longos são bíblicos de história conhecida; Natal no máximo 1 por semana e nenhum novo depois de 20/12; sem Shorts novos até 23/12; miniatura no estilo "CADÊ?"; um desafio com o corpo entre o 5 e o 8; a última fala cita outro vídeo pelo tema. Testes em andamento: **cronômetro de 7 s nos desafios 3 a 6** (feito no 32; falta mais um longo) e **8 desafios em 4 minutos** (2 dos próximos 6 longos; nenhum feito ainda, fica para o 33).
 
 ### Histórico para a regra de variação
 
@@ -40,6 +43,7 @@ O próximo vídeo novo é o **29**.
 | 26 | pergunta de duas opções | achar | "QUEM ESTÁ AÍ?", laranja, Tuti de espanto |
 | 27 | embrulho (sombra, duas opções) | cartas | "O QUE TEM?", verde, Tuti pensando |
 | 28 | que som é esse (T13, tipo novo) | que som é esse | "QUE SOM É ESSE?", azul-turquesa, Tuti de mão no ouvido |
+| 32 | achar | verdade ou brincadeira | "CADÊ?" com lupa, amarela, Tuti procurando |
 
 A ordem completa de cada um está no `banco-de-perguntas-usadas.md`.
 
@@ -83,6 +87,7 @@ Todas dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucv
 | 26 | `1t-4Hv0BnGGaqPGRYg_eHgsEVW28P8Je4` | `1hJ8AgjFTORRnX9sVvdm2iKTCwf8bnZE-` |
 | 27 | `19LYdeI4kZQx8cfB49hGsDb5h7DMB2E2o` | `1WZs2r0ZaCcwOWXBxKW1C7QcvFu3aiRt1` |
 | 28 | `1XirwvVOddY2oNY1amw5SXQcDsf5J03at` | `1U-6BMjBAPCdqS169jVzzvl9jYMvdd_f-` |
+| 32 | `1dRpCvb4amxa_F7ggs9nlfAyyy2e0EyU-` | (sem Shorts) |
 
 Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no computador dele. Para renderizar um de novo, rodar o arquivo de montagem; a narração guardada garante o mesmo áudio.
 
@@ -94,7 +99,7 @@ Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no 
 | 2 Quiz de Natal | `c2_quiz_de_natal` (16:06) | `30. Compilado - Natal` (`1cEz-1BUqht33KEaH_EGsLYGm-HeDSsA4`) | ter 08/12, 16h | pronto |
 | 3 Histórias da Bíblia | `c3_historias_da_biblia` (18:45, com o Bebê Moisés) e `c3_historias_da_biblia_reserva` (18:44, com o Jonas) | `31. Compilado - Histórias da Bíblia` | dom 13/12, 9h | prontas as duas versões; o dono usa a principal se o Bebê Moisés estiver público até 13/12, senão a reserva |
 
-As pastas 29, 30 e 31 do Drive são dos compilados. O Vídeo 29 do projeto (Natal Maluco, só com a narrativa escrita) vai para a pasta `32` quando for produzido. Pelo arquivo do dono, a Ovelhinha Perdida publica em 09/12.
+As pastas 29, 30 e 31 do Drive são dos compilados e a 32 é do Zaqueu. O roteiro do Natal Maluco (`v29-natal-maluco`) está parado; se for produzido, recebe o número da próxima pasta livre do Drive. Pelo arquivo do dono, a Ovelhinha Perdida publica em 09/12.
 
 ## Pendências
 
@@ -103,7 +108,9 @@ As pastas 29, 30 e 31 do Drive são dos compilados. O Vídeo 29 do projeto (Nata
 3. **Datas velhas nos guias:** os `como-publicar.md` originais dos vídeos 18 e 20 a 23 e as agendas de Shorts ainda trazem as datas de antes de 30/11. Os guias `_v2` e `_v3` estão certos.
 4. **Véspera v2:** na cena de achar o biscoito a lareira aparece acesa, e o final é acender a lareira. Oferecido ao dono apagar o fogo naquela cena; sem resposta.
 5. **Natal no Verão:** se o arquivo enviado ao YouTube em 30/11 foi o de antes da correção, a cena da sombra mostra um guarda-chuva em vez da resposta certa. Só o dono consegue conferir.
-6. **Tipos novos:** T15 (cor e forma) no Vídeo 25, T18 (verdade ou brincadeira) no 26 e T13 (que som é esse) no 28, um por vídeo. Nenhum foi medido ainda; antes de trazer outro tipo novo, olhar o resultado desses.
+6. **Tipos novos:** T15 (cor e forma) no Vídeo 25, T18 (verdade ou brincadeira) no 26, T13 (que som é esse) no 28 e T19 (com o corpo, pedido pela estratégia de 09/12) no 32, um por vídeo. Nenhum foi medido ainda.
+9. **Da estratégia de 09/12, ainda por fazer:** o compilado bíblico da seção 6 (Daniel v2, Ovelhinha, Davi e Golias e Criação, nessa ordem de abertura e fecho, com barra única "história 2 de 4"; os três compilados já entregues têm outra composição) e as miniaturas novas de Daniel e os Leões, Reis Magos, Natal 4 e Natal 5 (cliques abaixo de 2%).
+10. **Zaqueu (32):** o dono confirma a data (sugerida 14/12, 16h), sobe e programa. Sem Shorts, por causa da estratégia.
 8. **Sons do Vídeo 28:** os instrumentos e a musiquinha são sintetizados (`src/anim/sfx.js`). O Claude não ouve; o dono pediu que a bandinha tivesse todos os instrumentos e ficasse sincronizada, e a versão final foi refeita assim (todos em todas as batidas, trilha muda durante a musiquinha). Falta o dono confirmar pelo ouvido os sons no vídeo pronto.
 7. **"Testar e comparar" do Studio** está como "Não qualificada" no canal; por isso uma miniatura só por vídeo.
 
