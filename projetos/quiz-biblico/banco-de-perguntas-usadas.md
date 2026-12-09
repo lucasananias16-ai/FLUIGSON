@@ -269,6 +269,18 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 28 Bandinha de Natal | 10 | T11 quem chegou primeiro | Quem chegou primeiro? A harpa... o tambor... ou o sino? | **Harpa**, Tambor, Sino | A harpa! Chegou bem devagarinho! |
 | 28 Bandinha de Natal | 11 | T10 cartas | As cartas deram um giro! Onde ela ficou? No um... no dois... ou no três? | Sino, **Flauta**, Estrela | No número um! A flauta não escapa! |
 | 28 Bandinha de Natal | 12 | T13 que som é esse | Escuta de novo! Quem está tocando? A flauta... ou a harpa? | Flauta, **Harpa** | A harpa! Que som de anjinho! |
+| 32 Zaqueu na Árvore | 1 | T01 achar | Cadê o Zaqueu? Aponta pra ele! | (cena) | Achou! Lá em cima da árvore! |
+| 32 Zaqueu na Árvore | 2 | T06 maior/menor | Quem é o baixinho? O da esquerda... ou o da direita? | (cena) | O da esquerda! É o Zaqueu! |
+| 32 Zaqueu na Árvore | 3 | T03 3 opções | Quem vem passando pela cidade? O rei... Jesus... ou o pastor? | Rei, **Jesus**, Pastor | Jesus! Todo mundo quer ver! |
+| 32 Zaqueu na Árvore | 4 | T02 contar | Quantos figos na árvore? Conta comigo! | (cena) | Sete figos! Que árvore cheia! |
+| 32 Zaqueu na Árvore | 5 | T04 sombra | De quem é essa sombra no muro? Do cachorro... do gato... ou da galinha? | Cachorro, **Gato**, Galinha | Do gato! Olha o rabinho comprido! |
+| 32 Zaqueu na Árvore | 6 | T09 intruso | O que não nasce na árvore? A folha... o figo... ou o chinelo? | Folha, Figo, **Chinelo** | O chinelo! Ha ha! Esse nasce é no pé! |
+| 32 Zaqueu na Árvore | 7 | T19 faça igual à Tuti | Sobe na árvore com o Zaqueu! Estica os bracinhos lá no alto! | (cena) | Subiu! Que alto! Dá pra ver tudo daqui! |
+| 32 Zaqueu na Árvore | 8 | T11 quem chegou primeiro | Quem chegou primeiro? A menina... o cachorrinho... ou a vovó? | Menina, **Cachorrinho**, Vovó | O cachorrinho! Chegou abanando o rabinho! |
+| 32 Zaqueu na Árvore | 9 | T12 quem sumiu | Piscou! O que saiu da mesa? O pão... a jarra... ou a uva? | Pão, Jarra, **Uva** | A uva! Alguém já comeu! |
+| 32 Zaqueu na Árvore | 10 | T08 sequência | Olha a fila! O que vem agora? A moeda... o pão... ou o figo? | **Moeda**, Pão, Figo | A moeda! Pão, moeda, pão, moeda! |
+| 32 Zaqueu na Árvore | 11 | T03 3 opções | O que o Zaqueu fez com as moedas? Escondeu... dividiu com os amigos... ou jogou no rio? | Escondeu, **Dividiu**, Jogou no rio | Dividiu! Quem está feliz reparte! |
+| 32 Zaqueu na Árvore | 12 | T18 verdade ou brincadeira | Jesus foi na casa do Zaqueu, e ele ficou emburrado! É verdade... ou é brincadeira? | Verdade, **Brincadeira** | Brincadeira! Ele ficou foi feliz da vida! |
 
 ## Falas de ligação
 
@@ -298,6 +310,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 26 Bebê Moisés | *encerramento:* Uhuu! A irmã vigiou e a princesa cuidou do bebê Moisés! Deus não tirou os olhos dele. E não tira os olhos de você! Tchau, tchau! · *gancho:* Vem cuidar dele comigo! · *rio:* O rio vai levando o cestinho. Segue ele! · *metade:* Meio caminho no rio! O bebê está sorrindo! · *ultimo:* Chegou o último! Quem ficou de olho no bebê? |
 | 27 Presentes de Natal | *encerramento:* Uhuu! Abrimos todos os presentes! O melhor presente é brincar junto com você. Feliz Natal! Um beijo da Tuti! · *gancho:* Tem mais presente pra abrir. Vem! · *caixas:* Quanta caixa! Vamos ver as maiores? · *metade:* Já abrimos metade! Tem mais surpresa! · *ultimo:* Falta um presente... e ele é meu! |
 | 28 Bandinha de Natal | *encerramento:* Uhuu! Você tem um ouvido de ouro! Agora a bandinha toca todinha. Feliz Natal com muita música! · *gancho:* Hoje tem bandinha de Natal. Vem tocar! · *mais:* Que bandinha animada! Tem mais som chegando! · *metade:* Metade da música já tocou! Não para! · *ultimo:* Abre bem o ouvido: é o último som! |
+| 32 Zaqueu na Árvore | *encerramento:* Uhuu! Jesus viu o Zaqueu lá no alto. E vê você também! Agora vem procurar a ovelhinha perdida! · *gancho:* Ele quer ver Jesus. Vem! · *agora:* Tem gente demais na frente! E agora? · *metade:* Jesus parou bem embaixo da árvore! · *ultimo:* Só falta um! Esse é pra rir! |
 
 ## Fora do formato
 
