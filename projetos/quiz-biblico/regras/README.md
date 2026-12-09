@@ -4,6 +4,7 @@ Arquivos do Lucas, guardados aqui como vieram. Quando dois divergem, vale o mais
 
 | Arquivo | Data | O que define |
 |---|---|---|
+| `estrategia-de-criacao-quizzito-2026-12-09.md` | 09/12/2026 | **A mais nova; vale sobre as outras.** Foco em engajamento: três de cada quatro longos são bíblicos de história conhecida; Natal no máximo 1 por semana e nenhum novo depois de 20/12; testes de 8 desafios (4 min) e de cronômetro de 7 s nos desafios 3 a 6; um desafio com o corpo (T19) entre o 5 e o 8; última fala cita o próximo vídeo pelo tema; miniatura no estilo "CADÊ?"; sem Shorts novos até 23/12; compilado bíblico; troca de miniatura de vídeos com cliques abaixo de 2% |
 | `regra-de-variacao-quizzito.md` | 30/11/2026 | Variação de roteiro, falas e miniatura. Vale a partir do Vídeo 25, para os ajustes do 24 e para as versões 2 do 21 e do 22. Muda três pontos do padrão de 19/11 (seção 10) |
 | `refazer-v21-v22-roteiro-v2.md` | 30/11/2026 | Nova ordem, falas e miniatura do Vídeo 21 (pronto até qui 03/12) e do Vídeo 22 (pronto até dom 06/12) |
 | `rotina-upload-quizzito.md` | citada pela regra de 30/11 | Rotina de upload, do jeito que o dono mandou. O resumo de trabalho continua em `ROTINA-DE-UPLOAD.md` |
