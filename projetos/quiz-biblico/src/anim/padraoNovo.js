@@ -32,20 +32,21 @@ const CSS_BARRA = `
   #prog i.agora { background: #2E8BFF; }
 `;
 /** HTML da barra quando o desafio `n` (1 a 12) está na tela. */
-function barraHtml(n) {
+function barraHtml(n, total = TOTAL) {
   let pontos = '';
-  for (let k = 1; k <= TOTAL; k++) pontos += `<i class="${k < n ? 'ok' : k === n ? 'agora' : ''}"${k === n ? ' id="progAgora"' : ''}></i>`;
-  return `<style>${CSS_BARRA}</style><div id="prog"><span class="num"><b>${n}</b>/${TOTAL}</span>${pontos}</div>`;
+  for (let k = 1; k <= total; k++) pontos += `<i class="${k < n ? 'ok' : k === n ? 'agora' : ''}"${k === n ? ' id="progAgora"' : ''}></i>`;
+  return `<style>${CSS_BARRA}</style><div id="prog"><span class="num"><b>${n}</b>/${total}</span>${pontos}</div>`;
 }
 
 /**
  * Põe a barra de progresso numa cena pronta (de qualquer tipo): a barra entra
  * por baixo do véu, e o ponto do desafio atual pulsa de leve.
  */
-function comProgresso(cena, n) {
+/** `total`: quantos desafios o vídeo tem (12, ou 8 nos vídeos de 4 minutos). */
+function comProgresso(cena, n, total = TOTAL) {
   const marca = '<div id="fade">';
   if (!cena.html.includes(marca)) throw new Error(`comProgresso: a cena ${cena.nome || n} não tem o véu`);
-  const html = cena.html.replace(marca, barraHtml(n) + marca);
+  const html = cena.html.replace(marca, barraHtml(n, total) + marca);
   const frame = (t) => {
     const ops = cena.frame(t);
     const k = Z.outBack(Z.prog(t, 0.15, 0.45), 2.2);
@@ -69,7 +70,7 @@ const CSS_REGANCHO = `
  *  - narrDir, id: a fala; palavra: o texto grande; n: desafio da barra de progresso
  *  - entrada, saida: cores do véu (sem elas a cena emenda direto)
  */
-function criarRegancho({ nome, narrDir, id, palavra, fundo, n, tutiOpts = {}, tGlobal0 = 0, entrada = null, saida = null }) {
+function criarRegancho({ nome, narrDir, id, palavra, fundo, n, total = TOTAL, tutiOpts = {}, tGlobal0 = 0, entrada = null, saida = null }) {
   const fala0 = JSON.parse(fs.readFileSync(path.join(narrDir, 'narracao.json'), 'utf8')).falas[id];
   const env = falaEnvelope(path.join(narrDir, `${id}.wav`));
   const T = { palavra: 0.12, fala: 0.55 };
@@ -107,7 +108,7 @@ function criarRegancho({ nome, narrDir, id, palavra, fundo, n, tutiOpts = {}, tG
     return ops;
   }
   const cena = { nome, dur, html, frame, sons, falas, T };
-  return n ? comProgresso(cena, n) : cena;
+  return n ? comProgresso(cena, n, total) : cena;
 }
 
 module.exports = { comProgresso, criarRegancho, barraHtml, TOTAL };

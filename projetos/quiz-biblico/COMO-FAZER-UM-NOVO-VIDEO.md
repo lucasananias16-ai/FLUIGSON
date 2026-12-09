@@ -33,7 +33,7 @@ Sem pedir aprovação entre as etapas:
 5. **Folhas de conferência** com `node ferramentas/folha.js` e **olhar todas as cenas**: abertura no quadro 0, sombra, contar, cartas, final, encerramento e também as "iguais". Conferir a Tuti (gorro ou não), o número da faixa, a barra de progresso e se nada cobre o que a criança precisa ver.
 6. **Render.** `node src/vNN/video.js`, em segundo plano (uns 10 minutos).
 7. **Conferência do vídeo.** `node ferramentas/conferir.js vNN/video.js vNN-tema <nome>` tem de terminar em "tudo certo". `node ferramentas/semmud.js` tem de dar "sem mudanças" em todos os outros.
-8. **Miniatura** (`thumbnail.js`): uma só, mostrando o desafio de abertura; estilo, cor de fundo e pose da Tuti diferentes das 2 anteriores; selo QUIZZITO no alto à esquerda; canto de baixo à direita livre. Olhar a imagem pronta.
+8. **Miniatura** (`thumbnail.js`), **diferente das outras do canal** (pedido do dono em 09/12, para o YouTube não tomar por cópia: mudar fundo, composição, lugar da palavra e pose, e não repetir recurso marcante da anterior, como a lupa): uma só, mostrando o desafio de abertura; estilo, cor de fundo e pose da Tuti diferentes das 2 anteriores; selo QUIZZITO no alto à esquerda; canto de baixo à direita livre. Olhar a imagem pronta.
 9. **Textos** (`pacote-youtube.js`): título no padrão, primeiro parágrafo só deste vídeo, capítulos na ordem real.
 10. **Guia** `vNN-tema/youtube/como-publicar.md`: arquivos, data e hora de agendamento, playlist.
 11. **Três Shorts** (seção B). **Suspenso até 23/12/2026** pela estratégia de 09/12: até lá o vídeo sai sem Shorts, a não ser que o dono peça.

@@ -285,6 +285,10 @@ Primeiro vídeo em que a criança responde pelo ouvido: o tipo T13, "que som é 
 
 Primeiro vídeo feito pela estratégia de 09/12/2026 (`regras/estrategia-de-criacao-quizzito-2026-12-09.md`). Abre no "cadê o Zaqueu?", com ele já escondido na figueira no quadro 0 (`criarAchar`), e a miniatura é do estilo "CADÊ?", com lupa. Os desafios 3, 5 e 6 usam cronômetro de 7 s (`roteiro.contagemRapida`, passado como `contagem` para a cena). Tipo novo T19, com o corpo (`criarCorpo`): a Tuti conta "um, dois, três", o Zaqueu sobe um pedaço do tronco a cada número e não há certo nem errado. Termina no "verdade ou brincadeira", com o Zaqueu emburrado no balão e feliz na resposta. A última fala chama a Ovelhinha Perdida. Arte nova em `src/art/zaqueu.js` (rua, figueira, Zaqueu, Jesus, bichos e objetos). Sem Shorts. O número 32 é o da pasta do Drive, a pedido do dono.
 
+### Vídeo 33 — Quiz Bíblico: os Cinco Pães e os Dois Peixinhos
+
+Primeiro vídeo de **8 desafios** (teste de duração da estratégia de 09/12). A barra de progresso passou a aceitar o total do vídeo: `comProgresso(cena, n, total)` e `criarRegancho({ total })` em `src/anim/padraoNovo.js`, com 12 como padrão, de modo que os vídeos entregues não mudam. Abre em "o que tem na cestinha?" (`criarQuem`, com o paninho no lugar da tampa), tem o "cadê?" no desafio 4 e o desafio com o corpo é bater palmas (`criarCorpo`: duas mãos grandes se encontram a cada número). Arte nova em `src/art/paes.js` (lago, multidão, menino, cestinha, cestos, pizza, mão). A miniatura foi feita diferente das outras de propósito, a pedido do dono: fundo de bolinhas, sem raios e sem lupa, palavra embaixo. Sem Shorts.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

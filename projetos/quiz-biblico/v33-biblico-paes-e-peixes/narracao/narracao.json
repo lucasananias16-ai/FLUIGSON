@@ -1,0 +1,227 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v33_p1_pergunta": {
+      "texto": "Ih! Um peixinho pulou da cesta! Cadê ele?",
+      "dur": 4.12,
+      "estilo": "animada"
+    },
+    "v33_p1_resposta": {
+      "texto": "Achou! Atrás da pedra! Peixinho fujão!",
+      "dur": 3.733,
+      "estilo": "animada"
+    },
+    "v33_p2_pergunta": {
+      "texto": "Quantos pães o menino trouxe? Conta comigo!",
+      "dur": 3.7,
+      "estilo": "animada"
+    },
+    "v33_p2_contagem": {
+      "texto": "Um... dois... três... quatro... cinco!",
+      "dur": 5.57,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.36
+        },
+        {
+          "ini": 1.06,
+          "fim": 1.71
+        },
+        {
+          "ini": 2.41,
+          "fim": 2.96
+        },
+        {
+          "ini": 3.66,
+          "fim": 4.25
+        },
+        {
+          "ini": 4.95,
+          "fim": 5.57
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v33_p2_resposta": {
+      "texto": "Cinco pães! E dois peixinhos!",
+      "dur": 2.6,
+      "estilo": "animada"
+    },
+    "v33_p7_pergunta": {
+      "texto": "Um destes cestos é diferente! Qual é?",
+      "dur": 2.88,
+      "estilo": "animada"
+    },
+    "v33_p7_resposta": {
+      "texto": "O vazio! Cadê o pão dele?",
+      "dur": 2.11,
+      "estilo": "animada"
+    },
+    "v33_p9_pergunta": {
+      "texto": "O que não tinha no lanche do menino? O pão... a pizza... ou o peixe?",
+      "dur": 7.08,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.92
+        },
+        {
+          "ini": 2.82,
+          "fim": 3.48
+        },
+        {
+          "ini": 4.48,
+          "fim": 5.27
+        },
+        {
+          "ini": 6.27,
+          "fim": 7.08
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v33_p9_resposta": {
+      "texto": "A pizza! Ha ha! Mas sobrou pão em doze cestos!",
+      "dur": 4.19,
+      "estilo": "animada"
+    },
+    "v33_p10_mostrar": {
+      "texto": "Olhe bem onde está o peixinho.",
+      "dur": 1.7,
+      "estilo": "animada"
+    },
+    "v33_p10_pergunta": {
+      "texto": "As cartas trocaram de casa! Onde ele ficou? No um... no dois... ou no três?",
+      "dur": 7.73,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.67
+        },
+        {
+          "ini": 2.17,
+          "fim": 3.08
+        },
+        {
+          "ini": 3.88,
+          "fim": 4.42
+        },
+        {
+          "ini": 5.32,
+          "fim": 6.01
+        },
+        {
+          "ini": 6.91,
+          "fim": 7.73
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v33_p10_resposta": {
+      "texto": "No número um! Peixinho esperto!",
+      "dur": 2.71,
+      "estilo": "animada"
+    },
+    "v33_p11_pergunta": {
+      "texto": "Quem dividiu o lanche com todo mundo? O rei... o menino... ou o pescador?",
+      "dur": 7.01,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2
+        },
+        {
+          "ini": 2.9,
+          "fim": 3.44
+        },
+        {
+          "ini": 4.44,
+          "fim": 5.12
+        },
+        {
+          "ini": 6.12,
+          "fim": 7.01
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v33_p11_resposta": {
+      "texto": "O menino! Ele deu tudo o que tinha!",
+      "dur": 2.83,
+      "estilo": "animada"
+    },
+    "v33_p13_pergunta": {
+      "texto": "Jesus agradeceu pelo lanche. Bate palmas pra agradecer também!",
+      "dur": 4.16,
+      "estilo": "animada"
+    },
+    "v33_p13_contagem": {
+      "texto": "Um... dois... três!",
+      "dur": 4.06,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.55
+        },
+        {
+          "ini": 1.65,
+          "fim": 2.32
+        },
+        {
+          "ini": 3.42,
+          "fim": 4.06
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v33_p13_resposta": {
+      "texto": "Obrigado! Agora tem pra todo mundo!",
+      "dur": 2.85,
+      "estilo": "animada"
+    },
+    "v33_p15_pergunta": {
+      "texto": "Hum! O que tem na cestinha? O pão... ou a bola?",
+      "dur": 4.34,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.95
+        },
+        {
+          "ini": 2.45,
+          "fim": 3.03
+        },
+        {
+          "ini": 3.63,
+          "fim": 4.34
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v33_p15_resposta": {
+      "texto": "O pão! Que cheirinho bom!",
+      "dur": 2.33,
+      "estilo": "animada"
+    },
+    "v33_v2_gancho": {
+      "texto": "O menino vai dividir. Vem ver!",
+      "dur": 2.45,
+      "estilo": "animada"
+    },
+    "v33_v2_ultimo": {
+      "texto": "Agora o último! Todo mundo comeu?",
+      "dur": 2.52,
+      "estilo": "animada"
+    },
+    "v33_v2_encerramento": {
+      "texto": "Uhuu! O menino dividiu, e Jesus fez dar pra todo mundo! Dividir é uma delícia! Agora vem achar o Zaqueu lá na árvore!",
+      "dur": 9.8,
+      "estilo": "animada"
+    }
+  }
+}
