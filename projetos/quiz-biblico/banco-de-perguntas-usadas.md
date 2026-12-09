@@ -309,6 +309,18 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 35 Bichos da Fazenda | 6 | T08 sequência | Que filinha! O que vem agora? O ovo... o pintinho... ou o porquinho? | Ovo, **Pintinho**, Porquinho | O pintinho! Ovo, pintinho, ovo, pintinho! |
 | 35 Bichos da Fazenda | 7 | T01 achar | O pintinho foi brincar de esconder! Cadê ele? | (cena) | Achou! Atrás do feno! Piu, piu! |
 | 35 Bichos da Fazenda | 8 | T18 verdade ou brincadeira | A vaca sabe voar! É verdade... ou é brincadeira? | Verdade, **Brincadeira** | Brincadeira! Ha ha! A vaca gosta é de pastar! |
+| 36 José e a Túnica Colorida | 1 | T02 contar | Quantas cores na túnica? Conta comigo! | (cena) | Cinco cores! Que túnica linda! |
+| 36 José e a Túnica Colorida | 2 | T07 diferente | Uma destas túnicas é diferente! Qual é? | (cena) | A colorida! É a do José! |
+| 36 José e a Túnica Colorida | 3 | T03 3 opções | Quem deu a túnica pro José? O rei... o papai... ou o pescador? | Rei, **Papai**, Pescador | O papai! Ele amava muito o José! |
+| 36 José e a Túnica Colorida | 4 | T08 sequência | O José sonhou! O que vem agora? O trigo... a estrela... ou a lua? | Trigo, **Estrela**, Lua | A estrela! Trigo, estrela, trigo, estrela! |
+| 36 José e a Túnica Colorida | 5 | T01 achar | Chegamos no Egito! Cadê o José? | (cena) | Achou! Atrás da palmeira! |
+| 36 José e a Túnica Colorida | 6 | T09 intruso | O que não tem no deserto? A pirâmide... o camelo... ou o pinguim? | Pirâmide, Camelo, **Pinguim** | O pinguim! Ha ha! Ele ia derreter de calor! |
+| 36 José e a Túnica Colorida | 7 | T19 faça igual à Tuti | Ajuda o José! Levanta o saco de trigo bem alto! | (cena) | Ufa! Que força! Tá guardado! |
+| 36 José e a Túnica Colorida | 8 | T10 cartas | As cartas fizeram uma dança! Onde ele ficou? No um... no dois... ou no três? | Camelo, **Saco de trigo**, Palmeira | No número três! Olho de águia! |
+| 36 José e a Túnica Colorida | 9 | T11 quem chegou primeiro | Quem chegou primeiro? O camelo... o burrinho... ou o irmão? | Camelo, **Burrinho**, Irmão | O burrinho! Devagar e sempre! |
+| 36 José e a Túnica Colorida | 10 | T06 maior/menor | Qual saco de trigo é o menor? O da esquerda... ou o da direita? | (cena) | O da direita! Um saquinho! |
+| 36 José e a Túnica Colorida | 11 | T03 3 opções | Os irmãos chegaram com fome! O que o José deu pra eles? Pedras... trigo... ou sapatos? | Pedras, **Trigo**, Sapatos | Trigo! E um abraço bem apertado! |
+| 36 José e a Túnica Colorida | 12 | T04 sombra | De quem é essa sombra? Do rei... do camelo... ou do papai? | Rei, Camelo, **Papai** | Do papai! A família ficou juntinha de novo! |
 
 ## Falas de ligação
 
@@ -342,6 +354,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 33 Cinco Pães e Dois Peixinhos | *encerramento:* Uhuu! O menino dividiu, e Jesus fez dar pra todo mundo! Dividir é uma delícia! Agora vem achar o Zaqueu lá na árvore! · *gancho:* O menino vai dividir. Vem ver! · *ultimo:* Agora o último! Todo mundo comeu? |
 | 34 Jesus Acalma a Tempestade | *encerramento:* Uhuu! O vento parou e o mar dormiu! Com Jesus no barco, não precisa ter medo. Agora vem dividir o lanche com o menino dos cinco pães! · *gancho:* O barco balança! Segura firme! · *vento:* O vento está soprando forte! Fuuu! · *metade:* Os amigos chamaram: Jesus, acorda! · *calma:* Jesus falou: calma! E o mar ficou quietinho. · *ultimo:* Falta só um! Olha lá no céu! |
 | 35 Bichos da Fazenda | *encerramento:* Uhuu! Você conhece todos os bichos da fazenda! O porquinho, a vaca, o cavalo e a galinha. Agora vem ver as estações do ano! · *gancho:* A fazenda acordou. Vem ver os bichos! · *ultimo:* Chegou o último! Prepara a risada! |
+| 36 José e a Túnica Colorida | *encerramento:* Uhuu! O José perdoou os irmãos e abraçou o papai! Perdoar deixa o coração leve. Agora vem ver Jesus acalmar a tempestade! · *gancho:* É a túnica nova do José. Vem ver! · *viagem:* O José foi parar bem longe. Lá no Egito! · *metade:* O José guardou trigo pra todo mundo comer! · *ultimo:* Falta só um! Tem mais alguém chegando... |
 
 ## Fora do formato
 
