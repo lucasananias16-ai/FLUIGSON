@@ -289,6 +289,10 @@ Primeiro vídeo feito pela estratégia de 09/12/2026 (`regras/estrategia-de-cria
 
 Primeiro vídeo de **8 desafios** (teste de duração da estratégia de 09/12). A barra de progresso passou a aceitar o total do vídeo: `comProgresso(cena, n, total)` e `criarRegancho({ total })` em `src/anim/padraoNovo.js`, com 12 como padrão, de modo que os vídeos entregues não mudam. Abre em "o que tem na cestinha?" (`criarQuem`, com o paninho no lugar da tampa), tem o "cadê?" no desafio 4 e o desafio com o corpo é bater palmas (`criarCorpo`: duas mãos grandes se encontram a cada número). Arte nova em `src/art/paes.js` (lago, multidão, menino, cestinha, cestos, pizza, mão). A miniatura foi feita diferente das outras de propósito, a pedido do dono: fundo de bolinhas, sem raios e sem lupa, palavra embaixo. Sem Shorts.
 
+### Vídeo 34 — Quiz Bíblico: Jesus Acalma a Tempestade
+
+Segundo vídeo do teste do cronômetro de 7 s. Dois recursos novos, só neste vídeo. **O mar se mexe em todas as cenas:** `flocos(tG, calmo, opções)` de `src/art/tempestade.js` desenha a cada quadro as duas faixas de ondas, o barquinho e a chuva, e entra nas cenas de cards pelo `comNeve`. **O cenário vira no meio:** `roteiro.calmo` lista os desafios que acontecem com o mar calmo, e as cenas escolhem entre `fundoNeve` (tempestade) e `fundoCalmo`. Abre na comparação de ondas (`criarComparar`, já na tela no quadro 0), o desafio com o corpo é balançar (`criarCorpo`: o barco e a Tuti tombam para o lado da seta) e termina no "o que falta no céu", com o arco-íris. Cinco reganchos, um deles a virada ("calma!"). A miniatura é a única escura do canal. A capinha de chuva da Tuti, prevista no roteiro, não foi feita: pediria mexer no desenho compartilhado da Tuti. Sem Shorts.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

@@ -1,6 +1,6 @@
 # Estado atual do projeto
 
-Atualizado em 09/12/2026, depois dos Vídeos 32 (Zaqueu na Árvore) e 33 (Cinco Pães e Dois Peixinhos) e da estratégia de 09/12. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
+Atualizado em 09/12/2026, depois dos Vídeos 32 (Zaqueu na Árvore), 33 (Cinco Pães e Dois Peixinhos) e 34 (Jesus Acalma a Tempestade) e da estratégia de 09/12. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
 
 O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é o que o dono informou ou planejou; o que foi de fato enviado e programado só ele confirma.
 
@@ -26,10 +26,11 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 28 | A Bandinha de Natal | Quiz de Natal | `v28/video.js` | `v28_a_bandinha_de_natal` | 21/12 (sugerida; a confirmar) |
 | 32 | Zaqueu na Árvore | Quiz Bíblico Infantil | `v32/video.js` | `v32_zaqueu_na_arvore` | 14/12 (sugerida; a confirmar) |
 | 33 | Os Cinco Pães e os Dois Peixinhos (8 desafios) | Quiz Bíblico Infantil | `v33/video.js` | `v33_os_cinco_paes_e_os_dois_peixinhos` | 15/12 (sugerida; a confirmar) |
+| 34 | Jesus Acalma a Tempestade | Quiz Bíblico Infantil | `v34/video.js` | `v34_jesus_acalma_a_tempestade` | 17/12 (sugerida; a confirmar) |
 
-**Numeração:** o dono pediu que o número do vídeo seja o da pasta do Drive. Os números 29, 30 e 31 do Drive são dos compilados; por isso o Zaqueu é o 32. A pasta `v29-natal-maluco` do projeto tem só um roteiro parado (Natal Maluco), sem vídeo. O próximo vídeo novo é o **34**.
+**Numeração:** o dono pediu que o número do vídeo seja o da pasta do Drive. Os números 29, 30 e 31 do Drive são dos compilados; por isso o Zaqueu é o 32. A pasta `v29-natal-maluco` do projeto tem só um roteiro parado (Natal Maluco), sem vídeo. O próximo vídeo novo é o **35**. Pela estratégia, o próximo deve ser um educativo ou de inglês (1 por semana, para janeiro): já são três bíblicos seguidos.
 
-**Estratégia de 09/12** (`regras/estrategia-de-criacao-quizzito-2026-12-09.md`, vale sobre as outras regras): três de cada quatro longos são bíblicos de história conhecida; Natal no máximo 1 por semana e nenhum novo depois de 20/12; sem Shorts novos até 23/12; miniatura no estilo "CADÊ?"; um desafio com o corpo entre o 5 e o 8; a última fala cita outro vídeo pelo tema. Testes em andamento: **cronômetro de 7 s nos desafios 3 a 6** (feito no 32; falta mais um longo) e **8 desafios em vídeo curto** (2 dos próximos 6 longos; o primeiro é o 33, falta mais um). **Pedido do dono em 09/12:** miniatura e construção de cada vídeo têm de ser visivelmente diferentes das dos outros, para o YouTube não tomar por cópia: variar fundo, composição, posição da palavra, cenário e ordem dos tipos.
+**Estratégia de 09/12** (`regras/estrategia-de-criacao-quizzito-2026-12-09.md`, vale sobre as outras regras): três de cada quatro longos são bíblicos de história conhecida; Natal no máximo 1 por semana e nenhum novo depois de 20/12; sem Shorts novos até 23/12; miniatura no estilo "CADÊ?"; um desafio com o corpo entre o 5 e o 8; a última fala cita outro vídeo pelo tema. Testes em andamento: **cronômetro de 7 s nos desafios 3 a 6** (feito no 32 e no 34; os dois do teste estão prontos) e **8 desafios em vídeo curto** (2 dos próximos 6 longos; o primeiro é o 33, falta mais um). **Pedido do dono em 09/12:** miniatura e construção de cada vídeo têm de ser visivelmente diferentes das dos outros, para o YouTube não tomar por cópia: variar fundo, composição, posição da palavra, cenário e ordem dos tipos.
 
 ### Histórico para a regra de variação
 
@@ -46,6 +47,7 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 28 | que som é esse (T13, tipo novo) | que som é esse | "QUE SOM É ESSE?", azul-turquesa, Tuti de mão no ouvido |
 | 32 | achar | verdade ou brincadeira | "CADÊ?" com lupa, amarela, Tuti procurando |
 | 33 | pergunta de duas opções (cestinha) | o que não combina | "ADIVINHA!" embaixo, vermelho-coral de bolinhas (sem raios, sem lupa), Tuti curiosa com o casco no queixo |
+| 34 | maior ou menor (ondas) | o que está faltando | "OLHA A ONDA!" em duas linhas, azul-marinho escuro com raio e chuva, Tuti de susto do lado direito |
 
 A ordem completa de cada um está no `banco-de-perguntas-usadas.md`.
 
@@ -91,6 +93,7 @@ Todas dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucv
 | 28 | `1XirwvVOddY2oNY1amw5SXQcDsf5J03at` | `1U-6BMjBAPCdqS169jVzzvl9jYMvdd_f-` |
 | 32 | `1dRpCvb4amxa_F7ggs9nlfAyyy2e0EyU-` | (sem Shorts) |
 | 33 | `1zAJQofvooYy2LAjDPhGFoEDr1d35Oirh` | (sem Shorts) |
+| 34 | `1qkwczKofv314FzVyEGILKsXZrqVaqEFG` | (sem Shorts) |
 
 Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no computador dele. Para renderizar um de novo, rodar o arquivo de montagem; a narração guardada garante o mesmo áudio.
 
@@ -113,7 +116,7 @@ As pastas 29, 30 e 31 do Drive são dos compilados e a 32 é do Zaqueu. O roteir
 5. **Natal no Verão:** se o arquivo enviado ao YouTube em 30/11 foi o de antes da correção, a cena da sombra mostra um guarda-chuva em vez da resposta certa. Só o dono consegue conferir.
 6. **Tipos novos:** T15 (cor e forma) no Vídeo 25, T18 (verdade ou brincadeira) no 26, T13 (que som é esse) no 28 e T19 (com o corpo, pedido pela estratégia de 09/12) no 32, um por vídeo. Nenhum foi medido ainda.
 9. **Da estratégia de 09/12, ainda por fazer:** o compilado bíblico da seção 6 (Daniel v2, Ovelhinha, Davi e Golias e Criação, nessa ordem de abertura e fecho, com barra única "história 2 de 4"; os três compilados já entregues têm outra composição) e as miniaturas novas de Daniel e os Leões, Reis Magos, Natal 4 e Natal 5 (cliques abaixo de 2%).
-10. **Zaqueu (32) e Cinco Pães (33):** o dono confirma as datas (sugeridas 14/12 e 15/12, 16h), sobe e programa. Sem Shorts, por causa da estratégia. A última fala do 33 chama o Zaqueu, que precisa estar público antes.
+10. **Zaqueu (32), Cinco Pães (33) e Tempestade (34):** o dono confirma as datas (sugeridas 14/12, 15/12 e 17/12, 16h; a última fala do 34 chama os Cinco Pães), sobe e programa. Sem Shorts, por causa da estratégia. A última fala do 33 chama o Zaqueu, que precisa estar público antes.
 8. **Sons do Vídeo 28:** os instrumentos e a musiquinha são sintetizados (`src/anim/sfx.js`). O Claude não ouve; o dono pediu que a bandinha tivesse todos os instrumentos e ficasse sincronizada, e a versão final foi refeita assim (todos em todas as batidas, trilha muda durante a musiquinha). Falta o dono confirmar pelo ouvido os sons no vídeo pronto.
 7. **"Testar e comparar" do Studio** está como "Não qualificada" no canal; por isso uma miniatura só por vídeo.
 

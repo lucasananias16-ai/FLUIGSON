@@ -1,0 +1,377 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v34_p1_pergunta": {
+      "texto": "O remo caiu na água! Cadê ele?",
+      "dur": 3.14,
+      "estilo": "animada"
+    },
+    "v34_p1_resposta": {
+      "texto": "Achou! Pertinho da pedra!",
+      "dur": 2.53,
+      "estilo": "animada"
+    },
+    "v34_p2_pergunta": {
+      "texto": "Quantos raios no céu? Conta comigo!",
+      "dur": 2.931,
+      "estilo": "animada"
+    },
+    "v34_p2_contagem": {
+      "texto": "Um... dois... três!",
+      "dur": 3.44,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.44
+        },
+        {
+          "ini": 1.24,
+          "fim": 1.97
+        },
+        {
+          "ini": 2.77,
+          "fim": 3.44
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p2_resposta": {
+      "texto": "Três raios! Cabrum!",
+      "dur": 1.955,
+      "estilo": "animada"
+    },
+    "v34_p3_pergunta": {
+      "texto": "Quem está dormindo no barco? O urso... Jesus... ou o gato?",
+      "dur": 6.84,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.57
+        },
+        {
+          "ini": 2.47,
+          "fim": 3.17
+        },
+        {
+          "ini": 4.17,
+          "fim": 4.94
+        },
+        {
+          "ini": 5.94,
+          "fim": 6.84
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p3_resposta": {
+      "texto": "Jesus! Dormindo bem tranquilo!",
+      "dur": 2.49,
+      "estilo": "animada"
+    },
+    "v34_p4_pergunta": {
+      "texto": "De quem é essa sombra na água? Da baleia... do polvo... ou da gaivota?",
+      "dur": 7.26,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.99
+        },
+        {
+          "ini": 2.89,
+          "fim": 3.71
+        },
+        {
+          "ini": 4.71,
+          "fim": 5.49
+        },
+        {
+          "ini": 6.49,
+          "fim": 7.26
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p4_resposta": {
+      "texto": "Do polvo! Olha quanto bracinho!",
+      "dur": 2.825,
+      "estilo": "animada"
+    },
+    "v34_p5_pergunta": {
+      "texto": "A chuva passou! O que falta no céu? O guarda-chuva... a pipa... ou o arco-íris?",
+      "dur": 9.07,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.24
+        },
+        {
+          "ini": 1.74,
+          "fim": 3.06
+        },
+        {
+          "ini": 3.96,
+          "fim": 5.13
+        },
+        {
+          "ini": 6.13,
+          "fim": 6.84
+        },
+        {
+          "ini": 7.84,
+          "fim": 9.07
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p5_resposta": {
+      "texto": "O arco-íris! Que céu mais lindo!",
+      "dur": 2.6,
+      "estilo": "animada"
+    },
+    "v34_p6_pergunta": {
+      "texto": "Olha a onda! Qual é a maior? A da esquerda... ou a da direita?",
+      "dur": 5.24,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.86
+        },
+        {
+          "ini": 2.56,
+          "fim": 3.54
+        },
+        {
+          "ini": 4.44,
+          "fim": 5.24
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p6_resposta": {
+      "texto": "A da direita! Que ondona!",
+      "dur": 2.45,
+      "estilo": "animada"
+    },
+    "v34_p8_pergunta": {
+      "texto": "Que fila engraçada! O que vem agora? A nuvem... o raio... ou a gota?",
+      "dur": 7.6,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.38
+        },
+        {
+          "ini": 1.88,
+          "fim": 2.87
+        },
+        {
+          "ini": 3.77,
+          "fim": 4.47
+        },
+        {
+          "ini": 5.47,
+          "fim": 6.09
+        },
+        {
+          "ini": 7.09,
+          "fim": 7.6
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p8_resposta": {
+      "texto": "A nuvem! Raio, nuvem, raio, nuvem!",
+      "dur": 3.32,
+      "estilo": "animada"
+    },
+    "v34_p9_pergunta": {
+      "texto": "O que não vai no barco? A vela... o remo... ou a bicicleta?",
+      "dur": 6.04,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.99
+        },
+        {
+          "ini": 1.89,
+          "fim": 2.61
+        },
+        {
+          "ini": 3.61,
+          "fim": 4.27
+        },
+        {
+          "ini": 5.27,
+          "fim": 6.04
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p9_resposta": {
+      "texto": "A bicicleta! Ha ha! Ela não sabe nadar!",
+      "dur": 3.69,
+      "estilo": "animada"
+    },
+    "v34_p11_pergunta": {
+      "texto": "Como o mar ficou quando Jesus falou? Bravo... calminho... ou congelado?",
+      "dur": 7.32,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.13
+        },
+        {
+          "ini": 3.03,
+          "fim": 3.68
+        },
+        {
+          "ini": 4.68,
+          "fim": 5.41
+        },
+        {
+          "ini": 6.41,
+          "fim": 7.32
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p11_resposta": {
+      "texto": "Calminho! Igual a um espelho!",
+      "dur": 2.52,
+      "estilo": "animada"
+    },
+    "v34_p12_mostrar": {
+      "texto": "Olhe bem o que tem no barco!",
+      "dur": 1.52,
+      "estilo": "animada"
+    },
+    "v34_p12_pergunta": {
+      "texto": "O vento levou um! Qual foi? O chapéu... a rede... ou o balde?",
+      "dur": 7.73,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.53
+        },
+        {
+          "ini": 2.03,
+          "fim": 2.53
+        },
+        {
+          "ini": 3.43,
+          "fim": 4.23
+        },
+        {
+          "ini": 5.23,
+          "fim": 5.93
+        },
+        {
+          "ini": 6.93,
+          "fim": 7.73
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p12_resposta": {
+      "texto": "O chapéu! Saiu voando!",
+      "dur": 2.293,
+      "estilo": "animada"
+    },
+    "v34_p13_pergunta": {
+      "texto": "Balança igual ao barco!",
+      "dur": 1.68,
+      "estilo": "animada"
+    },
+    "v34_p13_contagem": {
+      "texto": "Pra lá... pra cá... pra lá!",
+      "dur": 3.53,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.48
+        },
+        {
+          "ini": 1.48,
+          "fim": 2.05
+        },
+        {
+          "ini": 3.05,
+          "fim": 3.53
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p13_resposta": {
+      "texto": "Ufa! Que balanço! Ninguém caiu!",
+      "dur": 4.44,
+      "estilo": "animada"
+    },
+    "v34_p14_mostrar": {
+      "texto": "Olha quem apareceu depois da chuva, um de cada vez!",
+      "dur": 3.67,
+      "estilo": "animada"
+    },
+    "v34_p14_pergunta": {
+      "texto": "Quem chegou primeiro? O sol... a gaivota... ou o peixinho?",
+      "dur": 6.44,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.19
+        },
+        {
+          "ini": 2.09,
+          "fim": 2.71
+        },
+        {
+          "ini": 3.71,
+          "fim": 4.58
+        },
+        {
+          "ini": 5.58,
+          "fim": 6.44
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v34_p14_resposta": {
+      "texto": "A gaivota! Chegou voando baixinho!",
+      "dur": 3.08,
+      "estilo": "animada"
+    },
+    "v34_v2_gancho": {
+      "texto": "O barco balança! Segura firme!",
+      "dur": 2.52,
+      "estilo": "animada"
+    },
+    "v34_v2_vento": {
+      "texto": "O vento está soprando forte! Fuuu!",
+      "dur": 3.1,
+      "estilo": "animada"
+    },
+    "v34_v2_metade": {
+      "texto": "Os amigos chamaram: Jesus, acorda!",
+      "dur": 2.36,
+      "estilo": "animada"
+    },
+    "v34_v2_calma": {
+      "texto": "Jesus falou: calma! E o mar ficou quietinho.",
+      "dur": 3.67,
+      "estilo": "animada"
+    },
+    "v34_v2_ultimo": {
+      "texto": "Falta só um! Olha lá no céu!",
+      "dur": 2.82,
+      "estilo": "animada"
+    },
+    "v34_v2_encerramento": {
+      "texto": "Uhuu! O vento parou e o mar dormiu! Com Jesus no barco, não precisa ter medo. Agora vem dividir o lanche com o menino dos cinco pães!",
+      "dur": 9.949,
+      "estilo": "animada"
+    }
+  }
+}
