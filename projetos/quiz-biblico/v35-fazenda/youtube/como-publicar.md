@@ -5,7 +5,7 @@ Canal: **Quizzito** (@QuizzitoKids). Leva uns 10 minutos.
 ## Qual teste este vídeo faz (para o painel)
 
 - **Teste: vídeo de 8 desafios, mais curto, segundo vídeo** (estratégia de 09/12/2026; o primeiro foi o dos Cinco Pães). O indicador é a **duração média em segundos** (os de 5:30 ficam entre 0:51 e 1:29; meta acima de 1:30). Comparar segundos, não porcentagem.
-- Ficou com **DURACAO**.
+- Ficou com **3 min 09 s**.
 - **Cuidado na leitura:** este é educativo e o dos Cinco Pães é bíblico, e os bíblicos recebem mais distribuição. O mais justo é comparar este com os outros da playlist Aprendendo com a Tuti (Estações do Ano, Jogo da Memória) e o dos Pães com os bíblicos de 12 desafios.
 - O cronômetro é o normal (5 s nos desafios 1 e 2, 10 s nos outros). A barra de progresso conta de 1 a 8.
 
@@ -13,7 +13,7 @@ Canal: **Quizzito** (@QuizzitoKids). Leva uns 10 minutos.
 
 | Arquivo | Para quê |
 |---|---|
-| `v35_os_bichos_da_fazenda.mp4` | Vídeo final (DURACAO, 1080p) |
+| `v35_os_bichos_da_fazenda.mp4` | Vídeo final (3 min 09 s, 1080p) |
 | `youtube/v35_thumbnail.png` | Miniatura (1280 x 720). É **uma só**: não usar o "Testar e comparar" |
 | `youtube/v35_titulo_descricao_tags.txt` | Título, descrição com capítulos, tags e títulos de reserva |
 | `legendas/v35_os_bichos_da_fazenda.srt` | Legendas em português (com marcação de tempo) |

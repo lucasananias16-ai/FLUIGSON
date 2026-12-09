@@ -301,6 +301,14 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 34 Jesus Acalma a Tempestade | 10 | T11 quem chegou primeiro | Quem chegou primeiro? O sol... a gaivota... ou o peixinho? | Sol, **Gaivota**, Peixinho | A gaivota! Chegou voando baixinho! |
 | 34 Jesus Acalma a Tempestade | 11 | T03 3 opções | Como o mar ficou quando Jesus falou? Bravo... calminho... ou congelado? | Bravo, **Calminho**, Congelado | Calminho! Igual a um espelho! |
 | 34 Jesus Acalma a Tempestade | 12 | T05 o que falta | A chuva passou! O que falta no céu? O guarda-chuva... a pipa... ou o arco-íris? | Guarda-chuva, Pipa, **Arco-íris** | O arco-íris! Que céu mais lindo! |
+| 35 Bichos da Fazenda | 1 | T04 pela parte do bicho (2 opções) | Olha o rabinho! De quem é? Do porquinho... ou do cavalo? | **Porquinho**, Cavalo | Do porquinho! Oinc, oinc! |
+| 35 Bichos da Fazenda | 2 | T06 maior/menor | Quem é o maior? O da esquerda... ou o da direita? | (cena) | O da esquerda! Que cavalão! |
+| 35 Bichos da Fazenda | 3 | T03 3 opções | Quem dá o leite? O cachorro... a vaca... ou o pato? | Cachorro, **Vaca**, Pato | A vaca! Muuu! Que leite gostoso! |
+| 35 Bichos da Fazenda | 4 | T02 contar | Quantos ovos no ninho? Conta comigo! | (cena) | Quatro ovos! A galinha caprichou! |
+| 35 Bichos da Fazenda | 5 | T19 faça igual à Tuti | Bate as asas igual à galinha! | (cena) | Voou! Quase que você botou um ovo! |
+| 35 Bichos da Fazenda | 6 | T08 sequência | Que filinha! O que vem agora? O ovo... o pintinho... ou o porquinho? | Ovo, **Pintinho**, Porquinho | O pintinho! Ovo, pintinho, ovo, pintinho! |
+| 35 Bichos da Fazenda | 7 | T01 achar | O pintinho foi brincar de esconder! Cadê ele? | (cena) | Achou! Atrás do feno! Piu, piu! |
+| 35 Bichos da Fazenda | 8 | T18 verdade ou brincadeira | A vaca sabe voar! É verdade... ou é brincadeira? | Verdade, **Brincadeira** | Brincadeira! Ha ha! A vaca gosta é de pastar! |
 
 ## Falas de ligação
 
@@ -333,6 +341,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 32 Zaqueu na Árvore | *encerramento:* Uhuu! Jesus viu o Zaqueu lá no alto. E vê você também! Agora vem procurar a ovelhinha perdida! · *gancho:* Ele quer ver Jesus. Vem! · *agora:* Tem gente demais na frente! E agora? · *metade:* Jesus parou bem embaixo da árvore! · *ultimo:* Só falta um! Esse é pra rir! |
 | 33 Cinco Pães e Dois Peixinhos | *encerramento:* Uhuu! O menino dividiu, e Jesus fez dar pra todo mundo! Dividir é uma delícia! Agora vem achar o Zaqueu lá na árvore! · *gancho:* O menino vai dividir. Vem ver! · *ultimo:* Agora o último! Todo mundo comeu? |
 | 34 Jesus Acalma a Tempestade | *encerramento:* Uhuu! O vento parou e o mar dormiu! Com Jesus no barco, não precisa ter medo. Agora vem dividir o lanche com o menino dos cinco pães! · *gancho:* O barco balança! Segura firme! · *vento:* O vento está soprando forte! Fuuu! · *metade:* Os amigos chamaram: Jesus, acorda! · *calma:* Jesus falou: calma! E o mar ficou quietinho. · *ultimo:* Falta só um! Olha lá no céu! |
+| 35 Bichos da Fazenda | *encerramento:* Uhuu! Você conhece todos os bichos da fazenda! O porquinho, a vaca, o cavalo e a galinha. Agora vem ver as estações do ano! · *gancho:* A fazenda acordou. Vem ver os bichos! · *ultimo:* Chegou o último! Prepara a risada! |
 
 ## Fora do formato
 

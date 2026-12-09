@@ -1,6 +1,6 @@
 # Vídeo 35 · Aprendendo com a Tuti: os Bichos da Fazenda · Narrativa (Etapa 1)
 
-- **Série:** Aprendendo com a Tuti (educativo). **Publicação sugerida:** sábado, 19/12/2026, 16h (a confirmar). **8 desafios, cerca de 3 min e meio.**
+- **Série:** Aprendendo com a Tuti (educativo). **Publicação sugerida:** sábado, 19/12/2026, 16h (a confirmar). **8 desafios. Ficou com 3 min 09 s (o previsto era cerca de 3 min e meio).**
 - **Pasta no Drive:** `35. Educativo - Bichos da Fazenda`.
 - **Por que um educativo agora:** a estratégia de 09/12 pede um educativo ou de inglês por semana, para ter o que publicar em janeiro, quando o Natal acaba. Os últimos três vídeos foram bíblicos. Os educativos do canal retêm bem (30% a 46%), com pouca amostra; este aumenta a amostra.
 - **Por que a fazenda:** "animais da fazenda para crianças" é busca de pais e de escola o ano inteiro, e o canal ainda não tem nenhum vídeo sobre isso (o banco não tem vaca, porco, cavalo nem pintinho).
