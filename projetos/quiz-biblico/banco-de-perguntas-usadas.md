@@ -281,6 +281,14 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 32 Zaqueu na Árvore | 10 | T08 sequência | Olha a fila! O que vem agora? A moeda... o pão... ou o figo? | **Moeda**, Pão, Figo | A moeda! Pão, moeda, pão, moeda! |
 | 32 Zaqueu na Árvore | 11 | T03 3 opções | O que o Zaqueu fez com as moedas? Escondeu... dividiu com os amigos... ou jogou no rio? | Escondeu, **Dividiu**, Jogou no rio | Dividiu! Quem está feliz reparte! |
 | 32 Zaqueu na Árvore | 12 | T18 verdade ou brincadeira | Jesus foi na casa do Zaqueu, e ele ficou emburrado! É verdade... ou é brincadeira? | Verdade, **Brincadeira** | Brincadeira! Ele ficou foi feliz da vida! |
+| 33 Cinco Pães e Dois Peixinhos | 1 | T03 2 opções | Hum! O que tem na cestinha? O pão... ou a bola? | **Pão**, Bola | O pão! Que cheirinho bom! |
+| 33 Cinco Pães e Dois Peixinhos | 2 | T02 contar | Quantos pães o menino trouxe? Conta comigo! | (cena) | Cinco pães! E dois peixinhos! |
+| 33 Cinco Pães e Dois Peixinhos | 3 | T07 diferente | Um destes cestos é diferente! Qual é? | (cena) | O vazio! Cadê o pão dele? |
+| 33 Cinco Pães e Dois Peixinhos | 4 | T01 achar | Ih! Um peixinho pulou da cesta! Cadê ele? | (cena) | Achou! Atrás da pedra! Peixinho fujão! |
+| 33 Cinco Pães e Dois Peixinhos | 5 | T19 faça igual à Tuti | Jesus agradeceu pelo lanche. Bate palmas pra agradecer também! | (cena) | Obrigado! Agora tem pra todo mundo! |
+| 33 Cinco Pães e Dois Peixinhos | 6 | T10 cartas | As cartas trocaram de casa! Onde ele ficou? No um... no dois... ou no três? | Pão, Cesto, **Peixinho** | No número um! Peixinho esperto! |
+| 33 Cinco Pães e Dois Peixinhos | 7 | T03 3 opções | Quem dividiu o lanche com todo mundo? O rei... o menino... ou o pescador? | Rei, **Menino**, Pescador | O menino! Ele deu tudo o que tinha! |
+| 33 Cinco Pães e Dois Peixinhos | 8 | T09 intruso | O que não tinha no lanche do menino? O pão... a pizza... ou o peixe? | Pão, **Pizza**, Peixe | A pizza! Ha ha! Mas sobrou pão em doze cestos! |
 
 ## Falas de ligação
 
@@ -311,6 +319,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 27 Presentes de Natal | *encerramento:* Uhuu! Abrimos todos os presentes! O melhor presente é brincar junto com você. Feliz Natal! Um beijo da Tuti! · *gancho:* Tem mais presente pra abrir. Vem! · *caixas:* Quanta caixa! Vamos ver as maiores? · *metade:* Já abrimos metade! Tem mais surpresa! · *ultimo:* Falta um presente... e ele é meu! |
 | 28 Bandinha de Natal | *encerramento:* Uhuu! Você tem um ouvido de ouro! Agora a bandinha toca todinha. Feliz Natal com muita música! · *gancho:* Hoje tem bandinha de Natal. Vem tocar! · *mais:* Que bandinha animada! Tem mais som chegando! · *metade:* Metade da música já tocou! Não para! · *ultimo:* Abre bem o ouvido: é o último som! |
 | 32 Zaqueu na Árvore | *encerramento:* Uhuu! Jesus viu o Zaqueu lá no alto. E vê você também! Agora vem procurar a ovelhinha perdida! · *gancho:* Ele quer ver Jesus. Vem! · *agora:* Tem gente demais na frente! E agora? · *metade:* Jesus parou bem embaixo da árvore! · *ultimo:* Só falta um! Esse é pra rir! |
+| 33 Cinco Pães e Dois Peixinhos | *encerramento:* Uhuu! O menino dividiu, e Jesus fez dar pra todo mundo! Dividir é uma delícia! Agora vem achar o Zaqueu lá na árvore! · *gancho:* O menino vai dividir. Vem ver! · *ultimo:* Agora o último! Todo mundo comeu? |
 
 ## Fora do formato
 

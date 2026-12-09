@@ -1,6 +1,6 @@
 # Vídeo 33 · Quiz Bíblico: os Cinco Pães e os Dois Peixinhos · Narrativa (Etapa 1)
 
-- **Série:** Quiz Bíblico Infantil. **Publicação sugerida:** terça, 15/12/2026, 16h (a confirmar). **8 desafios, cerca de 4 minutos.**
+- **Série:** Quiz Bíblico Infantil. **Publicação sugerida:** terça, 15/12/2026, 16h (a confirmar). **8 desafios. Ficou com 3 min 25 s (o previsto era cerca de 4).**
 - **Pasta no Drive:** `33. Bíblico - Cinco Pães e Dois Peixinhos`.
 - **História (João 6):** muita gente foi ouvir Jesus e ficou com fome. Um menino tinha uma cestinha com cinco pães e dois peixinhos e quis dividir. Jesus agradeceu, repartiu, e deu para todo mundo comer. Ainda sobraram cestos cheios.
 - **Por que esta história:** está na lista das que os pais procuram (estratégia de 09/12), o herói é uma criança, e tem comida, contagem e surpresa. Depois do Zaqueu ("quem está feliz reparte"), é a continuação natural: dividir.

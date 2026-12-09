@@ -5,7 +5,7 @@ Canal: **Quizzito** (@QuizzitoKids). Leva uns 10 minutos.
 ## Qual teste este vídeo faz (para o painel)
 
 - **Teste: vídeo de 8 desafios, mais curto** (estratégia de 09/12/2026). O indicador é a **duração média em segundos** (os de 5:30 ficam entre 0:51 e 1:29; meta acima de 1:30). Comparar segundos, não porcentagem.
-- Ficou com **DURACAO**, um pouco abaixo dos 4 minutos previstos, porque o cronômetro e as falas são os de sempre e são só 8 desafios.
+- Ficou com **3 min 25 s**, um pouco abaixo dos 4 minutos previstos, porque o cronômetro e as falas são os de sempre e são só 8 desafios.
 - O cronômetro é o normal (5 s nos desafios 1 e 2, 10 s nos outros). O teste dos 7 s foi o do Zaqueu e não se mistura com este.
 - A barra de progresso conta de 1 a 8.
 - Comparar com: Zaqueu na Árvore, Bebê Moisés e Ovelhinha Perdida v2 (mesma playlist, 12 desafios).
@@ -14,7 +14,7 @@ Canal: **Quizzito** (@QuizzitoKids). Leva uns 10 minutos.
 
 | Arquivo | Para quê |
 |---|---|
-| `v33_os_cinco_paes_e_os_dois_peixinhos.mp4` | Vídeo final (DURACAO, 1080p) |
+| `v33_os_cinco_paes_e_os_dois_peixinhos.mp4` | Vídeo final (3 min 25 s, 1080p) |
 | `youtube/v33_thumbnail.png` | Miniatura (1280 x 720). É **uma só**: não usar o "Testar e comparar" |
 | `youtube/v33_titulo_descricao_tags.txt` | Título, descrição com capítulos, tags e títulos de reserva |
 | `legendas/v33_os_cinco_paes_e_os_dois_peixinhos.srt` | Legendas em português (com marcação de tempo) |

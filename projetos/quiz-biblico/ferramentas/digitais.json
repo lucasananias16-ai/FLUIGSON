@@ -632,5 +632,18 @@
   "ultimo": "bba098af2bcf75aefdc3fc2a1f6e9b058d5ea585",
   "d12": "0b7d8d18d96bed067299af6fc7868c6c730e0246",
   "encerramento": "f8c5809d46ee2b532892b743fe8c68ed91696b3b"
+ },
+ "v33/video.js": {
+  "d1": "97c1eb3b3f4814fe6b736cfd760f0a47deef34fb",
+  "gancho": "6c11c3a0c53e53fc5a2869eb0226ddc1c73ef813",
+  "d2": "a03aae1d95a7ba86645bb56217ff73f428301d67",
+  "d3": "934c66888f779648600951bf583bc470785be58c",
+  "d4": "9d44393ef017ae432bc14bc9dfc2531b8739856f",
+  "d5": "43960f615ea37fb7b01e1ddec83dd37965e266ba",
+  "d6": "4ff233cd6f792fdb0d983c3bc3711b7bc347cf02",
+  "d7": "4864c70bbbce791ba797bc5ac4bc8c4e761424d4",
+  "ultimo": "fb8898c78b5bf0cc403c0697f0a6535b76d5e79f",
+  "d8": "7ea9e0ae839958c8b696e964253ec9ece093df99",
+  "encerramento": "e3f24b825cebface73a425ddf3dd766b4a0a7d16"
  }
 }
