@@ -297,6 +297,10 @@ Segundo vídeo do teste do cronômetro de 7 s. Dois recursos novos, só neste v�
 
 Educativo, segundo vídeo de 8 desafios. Abre em "de quem é o rabinho?": é a cena `criarQuem` com a porta do celeiro no lugar da cestinha (a porta sobe e o porquinho aparece; o rabinho, `rabo`, abana para fora da fresta). O desafio com o corpo é bater as asas (`criarCorpo`: as asas da galinha são dois grupos à parte, `asaE` e `asaD`, que giram a cada "có", e os braços da Tuti acompanham). A comparação tem o grande à esquerda (cavalo e pintinho). Termina no "verdade ou brincadeira", com a vaca de asinhas no balão. Os barulhos dos bichos são falados pela Tuti, sem efeito de som. Arte nova em `src/art/fazenda.js`. Lição da produção: o rabinho enrolado para cima parecia um número 9; ficou certo deitado, com a voltinha no meio. Sem Shorts.
 
+### Vídeo 36 — Quiz Bíblico: José e a Túnica Colorida
+
+Vídeo de base (12 desafios, 10 s), para comparar com os testes. Abre contando cores (`criarContar`, já na tela no quadro 0): a túnica é branca e cada faixa é um grupo (`p1` a `p5`) que ganha opacidade quando é contada; os números aparecem ao lado, cada um da cor da sua faixa. Dois cenários, com a mesma chave do Vídeo 34 (`roteiro.calmo`): a casa do José (`fundoNeve`) e o Egito (`fundoCalmo`). O desafio com o corpo é levantar o saco de trigo (`criarCorpo`). Traz de volta o "qual é a diferente?" e as cartas (do Vídeo 33) e a comparação com a resposta no menor (do Vídeo 32, com o grande à esquerda). Arte nova em `src/art/jose.js`; a túnica colorida do boneco é feita com faixas recortadas no formato da roupa (`faixasRoupa`). Sem Shorts.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

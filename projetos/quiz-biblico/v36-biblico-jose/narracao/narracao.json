@@ -1,0 +1,362 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v36_p1_pergunta": {
+      "texto": "Chegamos no Egito! Cadê o José?",
+      "dur": 2.95,
+      "estilo": "animada"
+    },
+    "v36_p1_resposta": {
+      "texto": "Achou! Atrás da palmeira!",
+      "dur": 2.46,
+      "estilo": "animada"
+    },
+    "v36_p2_pergunta": {
+      "texto": "Quantas cores na túnica? Conta comigo!",
+      "dur": 2.66,
+      "estilo": "animada"
+    },
+    "v36_p2_contagem": {
+      "texto": "Um... dois... três... quatro... cinco!",
+      "dur": 5.17,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.36
+        },
+        {
+          "ini": 0.96,
+          "fim": 1.61
+        },
+        {
+          "ini": 2.21,
+          "fim": 2.76
+        },
+        {
+          "ini": 3.36,
+          "fim": 3.95
+        },
+        {
+          "ini": 4.55,
+          "fim": 5.17
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p2_resposta": {
+      "texto": "Cinco cores! Que túnica linda!",
+      "dur": 2.48,
+      "estilo": "animada"
+    },
+    "v36_p3_pergunta": {
+      "texto": "Quem deu a túnica pro José? O rei... o papai... ou o pescador?",
+      "dur": 6.39,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.61
+        },
+        {
+          "ini": 2.51,
+          "fim": 3.01
+        },
+        {
+          "ini": 4.01,
+          "fim": 4.57
+        },
+        {
+          "ini": 5.57,
+          "fim": 6.39
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p3_resposta": {
+      "texto": "O papai! Ele amava muito o José!",
+      "dur": 3.1,
+      "estilo": "animada"
+    },
+    "v36_p4_pergunta": {
+      "texto": "De quem é essa sombra? Do rei... do camelo... ou do papai?",
+      "dur": 6.5,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.36
+        },
+        {
+          "ini": 2.26,
+          "fim": 2.88
+        },
+        {
+          "ini": 3.88,
+          "fim": 4.68
+        },
+        {
+          "ini": 5.68,
+          "fim": 6.5
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p4_resposta": {
+      "texto": "Do papai! A família ficou juntinha de novo!",
+      "dur": 3.19,
+      "estilo": "animada"
+    },
+    "v36_p6_pergunta": {
+      "texto": "Qual saco de trigo é o menor? O da esquerda... ou o da direita?",
+      "dur": 5.39,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.75
+        },
+        {
+          "ini": 2.65,
+          "fim": 3.59
+        },
+        {
+          "ini": 4.59,
+          "fim": 5.39
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p6_resposta": {
+      "texto": "O da direita! Um saquinho!",
+      "dur": 2.66,
+      "estilo": "animada"
+    },
+    "v36_p7_pergunta": {
+      "texto": "Uma destas túnicas é diferente! Qual é?",
+      "dur": 3.36,
+      "estilo": "animada"
+    },
+    "v36_p7_resposta": {
+      "texto": "A colorida! É a do José!",
+      "dur": 2.3,
+      "estilo": "animada"
+    },
+    "v36_p8_pergunta": {
+      "texto": "O José sonhou! O que vem agora? O trigo... a estrela... ou a lua?",
+      "dur": 8.2,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.27
+        },
+        {
+          "ini": 1.77,
+          "fim": 3
+        },
+        {
+          "ini": 3.9,
+          "fim": 4.64
+        },
+        {
+          "ini": 5.64,
+          "fim": 6.49
+        },
+        {
+          "ini": 7.49,
+          "fim": 8.2
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p8_resposta": {
+      "texto": "A estrela! Trigo, estrela, trigo, estrela!",
+      "dur": 3.54,
+      "estilo": "animada"
+    },
+    "v36_p9_pergunta": {
+      "texto": "O que não tem no deserto? A pirâmide... o camelo... ou o pinguim?",
+      "dur": 6.91,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.44
+        },
+        {
+          "ini": 2.34,
+          "fim": 3.24
+        },
+        {
+          "ini": 4.24,
+          "fim": 5.11
+        },
+        {
+          "ini": 6.11,
+          "fim": 6.91
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p9_resposta": {
+      "texto": "O pinguim! Ha ha! Ele ia derreter de calor!",
+      "dur": 3.51,
+      "estilo": "animada"
+    },
+    "v36_p10_mostrar": {
+      "texto": "Olhe bem onde está o saco de trigo.",
+      "dur": 2.18,
+      "estilo": "animada"
+    },
+    "v36_p10_pergunta": {
+      "texto": "As cartas fizeram uma dança! Onde ele ficou? No um... no dois... ou no três?",
+      "dur": 7.96,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.77
+        },
+        {
+          "ini": 2.27,
+          "fim": 3.18
+        },
+        {
+          "ini": 3.98,
+          "fim": 4.51
+        },
+        {
+          "ini": 5.41,
+          "fim": 6.25
+        },
+        {
+          "ini": 7.15,
+          "fim": 7.96
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p10_resposta": {
+      "texto": "No número três! Olho de águia!",
+      "dur": 2.57,
+      "estilo": "animada"
+    },
+    "v36_p11_pergunta": {
+      "texto": "Os irmãos chegaram com fome! O que o José deu pra eles? Pedras... trigo... ou sapatos?",
+      "dur": 9.36,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.96
+        },
+        {
+          "ini": 2.46,
+          "fim": 4.16
+        },
+        {
+          "ini": 5.06,
+          "fim": 5.78
+        },
+        {
+          "ini": 6.78,
+          "fim": 7.3
+        },
+        {
+          "ini": 8.3,
+          "fim": 9.36
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p11_resposta": {
+      "texto": "Trigo! E um abraço bem apertado!",
+      "dur": 3.04,
+      "estilo": "animada"
+    },
+    "v36_p13_pergunta": {
+      "texto": "Ajuda o José! Levanta o saco de trigo bem alto!",
+      "dur": 3.35,
+      "estilo": "animada"
+    },
+    "v36_p13_contagem": {
+      "texto": "Um... dois... três!",
+      "dur": 3.68,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.41
+        },
+        {
+          "ini": 1.41,
+          "fim": 2.13
+        },
+        {
+          "ini": 3.13,
+          "fim": 3.68
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p13_resposta": {
+      "texto": "Ufa! Que força! Tá guardado!",
+      "dur": 3.5,
+      "estilo": "animada"
+    },
+    "v36_p14_mostrar": {
+      "texto": "Olha quem vem chegando no Egito, um de cada vez!",
+      "dur": 3.19,
+      "estilo": "animada"
+    },
+    "v36_p14_pergunta": {
+      "texto": "Quem chegou primeiro? O camelo... o burrinho... ou o irmão?",
+      "dur": 6.37,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.19
+        },
+        {
+          "ini": 2.09,
+          "fim": 2.95
+        },
+        {
+          "ini": 3.95,
+          "fim": 4.66
+        },
+        {
+          "ini": 5.66,
+          "fim": 6.37
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v36_p14_resposta": {
+      "texto": "O burrinho! Devagar e sempre!",
+      "dur": 2.26,
+      "estilo": "animada"
+    },
+    "v36_v2_gancho": {
+      "texto": "É a túnica nova do José. Vem ver!",
+      "dur": 2.85,
+      "estilo": "animada"
+    },
+    "v36_v2_viagem": {
+      "texto": "O José foi parar bem longe. Lá no Egito!",
+      "dur": 3.43,
+      "estilo": "animada"
+    },
+    "v36_v2_metade": {
+      "texto": "O José guardou trigo pra todo mundo comer!",
+      "dur": 2.73,
+      "estilo": "animada"
+    },
+    "v36_v2_ultimo": {
+      "texto": "Falta só um! Tem mais alguém chegando...",
+      "dur": 2.687,
+      "estilo": "animada"
+    },
+    "v36_v2_encerramento": {
+      "texto": "Uhuu! O José perdoou os irmãos e abraçou o papai! Perdoar deixa o coração leve. Agora vem ver Jesus acalmar a tempestade!",
+      "dur": 9.58,
+      "estilo": "animada"
+    }
+  }
+}
