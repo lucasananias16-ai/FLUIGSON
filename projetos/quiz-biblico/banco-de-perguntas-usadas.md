@@ -321,6 +321,18 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 36 José e a Túnica Colorida | 10 | T06 maior/menor | Qual saco de trigo é o menor? O da esquerda... ou o da direita? | (cena) | O da direita! Um saquinho! |
 | 36 José e a Túnica Colorida | 11 | T03 3 opções | Os irmãos chegaram com fome! O que o José deu pra eles? Pedras... trigo... ou sapatos? | Pedras, **Trigo**, Sapatos | Trigo! E um abraço bem apertado! |
 | 36 José e a Túnica Colorida | 12 | T04 sombra | De quem é essa sombra? Do rei... do camelo... ou do papai? | Rei, Camelo, **Papai** | Do papai! A família ficou juntinha de novo! |
+| 37 Bom Samaritano | 1 | T05 o que falta (2 opções) | Ai, ai! O joelho dele dói! O que falta? O curativo... ou o chapéu? | **Curativo**, Chapéu | O curativo! Já, já passa! |
+| 37 Bom Samaritano | 2 | T06 maior/menor | Ele tropeçou numa pedra! Qual é a maior? A da esquerda... ou a da direita? | (cena) | A da direita! Que pedrona! |
+| 37 Bom Samaritano | 3 | T11 quem chegou primeiro | Quem passou primeiro? O de chapéu... o burrinho... ou o de capa? | **O de chapéu**, Burrinho, O de capa | O de chapéu! E ele nem parou... |
+| 37 Bom Samaritano | 4 | T03 3 opções | Quem parou pra ajudar? O rei... o moço do burrinho... ou o gato? | Rei, **Moço do burrinho**, Gato | O moço do burrinho! Ele tem bom coração! |
+| 37 Bom Samaritano | 5 | T09 intruso | O que não cuida do dodói? O curativo... a água... ou o tambor? | Curativo, Água, **Tambor** | O tambor! Ha ha! Ele só faz barulho! |
+| 37 Bom Samaritano | 6 | T04 sombra | De quem é essa sombra na estrada? Do camelo... do burrinho... ou da galinha? | Camelo, **Burrinho**, Galinha | Do burrinho! Olha as orelhonas! |
+| 37 Bom Samaritano | 7 | T19 faça igual à Tuti | Ajuda a cuidar! Assopra o dodói bem devagar! | (cena) | Passou! Seu sopro é mágico! |
+| 37 Bom Samaritano | 8 | T01 achar | O burrinho foi comer capim! Cadê ele? | (cena) | Achou! Atrás da árvore! Burrinho comilão! |
+| 37 Bom Samaritano | 9 | T12 quem sumiu | Sumiu um! Qual foi? O curativo... a garrafa... ou o cobertor? | Curativo, Garrafa, **Cobertor** | O cobertor! Já está cobrindo o moço! |
+| 37 Bom Samaritano | 10 | T02 contar | Chegaram na pousada! Quantas estrelas no céu? Conta comigo! | (cena) | Seis estrelas! Boa noite, moço! |
+| 37 Bom Samaritano | 11 | T03 3 opções | O que Jesus pediu pra gente fazer? Correr... ajudar... ou dormir? | Correr, **Ajudar**, Dormir | Ajudar! Igual ao moço do burrinho! |
+| 37 Bom Samaritano | 12 | T10 cartas | As cartas deram um pulo! Onde ele ficou? No um... no dois... ou no três? | **Coração**, Pedra, Chapéu | No número dois! Coração de ouro! |
 
 ## Falas de ligação
 
@@ -355,6 +367,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 34 Jesus Acalma a Tempestade | *encerramento:* Uhuu! O vento parou e o mar dormiu! Com Jesus no barco, não precisa ter medo. Agora vem dividir o lanche com o menino dos cinco pães! · *gancho:* O barco balança! Segura firme! · *vento:* O vento está soprando forte! Fuuu! · *metade:* Os amigos chamaram: Jesus, acorda! · *calma:* Jesus falou: calma! E o mar ficou quietinho. · *ultimo:* Falta só um! Olha lá no céu! |
 | 35 Bichos da Fazenda | *encerramento:* Uhuu! Você conhece todos os bichos da fazenda! O porquinho, a vaca, o cavalo e a galinha. Agora vem ver as estações do ano! · *gancho:* A fazenda acordou. Vem ver os bichos! · *ultimo:* Chegou o último! Prepara a risada! |
 | 36 José e a Túnica Colorida | *encerramento:* Uhuu! O José perdoou os irmãos e abraçou o papai! Perdoar deixa o coração leve. Agora vem ver Jesus acalmar a tempestade! · *gancho:* É a túnica nova do José. Vem ver! · *viagem:* O José foi parar bem longe. Lá no Egito! · *metade:* O José guardou trigo pra todo mundo comer! · *ultimo:* Falta só um! Tem mais alguém chegando... |
+| 37 Bom Samaritano | *encerramento:* Uhuu! Ele parou, cuidou e levou pra descansar! Quem ajuda tem um coração bonito. Agora vem contar as cores da túnica do José! · *gancho:* Mas quem vai cuidar dele? Vem ver! · *parou:* Ele parou, desceu e foi cuidar! · *metade:* Ele pôs o moço no burrinho. Upa! · *ultimo:* Agora o último! Guarda no coração! |
 
 ## Fora do formato
 
