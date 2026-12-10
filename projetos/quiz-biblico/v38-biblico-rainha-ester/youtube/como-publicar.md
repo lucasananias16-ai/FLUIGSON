@@ -11,7 +11,7 @@ Canal: **Quizzito** (@QuizzitoKids). Leva uns 10 minutos.
 
 | Arquivo | Para quê |
 |---|---|
-| `v38_a_rainha_ester.mp4` | Vídeo final (DURACAO, 1080p) |
+| `v38_a_rainha_ester.mp4` | Vídeo final (5 min 18 s, 1080p) |
 | `youtube/v38_thumbnail.png` | Miniatura (1280 x 720). É **uma só**: não usar o "Testar e comparar" |
 | `youtube/v38_titulo_descricao_tags.txt` | Título, descrição com capítulos, tags e títulos de reserva |
 | `legendas/v38_a_rainha_ester.srt` | Legendas em português (com marcação de tempo) |

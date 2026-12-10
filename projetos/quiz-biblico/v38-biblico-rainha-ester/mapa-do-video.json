@@ -1,0 +1,100 @@
+{
+  "duracao": 317.7,
+  "cenas": [
+    {
+      "cena": "d1",
+      "inicio": 0,
+      "duracao": 15.267
+    },
+    {
+      "cena": "gancho",
+      "inicio": 15.267,
+      "duracao": 4.167
+    },
+    {
+      "cena": "d2",
+      "inicio": 19.433,
+      "duracao": 14.9
+    },
+    {
+      "cena": "d3",
+      "inicio": 34.333,
+      "duracao": 21
+    },
+    {
+      "cena": "d4",
+      "inicio": 55.333,
+      "duracao": 24.7
+    },
+    {
+      "cena": "perigo",
+      "inicio": 80.033,
+      "duracao": 4.067
+    },
+    {
+      "cena": "d5a",
+      "inicio": 84.1,
+      "duracao": 7.433
+    },
+    {
+      "cena": "d5",
+      "inicio": 91.533,
+      "duracao": 25.6
+    },
+    {
+      "cena": "d6",
+      "inicio": 117.133,
+      "duracao": 15.5
+    },
+    {
+      "cena": "metade",
+      "inicio": 132.633,
+      "duracao": 4.133
+    },
+    {
+      "cena": "d7",
+      "inicio": 136.767,
+      "duracao": 22
+    },
+    {
+      "cena": "d8",
+      "inicio": 158.767,
+      "duracao": 22.7
+    },
+    {
+      "cena": "d9",
+      "inicio": 181.467,
+      "duracao": 26.367
+    },
+    {
+      "cena": "d10a",
+      "inicio": 207.833,
+      "duracao": 9.433
+    },
+    {
+      "cena": "d10",
+      "inicio": 217.267,
+      "duracao": 24.4
+    },
+    {
+      "cena": "d11",
+      "inicio": 241.667,
+      "duracao": 26.067
+    },
+    {
+      "cena": "ultimo",
+      "inicio": 267.733,
+      "duracao": 3.467
+    },
+    {
+      "cena": "d12",
+      "inicio": 271.2,
+      "duracao": 23.267
+    },
+    {
+      "cena": "encerramento",
+      "inicio": 294.467,
+      "duracao": 23.233
+    }
+  ]
+}

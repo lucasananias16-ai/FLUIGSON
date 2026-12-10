@@ -721,5 +721,26 @@
   "ultimo": "55ef0ffa978ad1b55808a0ff06d53f060a8cf5cd",
   "d12": "c5a37af9a135f9677cb1a8eb9b79e6c2b9017855",
   "encerramento": "4a017a260ffee540f19520b0c784d71bed4990be"
+ },
+ "v38/video.js": {
+  "d1": "cfda679e600ef9112217bdd8bf2462c2bef671db",
+  "gancho": "90d7eb8be98d070c77e6cd566190a093df97dddd",
+  "d2": "34c2ee6502abba90a894acafbf94acb3ffa3a545",
+  "d3": "ff35e9ee96896419008d77348ff467d3c9eab74c",
+  "d4": "02af0860edc8f05132b38f25a8f52d184bab456c",
+  "perigo": "0a185f8dc2adfcea84cf0a3772b9fa01ad2a05a1",
+  "d5a": "be0fb20c0a8b6d72e5025dc24297fca7b757f4cd",
+  "d5": "06deec4d38f9704774e21c1d72baaf22913c1236",
+  "d6": "f2e3bfd4c4f74925a04290fad3dbc39b3e135929",
+  "metade": "63dba56f5f1abac037258b1014024ce93543077d",
+  "d7": "b2ecd07056c8a174f99eedad7c5642086dd98e7e",
+  "d8": "617ffcee55d0f710911a4a4d9665556d33aedcdb",
+  "d9": "296b498ab24832e50c43f4eebe94e074ce282d5b",
+  "d10a": "21124b2620f2674fc6f1964ea02d03ba6dff04c7",
+  "d10": "f4c30d2864ec6c6f34b040c2222bf20553c4159c",
+  "d11": "202e7da210b9bef46432db7d51ac36a9033366fc",
+  "ultimo": "02783de04885b9405a772be13cf49f212a9bf0ff",
+  "d12": "d3b09470b9a8e97a8e9b9109b2ae8f4bc1ecff9d",
+  "encerramento": "32b8795028c0c035a1680dbaf0eb0be851b16317"
  }
 }
