@@ -1,0 +1,381 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v37_p1_pergunta": {
+      "texto": "O burrinho foi comer capim! Cadê ele?",
+      "dur": 3.35,
+      "estilo": "animada"
+    },
+    "v37_p1_resposta": {
+      "texto": "Achou! Atrás da árvore! Burrinho comilão!",
+      "dur": 4.63,
+      "estilo": "animada"
+    },
+    "v37_p2_pergunta": {
+      "texto": "Chegaram na pousada! Quantas estrelas no céu? Conta comigo!",
+      "dur": 5.17,
+      "estilo": "animada"
+    },
+    "v37_p2_contagem": {
+      "texto": "Um... dois... três... quatro... cinco... seis!",
+      "dur": 7.4,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.37
+        },
+        {
+          "ini": 1.07,
+          "fim": 1.77
+        },
+        {
+          "ini": 2.47,
+          "fim": 3.22
+        },
+        {
+          "ini": 3.92,
+          "fim": 4.58
+        },
+        {
+          "ini": 5.28,
+          "fim": 5.98
+        },
+        {
+          "ini": 6.68,
+          "fim": 7.4
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p2_resposta": {
+      "texto": "Seis estrelas! Boa noite, moço!",
+      "dur": 3,
+      "estilo": "animada"
+    },
+    "v37_p3_pergunta": {
+      "texto": "Quem parou pra ajudar? O rei... o moço do burrinho... ou o gato?",
+      "dur": 6.45,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.24
+        },
+        {
+          "ini": 2.14,
+          "fim": 2.69
+        },
+        {
+          "ini": 3.69,
+          "fim": 4.88
+        },
+        {
+          "ini": 5.88,
+          "fim": 6.45
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p3_resposta": {
+      "texto": "O moço do burrinho! Ele tem bom coração!",
+      "dur": 3.2,
+      "estilo": "animada"
+    },
+    "v37_p4_pergunta": {
+      "texto": "De quem é essa sombra na estrada? Do camelo... do burrinho... ou da galinha?",
+      "dur": 7.52,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.05
+        },
+        {
+          "ini": 2.95,
+          "fim": 3.82
+        },
+        {
+          "ini": 4.82,
+          "fim": 5.63
+        },
+        {
+          "ini": 6.63,
+          "fim": 7.52
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p4_resposta": {
+      "texto": "Do burrinho! Olha as orelhonas!",
+      "dur": 2.75,
+      "estilo": "animada"
+    },
+    "v37_p6_pergunta": {
+      "texto": "Ele tropeçou numa pedra! Qual é a maior? A da esquerda... ou a da direita?",
+      "dur": 6.29,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.91
+        },
+        {
+          "ini": 3.61,
+          "fim": 4.59
+        },
+        {
+          "ini": 5.49,
+          "fim": 6.29
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p6_resposta": {
+      "texto": "A da direita! Que pedrona!",
+      "dur": 2.661,
+      "estilo": "animada"
+    },
+    "v37_p9_pergunta": {
+      "texto": "O que não cuida do dodói? O curativo... a água... ou o tambor?",
+      "dur": 6.85,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.52
+        },
+        {
+          "ini": 2.42,
+          "fim": 3.46
+        },
+        {
+          "ini": 4.46,
+          "fim": 5.12
+        },
+        {
+          "ini": 6.12,
+          "fim": 6.85
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p9_resposta": {
+      "texto": "O tambor! Ha ha! Ele só faz barulho!",
+      "dur": 3.91,
+      "estilo": "animada"
+    },
+    "v37_p10_mostrar": {
+      "texto": "Olhe bem onde está o coração.",
+      "dur": 1.92,
+      "estilo": "animada"
+    },
+    "v37_p10_pergunta": {
+      "texto": "As cartas deram um pulo! Onde ele ficou? No um... no dois... ou no três?",
+      "dur": 8.07,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.84
+        },
+        {
+          "ini": 2.34,
+          "fim": 3.24
+        },
+        {
+          "ini": 4.04,
+          "fim": 4.66
+        },
+        {
+          "ini": 5.56,
+          "fim": 6.33
+        },
+        {
+          "ini": 7.23,
+          "fim": 8.07
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p10_resposta": {
+      "texto": "No número dois! Coração de ouro!",
+      "dur": 2.68,
+      "estilo": "animada"
+    },
+    "v37_p11_pergunta": {
+      "texto": "O que Jesus pediu pra gente fazer? Correr... ajudar... ou dormir?",
+      "dur": 6.74,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.92
+        },
+        {
+          "ini": 2.82,
+          "fim": 3.39
+        },
+        {
+          "ini": 4.39,
+          "fim": 5.07
+        },
+        {
+          "ini": 6.07,
+          "fim": 6.74
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p11_resposta": {
+      "texto": "Ajudar! Igual ao moço do burrinho!",
+      "dur": 2.53,
+      "estilo": "animada"
+    },
+    "v37_p12_mostrar": {
+      "texto": "Olhe bem o que ele levou pra cuidar!",
+      "dur": 1.74,
+      "estilo": "animada"
+    },
+    "v37_p12_pergunta": {
+      "texto": "Sumiu um! Qual foi? O curativo... a garrafa... ou o cobertor?",
+      "dur": 7.46,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.77
+        },
+        {
+          "ini": 1.27,
+          "fim": 2
+        },
+        {
+          "ini": 2.9,
+          "fim": 3.84
+        },
+        {
+          "ini": 4.84,
+          "fim": 5.64
+        },
+        {
+          "ini": 6.64,
+          "fim": 7.46
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p12_resposta": {
+      "texto": "O cobertor! Já está cobrindo o moço!",
+      "dur": 3,
+      "estilo": "animada"
+    },
+    "v37_p13_pergunta": {
+      "texto": "Ajuda a cuidar! Assopra o dodói bem devagar!",
+      "dur": 3.25,
+      "estilo": "animada"
+    },
+    "v37_p13_contagem": {
+      "texto": "Fuu... fuu... fuu!",
+      "dur": 3.459,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.52
+        },
+        {
+          "ini": 1.52,
+          "fim": 2.02
+        },
+        {
+          "ini": 3.02,
+          "fim": 3.459
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p13_resposta": {
+      "texto": "Passou! Seu sopro é mágico!",
+      "dur": 2.153,
+      "estilo": "animada"
+    },
+    "v37_p14_mostrar": {
+      "texto": "Olha quem passa pela estrada, um de cada vez!",
+      "dur": 2.79,
+      "estilo": "animada"
+    },
+    "v37_p14_pergunta": {
+      "texto": "Quem passou primeiro? O de chapéu... o burrinho... ou o de capa?",
+      "dur": 6.33,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.18
+        },
+        {
+          "ini": 2.08,
+          "fim": 2.91
+        },
+        {
+          "ini": 3.91,
+          "fim": 4.65
+        },
+        {
+          "ini": 5.65,
+          "fim": 6.33
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p14_resposta": {
+      "texto": "O de chapéu! E ele nem parou...",
+      "dur": 2.74,
+      "estilo": "animada"
+    },
+    "v37_p15_pergunta": {
+      "texto": "Ai, ai! O joelho dele dói! O que falta? O curativo... ou o chapéu?",
+      "dur": 5.38,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.59
+        },
+        {
+          "ini": 3.09,
+          "fim": 3.91
+        },
+        {
+          "ini": 4.51,
+          "fim": 5.38
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v37_p15_resposta": {
+      "texto": "O curativo! Já, já passa!",
+      "dur": 2.58,
+      "estilo": "animada"
+    },
+    "v37_v2_gancho": {
+      "texto": "Mas quem vai cuidar dele? Vem ver!",
+      "dur": 2.74,
+      "estilo": "animada"
+    },
+    "v37_v2_parou": {
+      "texto": "Ele parou, desceu e foi cuidar!",
+      "dur": 2.43,
+      "estilo": "animada"
+    },
+    "v37_v2_metade": {
+      "texto": "Ele pôs o moço no burrinho. Upa!",
+      "dur": 2.48,
+      "estilo": "animada"
+    },
+    "v37_v2_ultimo": {
+      "texto": "Agora o último! Guarda no coração!",
+      "dur": 3.01,
+      "estilo": "animada"
+    },
+    "v37_v2_encerramento": {
+      "texto": "Uhuu! Ele parou, cuidou e levou pra descansar! Quem ajuda tem um coração bonito. Agora vem contar as cores da túnica do José!",
+      "dur": 10.71,
+      "estilo": "animada"
+    }
+  }
+}

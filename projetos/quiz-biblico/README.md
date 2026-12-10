@@ -301,6 +301,10 @@ Educativo, segundo vídeo de 8 desafios. Abre em "de quem é o rabinho?": é a c
 
 Vídeo de base (12 desafios, 10 s), para comparar com os testes. Abre contando cores (`criarContar`, já na tela no quadro 0): a túnica é branca e cada faixa é um grupo (`p1` a `p5`) que ganha opacidade quando é contada; os números aparecem ao lado, cada um da cor da sua faixa. Dois cenários, com a mesma chave do Vídeo 34 (`roteiro.calmo`): a casa do José (`fundoNeve`) e o Egito (`fundoCalmo`). O desafio com o corpo é levantar o saco de trigo (`criarCorpo`). Traz de volta o "qual é a diferente?" e as cartas (do Vídeo 33) e a comparação com a resposta no menor (do Vídeo 32, com o grande à esquerda). Arte nova em `src/art/jose.js`; a túnica colorida do boneco é feita com faixas recortadas no formato da roupa (`faixasRoupa`). Sem Shorts.
 
+### Vídeo 37 — Quiz Bíblico: o Bom Samaritano
+
+Formato de base, como o José. Abre em "o que falta no joelho?" (`criarQuem`, a cena de duas opções em balões): o dodói (`dodoi`) pisca no joelho do moço, o curativo (`cestoB`) cai na resposta e o moço triste (`mocoT`) dá lugar ao feliz (`mocoF`). O desafio com o corpo é assoprar (`criarCorpo`): a cada "fuu" um ventinho sai da Tuti até o joelho e o dodói perde um terço da força. Dois cenários pela chave `roteiro.calmo`: a estrada, de dia, e a pousada, de tardinha; o contar das estrelas é de noite. Arte nova em `src/art/samaritano.js`. Lições da produção: sobrancelha `seria` deixa o boneco bravo, não triste (o choro é feito com a boquinha para baixo e lágrimas); e nada de árvore na faixa da esquerda do cenário, porque fica atrás da cabeça da Tuti. Sem Shorts.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

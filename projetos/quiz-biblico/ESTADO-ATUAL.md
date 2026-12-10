@@ -1,6 +1,6 @@
 # Estado atual do projeto
 
-Atualizado em 09/12/2026, depois dos Vídeos 32 (Zaqueu na Árvore), 33 (Cinco Pães e Dois Peixinhos), 34 (Jesus Acalma a Tempestade), 35 (Bichos da Fazenda) e 36 (José e a Túnica Colorida) e da estratégia de 09/12. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
+Atualizado em 09/12/2026, depois dos Vídeos 32 (Zaqueu na Árvore), 33 (Cinco Pães e Dois Peixinhos), 34 (Jesus Acalma a Tempestade), 35 (Bichos da Fazenda), 36 (José e a Túnica Colorida) e 37 (Bom Samaritano) e da estratégia de 09/12. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
 
 O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é o que o dono informou ou planejou; o que foi de fato enviado e programado só ele confirma.
 
@@ -29,8 +29,9 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 34 | Jesus Acalma a Tempestade | Quiz Bíblico Infantil | `v34/video.js` | `v34_jesus_acalma_a_tempestade` | 17/12 (sugerida; a confirmar) |
 | 35 | Os Bichos da Fazenda (8 desafios) | Aprendendo com a Tuti | `v35/video.js` | `v35_os_bichos_da_fazenda` | 19/12 (sugerida; a confirmar; pode ficar para janeiro) |
 | 36 | José e a Túnica Colorida | Quiz Bíblico Infantil | `v36/video.js` | `v36_jose_e_a_tunica_colorida` | 22/12 (sugerida; a confirmar) |
+| 37 | O Bom Samaritano | Quiz Bíblico Infantil | `v37/video.js` | `v37_o_bom_samaritano` | 23/12 (sugerida; a confirmar) |
 
-**Numeração:** o dono pediu que o número do vídeo seja o da pasta do Drive. Os números 29, 30 e 31 do Drive são dos compilados; por isso o Zaqueu é o 32. A pasta `v29-natal-maluco` do projeto tem só um roteiro parado (Natal Maluco), sem vídeo. O próximo vídeo novo é o **37**. Histórias da lista da estratégia ainda sem vídeo: Ester, Sansão e o Bom Samaritano. O 36 é o vídeo de base (12 desafios, 10 s), para comparar com os testes. A pausa dos Shorts vai até 23/12: a partir daí, reavaliar com o dono.
+**Numeração:** o dono pediu que o número do vídeo seja o da pasta do Drive. Os números 29, 30 e 31 do Drive são dos compilados; por isso o Zaqueu é o 32. A pasta `v29-natal-maluco` do projeto tem só um roteiro parado (Natal Maluco), sem vídeo. O próximo vídeo novo é o **38**. Histórias da lista da estratégia ainda sem vídeo: Ester e Sansão. O 36 e o 37 são vídeos de base (12 desafios, 10 s), para comparar com os testes. Já são dois bíblicos depois do educativo: pela proporção, cabe mais um bíblico e depois outro educativo ou de inglês. A pausa dos Shorts vai até 23/12: a partir daí, reavaliar com o dono.
 
 **Estratégia de 09/12** (`regras/estrategia-de-criacao-quizzito-2026-12-09.md`, vale sobre as outras regras): três de cada quatro longos são bíblicos de história conhecida; Natal no máximo 1 por semana e nenhum novo depois de 20/12; sem Shorts novos até 23/12; miniatura no estilo "CADÊ?"; um desafio com o corpo entre o 5 e o 8; a última fala cita outro vídeo pelo tema. Testes em andamento: **cronômetro de 7 s nos desafios 3 a 6** (feito no 32 e no 34; os dois do teste estão prontos) e **8 desafios em vídeo curto** (2 dos próximos 6 longos; feito no 33 e no 35; os dois do teste estão prontos, mas um é bíblico e o outro educativo). **Pedido do dono em 09/12:** miniatura e construção de cada vídeo têm de ser visivelmente diferentes das dos outros, para o YouTube não tomar por cópia: variar fundo, composição, posição da palavra, cenário e ordem dos tipos.
 
@@ -52,6 +53,7 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 34 | maior ou menor (ondas) | o que está faltando | "OLHA A ONDA!" em duas linhas, azul-marinho escuro com raio e chuva, Tuti de susto do lado direito |
 | 35 | pela parte do bicho (rabinho, duas opções) | verdade ou brincadeira | "DE QUEM É?" em placa de madeira, parede vermelha do celeiro na tela toda, Tuti apontando |
 | 36 | contar (5 cores, sem espera) | sombra | "CONTA!" à direita, fundo creme com respingos de tinta, a túnica sendo pintada, Tuti de braços abertos à direita |
+| 37 | o que falta (dodói, duas opções) | cartas | "DODÓI?" no alto à direita, curativo gigante na diagonal com um coração, fundo de duas cores (menta e branco), Tuti com dó |
 
 A ordem completa de cada um está no `banco-de-perguntas-usadas.md`.
 
@@ -100,6 +102,7 @@ Todas dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucv
 | 34 | `1qkwczKofv314FzVyEGILKsXZrqVaqEFG` | (sem Shorts) |
 | 35 | `1o1csSY8LJ-w1jGlgkkgctPWe7dGSeIsT` | (sem Shorts) |
 | 36 | `1KnEBw2Zx_uIZ4vPvn2D1rpm8xkqhHNch` | (sem Shorts) |
+| 37 | `1ie8jHmUHpaOTdJYzTVLABD5Bh4h_DuXP` | (sem Shorts) |
 
 Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no computador dele. Para renderizar um de novo, rodar o arquivo de montagem; a narração guardada garante o mesmo áudio.
 
