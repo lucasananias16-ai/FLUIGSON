@@ -309,6 +309,10 @@ Formato de base, como o José. Abre em "o que falta no joelho?" (`criarQuem`, a 
 
 Primeiro vídeo dentro de casa: tudo se passa no salão do palácio (`src/art/ester.js`), em roxo e dourado, sem céu. Abre em "quem está atrás da cortina?" (`criarQuem`): a sombra da rainha (`rabo`, feita com `pasto.sombra`) mexe por cima da cortina fechada (`cestoT`), que encolhe para cima na resposta e mostra a rainha (`cestoB`). O desafio com o corpo é a reverência (`criarCorpo`): a narração tem quatro partes ("abaixa", "e levanta", duas vezes) e a rainha achata e volta a cada uma, com setas para baixo e para cima. No contar, cada joia da coroa é um grupo que cresce quando é contada. Termina no "verdade ou brincadeira", com a Ester fugindo no balão e a Ester corajosa na resposta. Sem Shorts.
 
+### Vídeo 39 — Educativo: os Meios de Transporte
+
+Formato de base, com três lugares no mesmo vídeo: a rua, o céu e o mar com o trilho. A chave é `roteiro.lugar` (número de dentro → 'rua', 'ceu' ou 'mar'), que escolhe o fundo em `fundos[lugar]` e o que passa atrás em `flocos(tG, lugar)`: um carrinho, uma nuvem ou um barquinho. Nos desafios de contar, comparar e de memória nada passa ao fundo (`parado`), para não confundir a criança. Abre em "qual não tem roda?" (`criarDiferente`, quatro desenhos já na tela no quadro 0). O desafio com o corpo é voar como o avião (`criarCorpo`): o avião inclina para um lado e para o outro, com uma seta curva. No contar, cada roda do caminhão é um grupo (`p1` a `p5`). Termina em "quem chegou primeiro?", de memória. Arte nova em `src/art/transportes.js`. A miniatura imita uma placa de trânsito.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

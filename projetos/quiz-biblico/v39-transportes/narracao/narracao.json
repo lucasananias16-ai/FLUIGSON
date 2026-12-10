@@ -1,0 +1,363 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v39_p1_pergunta": {
+      "texto": "O balão se escondeu no céu! Cadê ele?",
+      "dur": 3.07,
+      "estilo": "animada"
+    },
+    "v39_p1_resposta": {
+      "texto": "Achou! Atrás da nuvem!",
+      "dur": 2.26,
+      "estilo": "animada"
+    },
+    "v39_p2_pergunta": {
+      "texto": "Quantas rodas tem o caminhão? Conta comigo!",
+      "dur": 2.86,
+      "estilo": "animada"
+    },
+    "v39_p2_contagem": {
+      "texto": "Um... dois... três... quatro... cinco!",
+      "dur": 5.57,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.36
+        },
+        {
+          "ini": 1.06,
+          "fim": 1.71
+        },
+        {
+          "ini": 2.41,
+          "fim": 2.96
+        },
+        {
+          "ini": 3.66,
+          "fim": 4.25
+        },
+        {
+          "ini": 4.95,
+          "fim": 5.57
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p2_resposta": {
+      "texto": "Cinco rodas! Como ele é comprido!",
+      "dur": 2.52,
+      "estilo": "animada"
+    },
+    "v39_p3_pergunta": {
+      "texto": "O sinal ficou vermelho! O que o carro faz? Para... corre... ou voa?",
+      "dur": 7.56,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.41
+        },
+        {
+          "ini": 1.91,
+          "fim": 3.19
+        },
+        {
+          "ini": 4.09,
+          "fim": 4.54
+        },
+        {
+          "ini": 5.54,
+          "fim": 6
+        },
+        {
+          "ini": 7,
+          "fim": 7.56
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p3_resposta": {
+      "texto": "Para! Vermelho é pra esperar!",
+      "dur": 2.071,
+      "estilo": "animada"
+    },
+    "v39_p4_pergunta": {
+      "texto": "De quem é essa sombra no céu? Do avião... do helicóptero... ou do balão?",
+      "dur": 7.36,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.92
+        },
+        {
+          "ini": 2.82,
+          "fim": 3.62
+        },
+        {
+          "ini": 4.62,
+          "fim": 5.63
+        },
+        {
+          "ini": 6.63,
+          "fim": 7.36
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p4_resposta": {
+      "texto": "Do helicóptero! Olha a hélice girando!",
+      "dur": 2.73,
+      "estilo": "animada"
+    },
+    "v39_p6_pergunta": {
+      "texto": "Qual é o maior? O da esquerda... ou o da direita?",
+      "dur": 4.66,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.9
+        },
+        {
+          "ini": 1.8,
+          "fim": 2.77
+        },
+        {
+          "ini": 3.77,
+          "fim": 4.66
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p6_resposta": {
+      "texto": "O da esquerda! Que caminhãozão!",
+      "dur": 2.43,
+      "estilo": "animada"
+    },
+    "v39_p7_pergunta": {
+      "texto": "Bi-bi! Um destes não tem roda! Qual é?",
+      "dur": 3.75,
+      "estilo": "animada"
+    },
+    "v39_p7_resposta": {
+      "texto": "O barco! Ele anda é na água!",
+      "dur": 2.66,
+      "estilo": "animada"
+    },
+    "v39_p8_pergunta": {
+      "texto": "Olha os vagões do trem! O que vem agora? O azul... o vermelho... ou o verde?",
+      "dur": 8.09,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.31
+        },
+        {
+          "ini": 1.81,
+          "fim": 2.76
+        },
+        {
+          "ini": 3.66,
+          "fim": 4.41
+        },
+        {
+          "ini": 5.41,
+          "fim": 6.27
+        },
+        {
+          "ini": 7.27,
+          "fim": 8.09
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p8_resposta": {
+      "texto": "O vermelho! Azul, vermelho, azul, vermelho!",
+      "dur": 3.32,
+      "estilo": "animada"
+    },
+    "v39_p9_pergunta": {
+      "texto": "Quem não voa? O avião... o trem... ou o balão?",
+      "dur": 6.07,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.87
+        },
+        {
+          "ini": 1.77,
+          "fim": 2.55
+        },
+        {
+          "ini": 3.55,
+          "fim": 4.23
+        },
+        {
+          "ini": 5.23,
+          "fim": 6.07
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p9_resposta": {
+      "texto": "O trem! Ele anda é no trilho! Piuí!",
+      "dur": 3.9,
+      "estilo": "animada"
+    },
+    "v39_p11_pergunta": {
+      "texto": "Por onde anda o trem? Na água... no trilho... ou no céu?",
+      "dur": 6.53,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.22
+        },
+        {
+          "ini": 2.12,
+          "fim": 2.9
+        },
+        {
+          "ini": 3.9,
+          "fim": 4.72
+        },
+        {
+          "ini": 5.72,
+          "fim": 6.53
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p11_resposta": {
+      "texto": "No trilho! Tchuc, tchuc, tchuc!",
+      "dur": 2.35,
+      "estilo": "animada"
+    },
+    "v39_p12_mostrar": {
+      "texto": "Olhe bem quem está no porto!",
+      "dur": 1.7,
+      "estilo": "animada"
+    },
+    "v39_p12_pergunta": {
+      "texto": "Um foi embora! Qual foi? O barco... o navio... ou o bote?",
+      "dur": 6.87,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.02
+        },
+        {
+          "ini": 1.52,
+          "fim": 2.18
+        },
+        {
+          "ini": 3.08,
+          "fim": 3.59
+        },
+        {
+          "ini": 4.59,
+          "fim": 5.32
+        },
+        {
+          "ini": 6.32,
+          "fim": 6.87
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p12_resposta": {
+      "texto": "O navio! Foi viajar pra bem longe!",
+      "dur": 2.96,
+      "estilo": "animada"
+    },
+    "v39_p13_pergunta": {
+      "texto": "Abre os braços igual ao avião!",
+      "dur": 2.13,
+      "estilo": "animada"
+    },
+    "v39_p13_contagem": {
+      "texto": "Voa pra um lado... e pro outro!",
+      "dur": 3.06,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.21
+        },
+        {
+          "ini": 2.41,
+          "fim": 3.06
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p13_resposta": {
+      "texto": "Vruuum! Que piloto! Pousou direitinho!",
+      "dur": 3.31,
+      "estilo": "animada"
+    },
+    "v39_p14_mostrar": {
+      "texto": "Olha a corrida, um de cada vez!",
+      "dur": 2.32,
+      "estilo": "animada"
+    },
+    "v39_p14_pergunta": {
+      "texto": "Quem chegou primeiro? A bicicleta... o carro... ou o ônibus?",
+      "dur": 6.73,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.26
+        },
+        {
+          "ini": 2.16,
+          "fim": 3.13
+        },
+        {
+          "ini": 4.13,
+          "fim": 4.84
+        },
+        {
+          "ini": 5.84,
+          "fim": 6.73
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v39_p14_resposta": {
+      "texto": "A bicicleta! Pedalou bem ligeiro!",
+      "dur": 3.15,
+      "estilo": "animada"
+    },
+    "v39_v2_gancho": {
+      "texto": "Hoje tudo anda, voa e navega. Vem!",
+      "dur": 3.61,
+      "estilo": "animada"
+    },
+    "v39_v2_ceu": {
+      "texto": "Agora olha pra cima! Lá no céu!",
+      "dur": 2.89,
+      "estilo": "animada"
+    },
+    "v39_v2_metade": {
+      "texto": "Metade da viagem! Aperta o cinto!",
+      "dur": 3.163,
+      "estilo": "animada"
+    },
+    "v39_v2_mar": {
+      "texto": "Agora a gente vai pro mar e pro trilho!",
+      "dur": 2,
+      "estilo": "animada"
+    },
+    "v39_v2_ultimo": {
+      "texto": "Agora o último! É uma corrida!",
+      "dur": 2.72,
+      "estilo": "animada"
+    },
+    "v39_v2_encerramento": {
+      "texto": "Uhuu! Você conhece todos os transportes! Na rua, no céu, no mar e no trilho. Agora vem conhecer os bichos da fazenda!",
+      "dur": 9.505,
+      "estilo": "animada"
+    }
+  }
+}

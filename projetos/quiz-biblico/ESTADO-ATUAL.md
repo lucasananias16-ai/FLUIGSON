@@ -1,6 +1,6 @@
 # Estado atual do projeto
 
-Atualizado em 09/12/2026, depois dos Vídeos 32 (Zaqueu na Árvore), 33 (Cinco Pães e Dois Peixinhos), 34 (Jesus Acalma a Tempestade), 35 (Bichos da Fazenda), 36 (José e a Túnica Colorida), 37 (Bom Samaritano) e 38 (Rainha Ester) e da estratégia de 09/12. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
+Atualizado em 10/12/2026, depois dos Vídeos 32 (Zaqueu na Árvore), 33 (Cinco Pães e Dois Peixinhos), 34 (Jesus Acalma a Tempestade), 35 (Bichos da Fazenda), 36 (José e a Túnica Colorida), 37 (Bom Samaritano), 38 (Rainha Ester) e 39 (Meios de Transporte) e da estratégia de 09/12. **Atualizar este arquivo no fim de cada sessão**: é ele que diz à próxima sessão onde o trabalho parou.
 
 O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é o que o dono informou ou planejou; o que foi de fato enviado e programado só ele confirma.
 
@@ -31,8 +31,9 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 36 | José e a Túnica Colorida | Quiz Bíblico Infantil | `v36/video.js` | `v36_jose_e_a_tunica_colorida` | 22/12 (sugerida; a confirmar) |
 | 37 | O Bom Samaritano | Quiz Bíblico Infantil | `v37/video.js` | `v37_o_bom_samaritano` | 23/12 (sugerida; a confirmar) |
 | 38 | A Rainha Ester | Quiz Bíblico Infantil | `v38/video.js` | `v38_a_rainha_ester` | 26/12 (sugerida; a confirmar) |
+| 39 | Os Meios de Transporte | Aprendendo com a Tuti | `v39/video.js` | `v39_os_meios_de_transporte` | 28/12 (sugerida; a confirmar) |
 
-**Numeração:** o dono pediu que o número do vídeo seja o da pasta do Drive. Os números 29, 30 e 31 do Drive são dos compilados; por isso o Zaqueu é o 32. A pasta `v29-natal-maluco` do projeto tem só um roteiro parado (Natal Maluco), sem vídeo. O próximo vídeo novo é o **39**. Da lista de histórias da estratégia só falta Sansão. O 36, o 37 e o 38 são vídeos de base (12 desafios, 10 s), para comparar com os testes. Já são três bíblicos depois do educativo: pela proporção, o próximo é um educativo ou de inglês. Antes de decidir o formato dos próximos, pedir ao dono os números dos testes (7 s e 8 desafios). A pausa dos Shorts vai até 23/12: a partir daí, reavaliar com o dono.
+**Numeração:** o dono pediu que o número do vídeo seja o da pasta do Drive. Os números 29, 30 e 31 do Drive são dos compilados; por isso o Zaqueu é o 32. A pasta `v29-natal-maluco` do projeto tem só um roteiro parado (Natal Maluco), sem vídeo. O próximo vídeo novo é o **40**. Da lista de histórias da estratégia só falta Sansão. O 36, o 37 e o 38 são vídeos de base (12 desafios, 10 s), para comparar com os testes. O 39 (Meios de Transporte) é o educativo que fecha a proporção de três bíblicos para um: os próximos três voltam a ser bíblicos (Sansão e histórias novas). Antes de decidir o formato dos próximos, pedir ao dono os números dos testes (7 s e 8 desafios). A pausa dos Shorts vai até 23/12: a partir daí, reavaliar com o dono.
 
 **Estratégia de 09/12** (`regras/estrategia-de-criacao-quizzito-2026-12-09.md`, vale sobre as outras regras): três de cada quatro longos são bíblicos de história conhecida; Natal no máximo 1 por semana e nenhum novo depois de 20/12; sem Shorts novos até 23/12; miniatura no estilo "CADÊ?"; um desafio com o corpo entre o 5 e o 8; a última fala cita outro vídeo pelo tema. Testes em andamento: **cronômetro de 7 s nos desafios 3 a 6** (feito no 32 e no 34; os dois do teste estão prontos) e **8 desafios em vídeo curto** (2 dos próximos 6 longos; feito no 33 e no 35; os dois do teste estão prontos, mas um é bíblico e o outro educativo). **Pedido do dono em 09/12:** miniatura e construção de cada vídeo têm de ser visivelmente diferentes das dos outros, para o YouTube não tomar por cópia: variar fundo, composição, posição da palavra, cenário e ordem dos tipos.
 
@@ -56,6 +57,7 @@ O Claude não enxerga o YouTube Studio. O que está na coluna "Publicação" é 
 | 36 | contar (5 cores, sem espera) | sombra | "CONTA!" à direita, fundo creme com respingos de tinta, a túnica sendo pintada, Tuti de braços abertos à direita |
 | 37 | o que falta (dodói, duas opções) | cartas | "DODÓI?" no alto à direita, curativo gigante na diagonal com um coração, fundo de duas cores (menta e branco), Tuti com dó |
 | 38 | sombra atrás da cortina (duas opções) | verdade ou brincadeira | "PSIU!" no alto à direita, cortina fechada na tela toda com bordas roxo-escuras e a silhueta da rainha num círculo de luz, Tuti com o casco no queixo |
+| 39 | qual é o diferente (não tem roda, 4 desenhos) | quem chegou primeiro (memória) | "SEM RODA?" no alto, fundo amarelo de placa de trânsito com faixa listrada embaixo, três placas redondas de borda vermelha, Tuti de braços abertos em dúvida |
 
 A ordem completa de cada um está no `banco-de-perguntas-usadas.md`.
 
@@ -106,6 +108,7 @@ Todas dentro de `Meu Drive > Pv > Nova pasta` (id `1nMVgA7kR_uXU1GJPSrJLUYaukucv
 | 36 | `1KnEBw2Zx_uIZ4vPvn2D1rpm8xkqhHNch` | (sem Shorts) |
 | 37 | `1ie8jHmUHpaOTdJYzTVLABD5Bh4h_DuXP` | (sem Shorts) |
 | 38 | `1Bo7jtbBP0KXsRncairJ1ClbqeYhDQ0QX` | (sem Shorts) |
+| 39 | `13b-y-KbOO3bWFe6hwKYFwbbUnV60SYbr` | (sem Shorts) |
 
 Os MP4 não estão no repositório. Ficam no Drive (quando o dono arrasta) e no computador dele. Para renderizar um de novo, rodar o arquivo de montagem; a narração guardada garante o mesmo áudio.
 
