@@ -36,7 +36,7 @@ O desafio 2 começa antes de 0:20.
 | 2 | T02 contar até 4 (sem espera) | Quantas joias na coroa? Conta comigo! | (um a quatro; cada joia brilha quando é contada) | Quatro joias! Como brilha! |
 | 3 | T07 diferente | Uma destas taças é diferente! Qual é? | três douradas e **uma vermelha** | A vermelha! As outras são douradas! |
 | 4 | T03 três opções | Onde mora a rainha? Na tenda... no palácio... ou no barco? | tenda, **palácio**, barco | No palácio! Que casa grandona! |
-| — | Regancho | "Ih! O povo da Ester ficou em perigo!" (E AGORA?) | | |
+| — | Regancho | "Ih! O povo da Ester ficou em perigo!" (OPA!) | | |
 | 5 | T12 quem sumiu | Olhe bem as joias da rainha! Sumiu uma! Qual foi? O colar... o anel... ou a coroa? | colar, **anel**, coroa | O anel! Rolou pra debaixo do trono! |
 | 6 | T19 com o corpo | Vamos cumprimentar a rainha! Abaixa... e levanta! Abaixa... e levanta! | (a Tuti faz a reverência; a criança imita) | Que educado! A rainha sorriu pra você! |
 | — | Metade | "A Ester respirou fundo e foi falar com o rei!" (CORAGEM!) | | |

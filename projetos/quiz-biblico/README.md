@@ -305,6 +305,10 @@ Vídeo de base (12 desafios, 10 s), para comparar com os testes. Abre contando c
 
 Formato de base, como o José. Abre em "o que falta no joelho?" (`criarQuem`, a cena de duas opções em balões): o dodói (`dodoi`) pisca no joelho do moço, o curativo (`cestoB`) cai na resposta e o moço triste (`mocoT`) dá lugar ao feliz (`mocoF`). O desafio com o corpo é assoprar (`criarCorpo`): a cada "fuu" um ventinho sai da Tuti até o joelho e o dodói perde um terço da força. Dois cenários pela chave `roteiro.calmo`: a estrada, de dia, e a pousada, de tardinha; o contar das estrelas é de noite. Arte nova em `src/art/samaritano.js`. Lições da produção: sobrancelha `seria` deixa o boneco bravo, não triste (o choro é feito com a boquinha para baixo e lágrimas); e nada de árvore na faixa da esquerda do cenário, porque fica atrás da cabeça da Tuti. Sem Shorts.
 
+### Vídeo 38 — Quiz Bíblico: a Rainha Ester
+
+Primeiro vídeo dentro de casa: tudo se passa no salão do palácio (`src/art/ester.js`), em roxo e dourado, sem céu. Abre em "quem está atrás da cortina?" (`criarQuem`): a sombra da rainha (`rabo`, feita com `pasto.sombra`) mexe por cima da cortina fechada (`cestoT`), que encolhe para cima na resposta e mostra a rainha (`cestoB`). O desafio com o corpo é a reverência (`criarCorpo`): a narração tem quatro partes ("abaixa", "e levanta", duas vezes) e a rainha achata e volta a cada uma, com setas para baixo e para cima. No contar, cada joia da coroa é um grupo que cresce quando é contada. Termina no "verdade ou brincadeira", com a Ester fugindo no balão e a Ester corajosa na resposta. Sem Shorts.
+
 ## Pastas
 
 - `v5-ingles-animais/` — arquivos do Vídeo 5, na mesma organização do Vídeo 4

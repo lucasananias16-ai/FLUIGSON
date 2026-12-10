@@ -1,0 +1,350 @@
+{
+  "voz": {
+    "nome": "pt-BR-Chirp3-HD-Leda",
+    "velocidade": 0.94,
+    "estilo": "animada"
+  },
+  "falas": {
+    "v38_p1_pergunta": {
+      "texto": "O gatinho do palácio se escondeu! Cadê ele?",
+      "dur": 2.99,
+      "estilo": "animada"
+    },
+    "v38_p1_resposta": {
+      "texto": "Achou! Atrás do trono! Gatinho sapeca!",
+      "dur": 3.73,
+      "estilo": "animada"
+    },
+    "v38_p2_pergunta": {
+      "texto": "Quantas joias na coroa? Conta comigo!",
+      "dur": 2.83,
+      "estilo": "animada"
+    },
+    "v38_p2_contagem": {
+      "texto": "Um... dois... três... quatro!",
+      "dur": 4.25,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.5
+        },
+        {
+          "ini": 1.2,
+          "fim": 1.86
+        },
+        {
+          "ini": 2.56,
+          "fim": 3.2
+        },
+        {
+          "ini": 3.9,
+          "fim": 4.25
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p2_resposta": {
+      "texto": "Quatro joias! Como brilha!",
+      "dur": 2.36,
+      "estilo": "animada"
+    },
+    "v38_p3_pergunta": {
+      "texto": "Onde mora a rainha? Na tenda... no palácio... ou no barco?",
+      "dur": 6.41,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.23
+        },
+        {
+          "ini": 2.13,
+          "fim": 2.91
+        },
+        {
+          "ini": 3.91,
+          "fim": 4.78
+        },
+        {
+          "ini": 5.78,
+          "fim": 6.41
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p3_resposta": {
+      "texto": "No palácio! Que casa grandona!",
+      "dur": 2.757,
+      "estilo": "animada"
+    },
+    "v38_p6_pergunta": {
+      "texto": "Qual cadeira é a maior? A da esquerda... ou a da direita?",
+      "dur": 4.96,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.33
+        },
+        {
+          "ini": 2.23,
+          "fim": 3.15
+        },
+        {
+          "ini": 4.15,
+          "fim": 4.96
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p6_resposta": {
+      "texto": "A da esquerda! É o trono do rei!",
+      "dur": 2.46,
+      "estilo": "animada"
+    },
+    "v38_p7_pergunta": {
+      "texto": "Uma destas taças é diferente! Qual é?",
+      "dur": 3,
+      "estilo": "animada"
+    },
+    "v38_p7_resposta": {
+      "texto": "A vermelha! As outras são douradas!",
+      "dur": 2.74,
+      "estilo": "animada"
+    },
+    "v38_p8_pergunta": {
+      "texto": "A mesa do jantar está pronta! O que vem agora? A taça... o bolo... ou o pão?",
+      "dur": 8.21,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.71
+        },
+        {
+          "ini": 2.21,
+          "fim": 3.24
+        },
+        {
+          "ini": 4.14,
+          "fim": 4.88
+        },
+        {
+          "ini": 5.88,
+          "fim": 6.55
+        },
+        {
+          "ini": 7.55,
+          "fim": 8.21
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p8_resposta": {
+      "texto": "O bolo! Taça, bolo, taça, bolo!",
+      "dur": 2.65,
+      "estilo": "animada"
+    },
+    "v38_p11_pergunta": {
+      "texto": "O que a Ester pediu pro rei? Um cavalo... um bolo... ou cuidar do povo dela?",
+      "dur": 7.49,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.46
+        },
+        {
+          "ini": 2.36,
+          "fim": 3.25
+        },
+        {
+          "ini": 4.25,
+          "fim": 5.05
+        },
+        {
+          "ini": 6.05,
+          "fim": 7.49
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p11_resposta": {
+      "texto": "Cuidar do povo! E o rei disse sim!",
+      "dur": 3.07,
+      "estilo": "animada"
+    },
+    "v38_p12_mostrar": {
+      "texto": "Olhe bem as joias da rainha!",
+      "dur": 1.76,
+      "estilo": "animada"
+    },
+    "v38_p12_pergunta": {
+      "texto": "Sumiu uma! Qual foi? O colar... o anel... ou a coroa?",
+      "dur": 7.34,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.97
+        },
+        {
+          "ini": 1.47,
+          "fim": 2.19
+        },
+        {
+          "ini": 3.09,
+          "fim": 3.79
+        },
+        {
+          "ini": 4.79,
+          "fim": 5.48
+        },
+        {
+          "ini": 6.48,
+          "fim": 7.34
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p12_resposta": {
+      "texto": "O anel! Rolou pra debaixo do trono!",
+      "dur": 2.75,
+      "estilo": "animada"
+    },
+    "v38_p13_pergunta": {
+      "texto": "Vamos cumprimentar a rainha!",
+      "dur": 1.85,
+      "estilo": "animada"
+    },
+    "v38_p13_contagem": {
+      "texto": "Abaixa... e levanta! Abaixa... e levanta!",
+      "dur": 5.99,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 0.83
+        },
+        {
+          "ini": 1.83,
+          "fim": 2.65
+        },
+        {
+          "ini": 3.35,
+          "fim": 4.16
+        },
+        {
+          "ini": 5.16,
+          "fim": 5.99
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p13_resposta": {
+      "texto": "Que educado! A rainha sorriu pra você!",
+      "dur": 2.99,
+      "estilo": "animada"
+    },
+    "v38_p14_mostrar": {
+      "texto": "Olha quem chega pro jantar, um de cada vez!",
+      "dur": 2.92,
+      "estilo": "animada"
+    },
+    "v38_p14_pergunta": {
+      "texto": "Quem chegou primeiro? A rainha... o rei... ou o gatinho?",
+      "dur": 6.4,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.2
+        },
+        {
+          "ini": 2.1,
+          "fim": 2.91
+        },
+        {
+          "ini": 3.91,
+          "fim": 4.49
+        },
+        {
+          "ini": 5.49,
+          "fim": 6.4
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p14_resposta": {
+      "texto": "O rei! Ele estava com fome!",
+      "dur": 2.49,
+      "estilo": "animada"
+    },
+    "v38_p15_pergunta": {
+      "texto": "Psiu! Quem está atrás da cortina? A rainha... ou o cavalo?",
+      "dur": 4.84,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 2.2
+        },
+        {
+          "ini": 2.7,
+          "fim": 3.37
+        },
+        {
+          "ini": 3.97,
+          "fim": 4.84
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p15_resposta": {
+      "texto": "A rainha! É a rainha Ester!",
+      "dur": 2.36,
+      "estilo": "animada"
+    },
+    "v38_p16_pergunta": {
+      "texto": "A rainha Ester fugiu de medo! É verdade... ou é brincadeira?",
+      "dur": 5.11,
+      "partes": [
+        {
+          "ini": 0,
+          "fim": 1.75
+        },
+        {
+          "ini": 2.45,
+          "fim": 3.31
+        },
+        {
+          "ini": 4.11,
+          "fim": 5.11
+        }
+      ],
+      "estilo": "animada"
+    },
+    "v38_p16_resposta": {
+      "texto": "Brincadeira! Ela teve foi muita coragem!",
+      "dur": 2.883,
+      "estilo": "animada"
+    },
+    "v38_v2_gancho": {
+      "texto": "Ela é muito corajosa. Vem conhecer!",
+      "dur": 2.84,
+      "estilo": "animada"
+    },
+    "v38_v2_perigo": {
+      "texto": "Ih! O povo da Ester ficou em perigo!",
+      "dur": 2.76,
+      "estilo": "animada"
+    },
+    "v38_v2_metade": {
+      "texto": "A Ester respirou fundo e foi falar com o rei!",
+      "dur": 2.83,
+      "estilo": "animada"
+    },
+    "v38_v2_ultimo": {
+      "texto": "Só falta um! Esse é pra pensar!",
+      "dur": 2.16,
+      "estilo": "animada"
+    },
+    "v38_v2_encerramento": {
+      "texto": "Uhuu! A Ester teve coragem e todo mundo ficou a salvo! Coragem é fazer o certo, mesmo com medo. Agora vem cuidar do dodói com o bom samaritano!",
+      "dur": 11.93,
+      "estilo": "animada"
+    }
+  }
+}
