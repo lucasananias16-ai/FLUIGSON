@@ -12,7 +12,7 @@ Canal: **Quizzito** (@QuizzitoKids). Leva uns 10 minutos.
 
 | Arquivo | Para quê |
 |---|---|
-| `v39_os_meios_de_transporte.mp4` | Vídeo final (DURACAO, 1080p) |
+| `v39_os_meios_de_transporte.mp4` | Vídeo final (5 min 18 s, 1080p) |
 | `youtube/v39_thumbnail.png` | Miniatura (1280 x 720). É **uma só**: não usar o "Testar e comparar" |
 | `youtube/v39_titulo_descricao_tags.txt` | Título, descrição com capítulos, tags e títulos de reserva |
 | `legendas/v39_os_meios_de_transporte.srt` | Legendas em português (com marcação de tempo) |

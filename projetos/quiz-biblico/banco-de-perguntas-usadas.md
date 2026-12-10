@@ -345,6 +345,18 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 38 Rainha Ester | 10 | T11 quem chegou primeiro | Quem chegou primeiro? A rainha... o rei... ou o gatinho? | Rainha, **Rei**, Gatinho | O rei! Ele estava com fome! |
 | 38 Rainha Ester | 11 | T03 3 opções | O que a Ester pediu pro rei? Um cavalo... um bolo... ou cuidar do povo dela? | Cavalo, Bolo, **Cuidar do povo** | Cuidar do povo! E o rei disse sim! |
 | 38 Rainha Ester | 12 | T18 verdade ou brincadeira | A rainha Ester fugiu de medo! É verdade... ou é brincadeira? | Verdade, **Brincadeira** | Brincadeira! Ela teve foi muita coragem! |
+| 39 Meios de Transporte | 1 | T07 diferente | Bi-bi! Um destes não tem roda! Qual é? | (cena) | O barco! Ele anda é na água! |
+| 39 Meios de Transporte | 2 | T06 maior/menor | Qual é o maior? O da esquerda... ou o da direita? | (cena) | O da esquerda! Que caminhãozão! |
+| 39 Meios de Transporte | 3 | T03 3 opções | O sinal ficou vermelho! O que o carro faz? Para... corre... ou voa? | **Para**, Corre, Voa | Para! Vermelho é pra esperar! |
+| 39 Meios de Transporte | 4 | T02 contar | Quantas rodas tem o caminhão? Conta comigo! | (cena) | Cinco rodas! Como ele é comprido! |
+| 39 Meios de Transporte | 5 | T04 sombra | De quem é essa sombra no céu? Do avião... do helicóptero... ou do balão? | Avião, **Helicóptero**, Balão | Do helicóptero! Olha a hélice girando! |
+| 39 Meios de Transporte | 6 | T19 faça igual à Tuti | Abre os braços igual ao avião! | (cena) | Vruuum! Que piloto! Pousou direitinho! |
+| 39 Meios de Transporte | 7 | T09 intruso | Quem não voa? O avião... o trem... ou o balão? | Avião, **Trem**, Balão | O trem! Ele anda é no trilho! Piuí! |
+| 39 Meios de Transporte | 8 | T01 achar | O balão se escondeu no céu! Cadê ele? | (cena) | Achou! Atrás da nuvem! |
+| 39 Meios de Transporte | 9 | T08 sequência | Olha os vagões do trem! O que vem agora? O azul... o vermelho... ou o verde? | Vagão azul, **Vagão vermelho**, Vagão verde | O vermelho! Azul, vermelho, azul, vermelho! |
+| 39 Meios de Transporte | 10 | T12 quem sumiu | Um foi embora! Qual foi? O barco... o navio... ou o bote? | Barco, **Navio**, Bote | O navio! Foi viajar pra bem longe! |
+| 39 Meios de Transporte | 11 | T03 3 opções | Por onde anda o trem? Na água... no trilho... ou no céu? | Na água, **No trilho**, No céu | No trilho! Tchuc, tchuc, tchuc! |
+| 39 Meios de Transporte | 12 | T11 quem chegou primeiro | Quem chegou primeiro? A bicicleta... o carro... ou o ônibus? | **Bicicleta**, Carro, Ônibus | A bicicleta! Pedalou bem ligeiro! |
 
 ## Falas de ligação
 
@@ -381,6 +393,7 @@ A opção certa está em negrito. A piada ou fala-chave é o que vem depois do p
 | 36 José e a Túnica Colorida | *encerramento:* Uhuu! O José perdoou os irmãos e abraçou o papai! Perdoar deixa o coração leve. Agora vem ver Jesus acalmar a tempestade! · *gancho:* É a túnica nova do José. Vem ver! · *viagem:* O José foi parar bem longe. Lá no Egito! · *metade:* O José guardou trigo pra todo mundo comer! · *ultimo:* Falta só um! Tem mais alguém chegando... |
 | 37 Bom Samaritano | *encerramento:* Uhuu! Ele parou, cuidou e levou pra descansar! Quem ajuda tem um coração bonito. Agora vem contar as cores da túnica do José! · *gancho:* Mas quem vai cuidar dele? Vem ver! · *parou:* Ele parou, desceu e foi cuidar! · *metade:* Ele pôs o moço no burrinho. Upa! · *ultimo:* Agora o último! Guarda no coração! |
 | 38 Rainha Ester | *encerramento:* Uhuu! A Ester teve coragem e todo mundo ficou a salvo! Coragem é fazer o certo, mesmo com medo. Agora vem cuidar do dodói com o bom samaritano! · *gancho:* Ela é muito corajosa. Vem conhecer! · *perigo:* Ih! O povo da Ester ficou em perigo! · *metade:* A Ester respirou fundo e foi falar com o rei! · *ultimo:* Só falta um! Esse é pra pensar! |
+| 39 Meios de Transporte | *encerramento:* Uhuu! Você conhece todos os transportes! Na rua, no céu, no mar e no trilho. Agora vem conhecer os bichos da fazenda! · *gancho:* Hoje tudo anda, voa e navega. Vem! · *ceu:* Agora olha pra cima! Lá no céu! · *metade:* Metade da viagem! Aperta o cinto! · *mar:* Agora a gente vai pro mar e pro trilho! · *ultimo:* Agora o último! É uma corrida! |
 
 ## Fora do formato
 
